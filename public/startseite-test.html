@@ -22,7 +22,7 @@ footer{padding:26px clamp(20px,5vw,76px);border-top:1px solid #ffffff18;color:#8
 @media(max-width:560px){.top{height:68px;padding:0 16px}.back{padding:9px 12px;font-size:11px}.brand b{font-size:16px}.wrap{padding:20px 16px 30px}.visual{height:58vh;min-height:400px;max-height:560px;margin:0 -8px}.organ-list{grid-template-columns:1fr 1fr;gap:6px}.organ{padding:10px 9px;font-size:11px;gap:8px}.dot{width:8px;height:8px}h1{font-size:39px}.intro{font-size:14px}.note{right:7%;bottom:1%}footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js" integrity="sha384-wjsPzEO+lXOf7d9csIDfAQpPt2OKuUU3m0K9qsdKIuzX4N8czSF6hdh23eAbZa3p" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="top">
@@ -40,12 +40,12 @@ footer{padding:26px clamp(20px,5vw,76px);border-top:1px solid #ffffff18;color:#8
 </section>
 <section class="visual" aria-label="Interaktives 3D-Skelett">
 <model-viewer id="skeletonModel"
- src="https://tevy.dev/models/skeleton/v1/lod0.glb"
- alt="Realistisches menschliches Skelett in interaktiver 3D-Ansicht"
+ src="https://cdn.mint.gg/owned-artifacts/04e32e2bb5d1f531cb30a685c4cca38238cd6ab6306cb174f8782c5906d5ec77"
+ alt="Realistisches menschliches Oberkörper-Skelett mit Schädel, Wirbelsäule, Schlüsselbeinen und Rippen in interaktiver 3D-Ansicht"
  camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="900"
  rotation-per-second="10deg" autoplay animation-name="idle"
- camera-target="0m 0.88m 0m" camera-orbit="0deg 78deg 2.8m"
- field-of-view="30deg" shadow-intensity="0.7" exposure="1.05"
+ camera-target="0m 1.0m 0m" camera-orbit="25deg 75deg 2.6m"
+ field-of-view="28deg" shadow-intensity="0.8" exposure="1.1"
  interaction-prompt="none" loading="eager" reveal="auto"
  style="display:block;width:100%;height:100%;min-height:500px;background:transparent;--poster-color:transparent;--progress-bar-color:#6fe3c1">
  <div slot="poster" style="color:#a8cdbf;text-align:center;padding:30px">3D-Skelett wird geladen …</div>
@@ -70,7 +70,7 @@ let active=null;
 function choose(id,go=false){active=id;const d=data.find(x=>x.id===id);document.querySelectorAll(".organ").forEach(el=>el.classList.toggle("active",el.dataset.id===id));hint.textContent=d?d.desc:"Tipp: Drehe das Modell mit Maus oder Finger. Wähle ein Organ, um mehr zu erfahren.";if(go&&d)location.href=d.href;}
 data.forEach(d=>{const a=document.createElement("a");a.className="organ";a.href=d.href;a.dataset.id=d.id;a.innerHTML='<span class="dot"></span><span>'+d.name+'</span><span class="arrow">↗</span>';a.querySelector(".dot").style.background=d.color;a.querySelector(".dot").style.color=d.color;a.addEventListener("mouseenter",()=>choose(d.id));a.addEventListener("focus",()=>choose(d.id));a.addEventListener("click",e=>{e.preventDefault();choose(d.id,true)});list.append(a)});
 const model=document.querySelector("#skeletonModel");
-model.addEventListener("load",()=>{hint.textContent="Das Skelett ist geladen. Ziehe mit der Maus oder dem Finger, um es zu drehen. Mit Scrollen kannst du zoomen.";});
+model.addEventListener("load",()=>{hint.textContent="Das realistische Skelett ist geladen. Ziehe mit der Maus oder dem Finger, um es rundherum zu drehen. Mit Scrollen kannst du zoomen.";});
 model.addEventListener("error",()=>{hint.textContent="Das 3D-Modell konnte nicht geladen werden. Prüfe bitte die Internetverbindung.";});
 </script>
 </body></html>
