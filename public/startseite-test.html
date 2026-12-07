@@ -71,7 +71,6 @@ function choose(id,go=false){active=id;const d=data.find(x=>x.id===id);document.
 data.forEach(d=>{const a=document.createElement("a");a.className="organ";a.href=d.href;a.dataset.id=d.id;a.innerHTML='<span class="dot"></span><span>'+d.name+'</span><span class="arrow">↗</span>';a.querySelector(".dot").style.background=d.color;a.querySelector(".dot").style.color=d.color;a.addEventListener("mouseenter",()=>choose(d.id));a.addEventListener("focus",()=>choose(d.id));a.addEventListener("click",e=>{e.preventDefault();choose(d.id,true)});list.append(a)});
 const model=document.querySelector("#skeletonModel");
 model.addEventListener("load",()=>{hint.textContent="Das Skelett ist geladen. Ziehe mit der Maus oder dem Finger, um es zu drehen. Mit Scrollen kannst du zoomen.";});
-model.addEventListener("error",()=>{hint.textContent="Das 3D-Modell konnte nicht geladen werden. Prüfe bitte die Internetverbindung.";});catch(err){console.error(err);document.querySelector("#body3d").innerHTML='<div style="height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#a8cdbf">Das 3D-Skelett konnte nicht geladen werden. Bitte prüfe die Internetverbindung.</div>'}
-}catch(err){console.error(err);document.querySelector("#body3d").innerHTML='<div style="height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#a8cdbf">Das 3D-Modell konnte nicht geladen werden. Bitte prüfe die Internetverbindung oder verwende die Organliste.</div>'}
+model.addEventListener("error",()=>{hint.textContent="Das 3D-Modell konnte nicht geladen werden. Prüfe bitte die Internetverbindung.";});
 </script>
 </body></html>
