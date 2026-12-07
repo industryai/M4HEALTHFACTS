@@ -14,12 +14,12 @@ nav{display:flex;gap:28px;color:#bdd7cc;font-size:13px;font-weight:650}nav a:hov
 .kicker{font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--mint)}h1{font-family:Georgia,serif;font-size:clamp(38px,4vw,58px);line-height:1.04;letter-spacing:-1.6px;margin:17px 0 16px;color:#fff}.intro{font-size:15px;line-height:1.8;color:var(--muted);max-width:370px;margin:0 0 24px}
 .organ-list{display:grid;gap:7px}.organ{display:flex;align-items:center;gap:12px;padding:11px 13px;border:1px solid var(--line);border-radius:13px;background:#ffffff08;color:#d4e9df;font-size:13px;font-weight:650;transition:.2s}.organ:hover,.organ.active{background:#ffffff16;border-color:#6fe3c17a;color:white;transform:translateX(3px)}.dot{width:10px;height:10px;border-radius:50%;box-shadow:0 0 15px currentColor}.arrow{margin-left:auto;color:#ffffff55}.organ.active .arrow{color:var(--mint)}
 .hint{min-height:42px;margin:17px 0 0;color:#8fc9b4;font-size:12px;line-height:1.6}
-.visual{height:min(76vh,760px);min-height:500px;position:relative}.visual:before{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid #6fe3c120;border-radius:50%;left:19%;top:15%;box-shadow:0 0 90px #6fe3c10d,inset 0 0 70px #6fe3c10b}.visual:after{content:"";position:absolute;width:48%;aspect-ratio:1;border:1px solid #6fe3c11b;border-radius:50%;left:26%;top:22%}
+.visual{height:min(82vh,820px);min-height:560px;position:relative}.visual:before{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid #6fe3c120;border-radius:50%;left:19%;top:15%;box-shadow:0 0 90px #6fe3c10d,inset 0 0 70px #6fe3c10b}.visual:after{content:"";position:absolute;width:48%;aspect-ratio:1;border:1px solid #6fe3c11b;border-radius:50%;left:26%;top:22%}
 #body3d{position:absolute;inset:0;z-index:1}.tip{position:absolute;z-index:2;pointer-events:none;opacity:0;background:#f3fff8;color:#123d35;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:800;transform:translate(-50%,-130%);transition:opacity .15s}
 .note{position:absolute;right:4%;bottom:3%;z-index:2;color:#8fc9b4;font-size:11px;letter-spacing:.3px}
 footer{padding:26px clamp(20px,5vw,76px);border-top:1px solid #ffffff18;color:#8fb4a6;font-size:11px;display:flex;justify-content:space-between;gap:12px}
-@media(max-width:900px){nav{display:none}.wrap{grid-template-columns:1fr;gap:0;padding-top:34px}.copy{max-width:650px}.intro{max-width:560px}.organ-list{grid-template-columns:repeat(2,minmax(0,1fr))}.visual{height:58vh;min-height:420px;order:-1}.copy{order:1}.hint{min-height:0}}
-@media(max-width:560px){.top{height:68px;padding:0 16px}.back{padding:9px 12px;font-size:11px}.brand b{font-size:16px}.wrap{padding:20px 16px 30px}.visual{height:48vh;min-height:330px;max-height:440px;margin:0 -8px}.organ-list{grid-template-columns:1fr 1fr;gap:6px}.organ{padding:10px 9px;font-size:11px;gap:8px}.dot{width:8px;height:8px}h1{font-size:39px}.intro{font-size:14px}.note{right:7%;bottom:1%}footer{flex-direction:column}}
+@media(max-width:900px){nav{display:none}.wrap{grid-template-columns:1fr;gap:0;padding-top:34px}.copy{max-width:650px}.intro{max-width:560px}.organ-list{grid-template-columns:repeat(2,minmax(0,1fr))}.visual{height:65vh;min-height:480px;order:-1}.copy{order:1}.hint{min-height:0}}
+@media(max-width:560px){.top{height:68px;padding:0 16px}.back{padding:9px 12px;font-size:11px}.brand b{font-size:16px}.wrap{padding:20px 16px 30px}.visual{height:58vh;min-height:400px;max-height:560px;margin:0 -8px}.organ-list{grid-template-columns:1fr 1fr;gap:6px}.organ{padding:10px 9px;font-size:11px;gap:8px}.dot{width:8px;height:8px}h1{font-size:39px}.intro{font-size:14px}.note{right:7%;bottom:1%}footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
@@ -57,63 +57,35 @@ let active=null;
 function choose(id,go=false){active=id;const d=data.find(x=>x.id===id);document.querySelectorAll(".organ").forEach(el=>el.classList.toggle("active",el.dataset.id===id));hint.textContent=d?d.desc:"Tipp: Drehe das Modell mit Maus oder Finger. Wähle ein Organ, um mehr zu erfahren.";if(go&&d)location.href=d.href;}
 data.forEach(d=>{const a=document.createElement("a");a.className="organ";a.href=d.href;a.dataset.id=d.id;a.innerHTML='<span class="dot"></span><span>'+d.name+'</span><span class="arrow">↗</span>';a.querySelector(".dot").style.background=d.color;a.querySelector(".dot").style.color=d.color;a.addEventListener("mouseenter",()=>choose(d.id));a.addEventListener("focus",()=>choose(d.id));a.addEventListener("click",e=>{e.preventDefault();choose(d.id,true)});list.append(a)});
 try{
- const THREE=await import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js");
- const host=document.querySelector("#body3d"),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,1,.1,50);
- camera.position.set(0,1.38,4.5);camera.lookAt(0,1.38,0);
- const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setClearColor(0x000000,0);host.append(renderer.domElement);
- scene.add(new THREE.AmbientLight(0xffffff,1.6));const key=new THREE.DirectionalLight(0xffffff,2.4);key.position.set(2,3,4);scene.add(key);const rim=new THREE.DirectionalLight(0x6fe3c1,2);rim.position.set(-2,1,-3);scene.add(rim);
- const root=new THREE.Group();scene.add(root);root.scale.setScalar(1.42);root.position.y=-.12;
- const shell=new THREE.MeshPhysicalMaterial({color:0x79d9bd,transparent:true,opacity:.105,roughness:.28,metalness:.08,side:THREE.DoubleSide,clearcoat:.4});
- const ribMat=new THREE.MeshStandardMaterial({color:0x9debd4,transparent:true,opacity:.32,roughness:.32});
- const spineMat=new THREE.MeshStandardMaterial({color:0x6bbfa7,transparent:true,opacity:.42});
- const sphere=new THREE.SphereGeometry(1,40,32);
- function ellipsoid(parent,pos,scale,mat=shell){const m=new THREE.Mesh(sphere,mat);m.position.set(...pos);m.scale.set(...scale);parent.add(m);return m}
- function tube(parent,points,r,mat,segments=32){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,segments,r,10,false),mat);parent.add(mesh);return mesh}
- // Upper body only: clean crop at the waist, with shoulders, chest and arms.
- const profile=[[0,.53],[.18,.54],[.28,.59],[.34,.72],[.36,.91],[.34,1.08],[.31,1.27],[.36,1.40],[.30,1.49],[.18,1.53],[0,1.54]].map(([x,y])=>new THREE.Vector2(x,y));
- const torso=new THREE.Mesh(new THREE.LatheGeometry(new THREE.SplineCurve(profile).getPoints(64),64),shell);torso.scale.set(1.03,1,.78);root.add(torso);
- const breathing=torso;
- // Neck and head
- ellipsoid(root,[0,1.69,0],[.105,.135,.095],shell);
- const neck=ellipsoid(root,[0,1.535,0],[.075,.105,.075],shell);
- // Shoulder caps and arms cropped at mid upper arm (no lower body or legs).
- for(const s of [-1,1]){
-   ellipsoid(root,[s*.34,1.43,0],[.135,.105,.12],shell);
-   tube(root,[[s*.34,1.43,0],[s*.43,1.30,.015],[s*.47,1.12,.025],[s*.48,.91,.04]],.065,shell,36);
-   ellipsoid(root,[s*.48,.91,.04],[.065,.09,.065],shell);
- }
- // Clavicles, sternum and a subtle rib cage visible through the translucent chest.
- tube(root,[[-.31,1.39,.075],[-.18,1.43,.10],[0,1.39,.11],[.18,1.43,.10],[.31,1.39,.075]],.018,ribMat,40);
- tube(root,[[0,1.37,.115],[0,1.20,.13],[0,1.02,.12],[0,.82,.10]],.018,spineMat,32);
- for(let i=0;i<5;i++){
-   const y=1.32-i*.085,half=.23-i*.018,depth=.115-i*.006;
-   for(const s of [-1,1])tube(root,[[0,y,.12],[s*half*.58,y-.015,depth+.025],[s*half,y-.065,depth],[s*half*.93,y-.12,depth-.012]],.009,ribMat,24);
- }
- const organs=new Map(),pickables=[],animated={};
- function organ(id,build){const d=data.find(x=>x.id===id),g=new THREE.Group();g.position.set(...d.pos);const mat=new THREE.MeshPhysicalMaterial({color:d.color,emissive:d.color,emissiveIntensity:.18,roughness:.3,metalness:.04,clearcoat:.45});build(g,mat);g.traverse(o=>{if(o.isMesh){o.userData.organId=id;pickables.push(o)}});root.add(g);organs.set(id,{group:g,mat,data:d});return g;}
- function blob(g,mat,pos,scale,rotation=0){const m=new THREE.Mesh(sphere,mat);m.position.set(...pos);m.scale.set(...scale);m.rotation.z=rotation;g.add(m);return m}
- organ("gehirn",(g,m)=>{blob(g,m,[-.027,0,0],[.055,.052,.06]);blob(g,m,[.027,0,0],[.055,.052,.06]);blob(g,m,[0,-.045,.012],[.035,.028,.04])});
- const lungs=organ("lunge",(g,m)=>{blob(g,m,[-.085,0,0],[.068,.14,.055],-.12);blob(g,m,[-.09,-.07,.008],[.052,.075,.05],-.12);blob(g,m,[.085,0,0],[.068,.14,.055],.12);blob(g,m,[.09,-.07,.008],[.052,.075,.05],.12);tube(g,[[0,.16,.005],[0,.08,.01],[0,-.02,.012]],.012,m,20);});
- const heart=organ("herz",(g,m)=>{blob(g,m,[-.018,.018,.008],[.047,.055,.05],-.25);blob(g,m,[.022,.018,.008],[.047,.055,.05],.25);blob(g,m,[.005,-.025,.018],[.05,.065,.05],-.1);tube(g,[[.005,.07,.005],[.015,.12,0],[.04,.14,0]],.012,m,16);});
- organ("leber",(g,m)=>{blob(g,m,[-.025,.012,0],[.115,.062,.065],-.08);blob(g,m,[.075,-.006,.005],[.075,.047,.058],.12);});
- organ("magen",(g,m)=>{blob(g,m,[.015,.012,.005],[.052,.085,.05],-.25);blob(g,m,[-.025,-.055,.012],[.045,.045,.045],-.45);});
- organ("pankreas",(g,m)=>{blob(g,m,[-.055,0,0],[.075,.025,.025],-.1);blob(g,m,[.025,.005,0],[.075,.022,.023],.08);blob(g,m,[.09,.012,0],[.035,.025,.025]);});
- organ("nieren",(g,m)=>{blob(g,m,[-.075,0,0],[.036,.06,.035],-.25);blob(g,m,[.075,0,0],[.036,.06,.035],.25);});
- organ("darm",(g,m)=>{const colon=new THREE.Group();g.add(colon);tube(colon,[[-.085,.06,0],[-.11,.02,0],[-.11,-.06,0],[-.075,-.085,0],[.075,-.085,0],[.11,-.05,0],[.11,.04,0],[.08,.065,0]],.019,m,72);for(let row=0;row<3;row++){const y=.035-row*.045; tube(colon,[[-.065,y, .012],[-.025,y-.018,.015],[.02,y-.018,.015],[.065,y,.012]],.012,m,32)}});
- // Soft rings beneath the figure
- const ringmat=new THREE.MeshBasicMaterial({color:0x6fe3c1,transparent:true,opacity:.28,side:THREE.DoubleSide});
- for(const [r1,r2] of [[.35,.354],[.5,.503],[.66,.663]]){const ring=new THREE.Mesh(new THREE.RingGeometry(r1,r2,100),ringmat);ring.rotation.x=-Math.PI/2;ring.position.y=.006;root.add(ring)}
- const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();let dragging=false,lastX=0,lastY=0,rotY=0,rotX=0,downX=0,downY=0,hover=null;
- renderer.domElement.style.touchAction="pan-y";renderer.domElement.style.cursor="grab";
- function resize(){const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=w/h<.75?4.6*(.75/(w/h)):4.5;camera.lookAt(0,1.38,0);camera.updateProjectionMatrix()}new ResizeObserver(resize).observe(host);resize();
- function hit(e){const rect=renderer.domElement.getBoundingClientRect();pointer.set((e.clientX-rect.left)/rect.width*2-1,-((e.clientY-rect.top)/rect.height)*2+1);ray.setFromCamera(pointer,camera);const found=ray.intersectObjects(pickables,false)[0];return found?.object.userData.organId||null}
- renderer.domElement.addEventListener("pointerdown",e=>{dragging=true;downX=e.clientX;downY=e.clientY;lastX=e.clientX;lastY=e.clientY;renderer.domElement.setPointerCapture(e.pointerId)});
- renderer.domElement.addEventListener("pointermove",e=>{if(dragging){rotY+=(e.clientX-lastX)*.006;rotX=Math.max(-.25,Math.min(.25,rotX+(e.clientY-lastY)*.003));lastX=e.clientX;lastY=e.clientY}else if(e.pointerType==="mouse"){const id=hit(e);if(id!==hover){hover=id;if(id)choose(id);else choose(null)}tip.textContent=id?data.find(x=>x.id===id).name:"";tip.style.opacity=id?"1":"0";tip.style.left=(e.clientX-host.getBoundingClientRect().left)+"px";tip.style.top=(e.clientY-host.getBoundingClientRect().top)+"px"}});
- renderer.domElement.addEventListener("pointerup",e=>{dragging=false;if(Math.hypot(e.clientX-downX,e.clientY-downY)<7){const id=hit(e);if(id)choose(id,true)}});
- renderer.domElement.addEventListener("pointerleave",()=>{dragging=false;tip.style.opacity="0"});
- const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;let frame;
- function animate(t){frame=requestAnimationFrame(animate);const breath=reduced?0:Math.sin(t*.00135);if(!dragging&&!reduced)rotY+=.00055;root.rotation.y=rotY;root.rotation.x=rotX;breathing.scale.x=1+breath*.012;breathing.scale.z=1+breath*.018;neck.position.y=1.535+breath*.002;lungs.scale.y=1+breath*.055;const pulse=reduced?1:1+Math.pow(Math.max(0,Math.sin(t*.006)),10)*.13;heart.scale.setScalar(pulse);for(const [id,o] of organs){const on=id===active||id===hover;o.mat.emissiveIntensity+=(on?1.15:.18-o.mat.emissiveIntensity)*.12;if(id!=="herz")o.group.scale.setScalar(on?1.13:1);else if(on)o.group.scale.setScalar(pulse*1.13)}renderer.render(scene,camera)}animate();
- window.addEventListener("beforeunload",()=>{cancelAnimationFrame(frame);renderer.dispose()});
+ await import("https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js");
+ const host=document.querySelector("#body3d");
+ host.innerHTML=`<model-viewer
+   src="https://tevy.dev/models/skeleton/v1/lod0.glb"
+   alt="Realistisches, animiertes menschliches 3D-Skelett"
+   camera-controls
+   touch-action="pan-y"
+   auto-rotate
+   auto-rotate-delay="1200"
+   rotation-per-second="12deg"
+   autoplay
+   animation-name="idle"
+   camera-target="0m 0.92m 0m"
+   camera-orbit="0deg 78deg 2.7m"
+   field-of-view="32deg"
+   min-camera-orbit="auto 25deg auto"
+   max-camera-orbit="auto 155deg auto"
+   shadow-intensity="0.7"
+   exposure="1.05"
+   interaction-prompt="none"
+   loading="eager"
+   reveal="auto"
+   style="width:100%;height:100%;min-height:500px;background:transparent;--poster-color:transparent;--progress-bar-color:#6fe3c1;--progress-mask:transparent">
+   <div slot="poster" style="color:#a8cdbf;text-align:center;padding:30px">3D-Skelett wird geladen …</div>
+ </model-viewer>`;
+ const model=host.querySelector("model-viewer");
+ model.addEventListener("load",()=>{hint.textContent="Das Skelett ist geladen. Ziehe mit der Maus oder dem Finger, um es zu drehen. Mit Scrollen kannst du zoomen.";});
+ model.addEventListener("error",()=>{hint.textContent="Das 3D-Modell konnte nicht geladen werden. Prüfe bitte die Internetverbindung.";});
+}catch(err){console.error(err);document.querySelector("#body3d").innerHTML='<div style="height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#a8cdbf">Das 3D-Skelett konnte nicht geladen werden. Bitte prüfe die Internetverbindung.</div>'}
 }catch(err){console.error(err);document.querySelector("#body3d").innerHTML='<div style="height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#a8cdbf">Das 3D-Modell konnte nicht geladen werden. Bitte prüfe die Internetverbindung oder verwende die Organliste.</div>'}
 </script>
 </body></html>
