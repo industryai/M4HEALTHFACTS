@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09251f"><title>M4healthfacts – Startseitenentwurf</title>
+<style>
+:root{color-scheme:dark;--bg:#081f1b;--panel:#10352e;--mint:#6fe3c1;--text:#e8f5ef;--muted:#a8cdbf;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.top{height:76px;border-bottom:1px solid #ffffff18;background:#081f1beF;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,76px);position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:42px;height:42px;border-radius:14px;background:#176451;display:grid;place-items:center;font-size:22px}.brand b{display:block;font-size:18px;letter-spacing:-.4px}.brand small{font-size:9px;letter-spacing:2px;color:#8fb4a6;text-transform:uppercase}
+nav{display:flex;gap:28px;color:#bdd7cc;font-size:13px;font-weight:650}nav a:hover,.back:hover{color:var(--mint)}.back{border:1px solid #ffffff30;border-radius:999px;padding:11px 17px;font-size:12px;font-weight:700}
+.hero{min-height:calc(100svh - 76px);background:radial-gradient(ellipse at 75% 46%,#17493f 0%,#0e3029 45%,#081f1b 80%);overflow:hidden}
+.wrap{width:min(1440px,100%);margin:auto;padding:30px clamp(20px,5vw,76px) 42px;display:grid;grid-template-columns:minmax(285px,380px) minmax(0,1fr);gap:20px;align-items:center;min-height:calc(100svh - 76px)}
+.kicker{font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--mint)}h1{font-family:Georgia,serif;font-size:clamp(38px,4vw,58px);line-height:1.04;letter-spacing:-1.6px;margin:17px 0 16px;color:#fff}.intro{font-size:15px;line-height:1.8;color:var(--muted);max-width:370px;margin:0 0 24px}
+.organ-list{display:grid;gap:7px}.organ{display:flex;align-items:center;gap:12px;padding:11px 13px;border:1px solid var(--line);border-radius:13px;background:#ffffff08;color:#d4e9df;font-size:13px;font-weight:650;transition:.2s}.organ:hover,.organ.active{background:#ffffff16;border-color:#6fe3c17a;color:white;transform:translateX(3px)}.dot{width:10px;height:10px;border-radius:50%;box-shadow:0 0 15px currentColor}.arrow{margin-left:auto;color:#ffffff55}.organ.active .arrow{color:var(--mint)}
+.hint{min-height:42px;margin:17px 0 0;color:#8fc9b4;font-size:12px;line-height:1.6}
+.visual{height:min(76vh,760px);min-height:500px;position:relative}.visual:before{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid #6fe3c120;border-radius:50%;left:19%;top:15%;box-shadow:0 0 90px #6fe3c10d,inset 0 0 70px #6fe3c10b}.visual:after{content:"";position:absolute;width:48%;aspect-ratio:1;border:1px solid #6fe3c11b;border-radius:50%;left:26%;top:22%}
+#body3d{position:absolute;inset:0;z-index:1}.tip{position:absolute;z-index:2;pointer-events:none;opacity:0;background:#f3fff8;color:#123d35;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:800;transform:translate(-50%,-130%);transition:opacity .15s}
+.note{position:absolute;right:4%;bottom:3%;z-index:2;color:#8fc9b4;font-size:11px;letter-spacing:.3px}
+footer{padding:26px clamp(20px,5vw,76px);border-top:1px solid #ffffff18;color:#8fb4a6;font-size:11px;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:900px){nav{display:none}.wrap{grid-template-columns:1fr;gap:0;padding-top:34px}.copy{max-width:650px}.intro{max-width:560px}.organ-list{grid-template-columns:repeat(2,minmax(0,1fr))}.visual{height:58vh;min-height:420px;order:-1}.copy{order:1}.hint{min-height:0}}
+@media(max-width:560px){.top{height:68px;padding:0 16px}.back{padding:9px 12px;font-size:11px}.brand b{font-size:16px}.wrap{padding:20px 16px 30px}.visual{height:48vh;min-height:330px;max-height:440px;margin:0 -8px}.organ-list{grid-template-columns:1fr 1fr;gap:6px}.organ{padding:10px 9px;font-size:11px;gap:8px}.dot{width:8px;height:8px}h1{font-size:39px}.intro{font-size:14px}.note{right:7%;bottom:1%}footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="/"><span class="logo">♡</span><span><b>M4healthfacts</b><small>Gesundheit verstehen</small></span></a>
+<nav><a href="/gesundheitswissen">Gesundheitswissen</a><a href="/ratgeber">Ratgeber</a><a href="/gesundheitslexikon">Lexikon A–Z</a><a href="https://www.youtube.com/@M4healthfacts" target="_blank" rel="noopener">YouTube</a><a href="/ueber-uns">Über uns</a></nav>
+<a class="back" href="/">Zur aktuellen Website ↗</a>
+</header>
+<main class="hero"><div class="wrap">
+<section class="copy">
+<div class="kicker">Interaktiver Körper · Startseitenkonzept</div>
+<h1>Womit beginnt dein Körper heute?</h1>
+<p class="intro">Entdecke Gesundheit aus einer neuen Perspektive. Wähle einen Körperbereich oder klicke direkt auf ein Organ im 3D-Modell – und gelange zu passenden Informationen und Ratgebern.</p>
+<div class="organ-list" id="organList"></div>
+<p class="hint" id="hint" aria-live="polite">Tipp: Drehe das Modell mit Maus oder Finger. Wähle ein Organ, um mehr zu erfahren.</p>
+</section>
+<section class="visual" aria-label="Interaktives 3D-Körpermodell"><div id="body3d"></div><div class="tip" id="tip"></div><div class="note">3D-MODELL · ZUM DREHEN ZIEHEN</div></section>
+</div></main>
+<footer><span>© <span id="year"></span> M4healthfacts · Startseiten-Testentwurf</span><span>Dieser Entwurf verändert nicht die bestehende Startseite.</span></footer>
+<script type="module">
+const data=[
+{id:"gehirn",name:"Gehirn & Nerven",desc:"Schlaf, Stress und seelisches Wohlbefinden.",href:"/schlaf-psyche",color:"#c79ad6",pos:[0,1.66,.08]},
+{id:"lunge",name:"Lunge & Atemwege",desc:"Erkältung, Husten und Atemwege.",href:"/ratgeber/hausmittel-erkaeltung-was-hilft",color:"#f0a9a4",pos:[0,1.34,.1]},
+{id:"herz",name:"Herz & Kreislauf",desc:"Blutdruck, Cholesterin und Gefäße.",href:"/herz-kreislauf",color:"#dc4a5f",pos:[.05,1.27,.19]},
+{id:"leber",name:"Leber",desc:"Fettleber und Lebergesundheit.",href:"/ratgeber/fettleber-masld",color:"#d77d55",pos:[-.09,1.16,.16]},
+{id:"magen",name:"Magen",desc:"Gastritis, Reflux und Sodbrennen.",href:"/ratgeber/gastritis-magenschleimhautentzuendung",color:"#eaa27f",pos:[.08,1.1,.17]},
+{id:"pankreas",name:"Bauchspeicheldrüse",desc:"Blutzucker und Insulin verstehen.",href:"/ratgeber/blutzucker-insulinresistenz",color:"#e8c56c",pos:[0,1.04,.13]},
+{id:"nieren",name:"Nieren",desc:"Nierenfunktion und Blutdruck.",href:"/ratgeber/blutdruck-verstehen",color:"#a8453f",pos:[-.13,1.02,-.02]},
+{id:"darm",name:"Darm & Verdauung",desc:"Mikrobiom, Ballaststoffe und Verdauung.",href:"/ratgeber/darmmikrobiom-ernaehrung",color:"#e6a58b",pos:[0,.96,.16]}
+];
+const list=document.querySelector("#organList"),hint=document.querySelector("#hint"),tip=document.querySelector("#tip");
+document.querySelector("#year").textContent=new Date().getFullYear();
+let active=null;
+function choose(id,go=false){active=id;const d=data.find(x=>x.id===id);document.querySelectorAll(".organ").forEach(el=>el.classList.toggle("active",el.dataset.id===id));hint.textContent=d?d.desc:"Tipp: Drehe das Modell mit Maus oder Finger. Wähle ein Organ, um mehr zu erfahren.";if(go&&d)location.href=d.href;}
+data.forEach(d=>{const a=document.createElement("a");a.className="organ";a.href=d.href;a.dataset.id=d.id;a.innerHTML='<span class="dot"></span><span>'+d.name+'</span><span class="arrow">↗</span>';a.querySelector(".dot").style.background=d.color;a.querySelector(".dot").style.color=d.color;a.addEventListener("mouseenter",()=>choose(d.id));a.addEventListener("focus",()=>choose(d.id));a.addEventListener("click",e=>{e.preventDefault();choose(d.id,true)});list.append(a)});
+try{
+ const THREE=await import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js");
+ const host=document.querySelector("#body3d"),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,1,.1,50);
+ camera.position.set(0,1.02,4.2);
+ const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setClearColor(0x000000,0);host.append(renderer.domElement);
+ scene.add(new THREE.AmbientLight(0xffffff,1.6));const key=new THREE.DirectionalLight(0xffffff,2.4);key.position.set(2,3,4);scene.add(key);const rim=new THREE.DirectionalLight(0x6fe3c1,2);rim.position.set(-2,1,-3);scene.add(rim);
+ const root=new THREE.Group();scene.add(root);
+ const shell=new THREE.MeshStandardMaterial({color:0x6fe3c1,transparent:true,opacity:.16,roughness:.3,metalness:.15,side:THREE.DoubleSide});
+ const solid=new THREE.MeshStandardMaterial({color:0x7adfc0,transparent:true,opacity:.19,roughness:.35,metalness:.12});
+ const sphere=new THREE.SphereGeometry(1,32,24);
+ function ellipsoid(parent,pos,scale,mat=shell){const m=new THREE.Mesh(sphere,mat);m.position.set(...pos);m.scale.set(...scale);parent.add(m);return m}
+ function link(a,b,r,mat=shell){const v1=new THREE.Vector3(...a),v2=new THREE.Vector3(...b),dir=v2.clone().sub(v1),m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,dir.length(),16),mat);m.position.copy(v1).add(v2).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.normalize());root.add(m)}
+ // Translucent anatomical silhouette
+ const profile=[[0,.78],[.13,.8],[.19,.9],[.18,1.02],[.16,1.17],[.17,1.34],[.15,1.48],[.08,1.52],[0,1.53]].map(([x,y])=>new THREE.Vector2(x,y));
+ const torso=new THREE.Mesh(new THREE.LatheGeometry(new THREE.SplineCurve(profile).getPoints(48),48),shell);torso.scale.set(1.25,1,.72);root.add(torso);
+ ellipsoid(root,[0,1.66,0],[.095,.12,.09]);link([0,1.52,0],[0,1.57,0],.045);
+ for(const s of [-1,1]){ellipsoid(root,[s*.22,1.44,0],[.06,.06,.06]);link([s*.23,1.43,0],[s*.30,1.14,.02],.042);link([s*.30,1.14,.02],[s*.35,.87,.04],.034);ellipsoid(root,[s*.35,.84,.04],[.035,.07,.03]);link([s*.09,.85,0],[s*.105,.47,.01],.073);link([s*.105,.47,.01],[s*.105,.09,0],.052);ellipsoid(root,[s*.105,.035,.04],[.05,.03,.08]);}
+ const organs=new Map(),pickables=[];
+ function organ(id,build){const d=data.find(x=>x.id===id),g=new THREE.Group();g.position.set(...d.pos);const mat=new THREE.MeshStandardMaterial({color:d.color,emissive:d.color,emissiveIntensity:.3,roughness:.35,metalness:.08});build(g,mat);g.traverse(o=>{if(o.isMesh){o.userData.organId=id;pickables.push(o)}});root.add(g);organs.set(id,{group:g,mat,data:d});}
+ function blob(g,mat,pos,scale){const m=new THREE.Mesh(sphere,mat);m.position.set(...pos);m.scale.set(...scale);g.add(m)}
+ organ("gehirn",(g,m)=>{blob(g,m,[-.03,0,0],[.052,.06,.06]);blob(g,m,[.03,0,0],[.052,.06,.06])});
+ organ("lunge",(g,m)=>{blob(g,m,[-.09,0,0],[.065,.13,.06]);blob(g,m,[.09,0,0],[.065,.13,.06])});
+ organ("herz",(g,m)=>{blob(g,m,[0,0,0],[.052,.07,.05]);blob(g,m,[.025,-.04,0],[.035,.04,.035])});
+ organ("leber",(g,m)=>{blob(g,m,[0,0,0],[.12,.06,.07]);blob(g,m,[.1,-.01,0],[.05,.04,.05])});
+ organ("magen",(g,m)=>{blob(g,m,[0,0,0],[.06,.08,.05]);blob(g,m,[-.04,-.04,0],[.035,.035,.035])});
+ organ("pankreas",(g,m)=>{blob(g,m,[0,0,0],[.11,.025,.025])});
+ organ("nieren",(g,m)=>{blob(g,m,[-.07,0,0],[.03,.05,.025]);blob(g,m,[.07,0,0],[.03,.05,.025])});
+ organ("darm",(g,m)=>{const curve=new THREE.CatmullRomCurve3([[-.08,-.05,0],[-.09,.03,0],[-.06,.07,0],[.06,.07,0],[.09,.03,0],[.08,-.05,0]].map(p=>new THREE.Vector3(...p)));const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,48,.018,10,false),m);g.add(mesh);});
+ // Soft rings beneath the figure
+ const ringmat=new THREE.MeshBasicMaterial({color:0x6fe3c1,transparent:true,opacity:.28,side:THREE.DoubleSide});
+ for(const [r1,r2] of [[.35,.354],[.5,.503],[.66,.663]]){const ring=new THREE.Mesh(new THREE.RingGeometry(r1,r2,100),ringmat);ring.rotation.x=-Math.PI/2;ring.position.y=.006;root.add(ring)}
+ const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();let dragging=false,lastX=0,lastY=0,rotY=0,rotX=0,downX=0,downY=0,hover=null;
+ renderer.domElement.style.touchAction="pan-y";renderer.domElement.style.cursor="grab";
+ function resize(){const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=w/h<.75?4.2*(.75/(w/h)):4.2;camera.updateProjectionMatrix()}new ResizeObserver(resize).observe(host);resize();
+ function hit(e){const rect=renderer.domElement.getBoundingClientRect();pointer.set((e.clientX-rect.left)/rect.width*2-1,-((e.clientY-rect.top)/rect.height)*2+1);ray.setFromCamera(pointer,camera);const found=ray.intersectObjects(pickables,false)[0];return found?.object.userData.organId||null}
+ renderer.domElement.addEventListener("pointerdown",e=>{dragging=true;downX=e.clientX;downY=e.clientY;lastX=e.clientX;lastY=e.clientY;renderer.domElement.setPointerCapture(e.pointerId)});
+ renderer.domElement.addEventListener("pointermove",e=>{if(dragging){rotY+=(e.clientX-lastX)*.006;rotX=Math.max(-.25,Math.min(.25,rotX+(e.clientY-lastY)*.003));lastX=e.clientX;lastY=e.clientY}else if(e.pointerType==="mouse"){const id=hit(e);if(id!==hover){hover=id;if(id)choose(id);else choose(null)}tip.textContent=id?data.find(x=>x.id===id).name:"";tip.style.opacity=id?"1":"0";tip.style.left=(e.clientX-host.getBoundingClientRect().left)+"px";tip.style.top=(e.clientY-host.getBoundingClientRect().top)+"px"}});
+ renderer.domElement.addEventListener("pointerup",e=>{dragging=false;if(Math.hypot(e.clientX-downX,e.clientY-downY)<7){const id=hit(e);if(id)choose(id,true)}});
+ renderer.domElement.addEventListener("pointerleave",()=>{dragging=false;tip.style.opacity="0"});
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;let frame;
+ function animate(t){frame=requestAnimationFrame(animate);if(!dragging&&!reduced)rotY+=.0007;root.rotation.y=rotY;root.rotation.x=rotX;for(const [id,o] of organs){const on=id===active||id===hover;o.mat.emissiveIntensity+=(on?1.05:.3-o.mat.emissiveIntensity)*.12;o.group.scale.setScalar(on?1.13:1)}renderer.render(scene,camera)}animate();
+ window.addEventListener("beforeunload",()=>{cancelAnimationFrame(frame);renderer.dispose()});
+}catch(err){console.error(err);document.querySelector("#body3d").innerHTML='<div style="height:100%;display:grid;place-items:center;text-align:center;padding:25px;color:#a8cdbf">Das 3D-Modell konnte nicht geladen werden. Bitte prüfe die Internetverbindung oder verwende die Organliste.</div>'}
+</script>
+</body></html>
