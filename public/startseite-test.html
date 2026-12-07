@@ -44,8 +44,8 @@ footer{padding:26px clamp(20px,5vw,76px);border-top:1px solid #ffffff18;color:#8
  alt="Realistisches menschliches Oberkörper-Skelett mit interaktiven Organ-Markierungen"
  camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2200"
  rotation-per-second="2deg"
- camera-target="0m 0.955m 0m" camera-orbit="0deg 82deg 1.95m"
- field-of-view="25deg" min-camera-orbit="auto 65deg 1.55m" max-camera-orbit="auto 105deg 2.35m"
+ camera-target="auto auto auto" camera-orbit="0deg 82deg 3.05m"
+ field-of-view="30deg" min-camera-orbit="auto 65deg 2.55m" max-camera-orbit="auto 105deg 3.85m"
  shadow-intensity="0.8" exposure="1.1" interaction-prompt="none" loading="eager" reveal="auto"
  style="display:block;width:100%;height:100%;min-height:580px;background:transparent;--poster-color:transparent;--progress-bar-color:#6fe3c1">
  <div slot="poster" style="color:#a8cdbf;text-align:center;padding:30px">3D-Skelett wird geladen …</div>
@@ -81,7 +81,7 @@ model.addEventListener("load",()=>{
  const center=model.getBoundingBoxCenter(),size=model.getDimensions();
  // Center the skeleton and frame its complete upper torso at a stable, useful size.
  model.cameraTarget=`${center.x}m ${center.y}m ${center.z}m`;
- model.cameraOrbit=`0deg 82deg ${Math.max(size.y*1.02,1.9)}m`;
+ model.cameraOrbit=`0deg 82deg ${Math.max(size.y*1.65,3.05)}m`;
  hint.textContent="Das Skelett ist geladen. Ziehe mit der Maus oder dem Finger, um es zu drehen. Mit Scrollen kannst du begrenzt zoomen.";
 });
 model.addEventListener("error",()=>{hint.textContent="Das 3D-Modell konnte nicht geladen werden. Prüfe bitte die Internetverbindung.";});
