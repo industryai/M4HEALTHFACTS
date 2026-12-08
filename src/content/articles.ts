@@ -5855,6 +5855,123 @@ export const articles: Article[] = [
       { title: "Früherkennung von Krankheiten im Erwachsenenleben", publisher: "gesund.bund.de", url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/vorsorge-und-frueherkennung/default-91fcf3192114f791799b20ab51c0a639", accessed: "2026-12-08" }
     ]
   },
+
+  {
+    slug: "schilddruesenfunktion-werte-stoerungen",
+    title: "Schilddrüse: Funktion, Blutwerte und häufige Störungen",
+    category: "koerper-gesundheit",
+    tags: ["Schilddrüse", "TSH", "fT3", "fT4", "Hashimoto", "Überfunktion"],
+    intro: "Die Schilddrüse bildet Hormone, die zahlreiche Stoffwechselvorgänge beeinflussen. Beschwerden und Laborwerte lassen sich jedoch nicht isoliert deuten. Dieser Ratgeber erklärt Aufgaben, Unter- und Überfunktion sowie die wichtigsten Schritte der ärztlichen Abklärung.",
+    excerpt: "Was TSH, fT3 und fT4 bedeuten, welche Störungen häufig sind und warum einzelne Laborwerte keine Selbstdiagnose erlauben.",
+    readingMinutes: 8,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Die Schilddrüsenhormone T4 und T3 beeinflussen unter anderem Energieumsatz, Wärmehaushalt und Herz-Kreislauf-Funktion.",
+      "TSH wird in der Hirnanhangdrüse gebildet und steuert die Hormonproduktion der Schilddrüse.",
+      "Ein auffälliger TSH-Wert allein beweist keine behandlungsbedürftige Erkrankung.",
+      "Hashimoto-Thyreoiditis ist eine häufige Ursache einer erworbenen Schilddrüsenunterfunktion.",
+      "Jod ist notwendig, aber hoch dosierte Jodpräparate sind nicht für jede Person sinnvoll."
+    ],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat die Schilddrüse?", paragraphs: [
+        "Die Schilddrüse liegt vorne am Hals und bildet vor allem die Hormone Thyroxin (T4) und Trijodthyronin (T3). Diese beeinflussen unter anderem den Energieverbrauch, die Wärmeproduktion, den Herzschlag und zahlreiche Entwicklungs- und Stoffwechselprozesse.",
+        "Für die Hormonbildung benötigt die Schilddrüse Jod. Die Steuerung erfolgt über einen Regelkreis: Die Hirnanhangdrüse (Hypophyse) bildet TSH. Dieses Hormon regt die Schilddrüse zur Produktion von T4 und T3 an. Sinkt die Menge der Schilddrüsenhormone, steigt TSH meist an; bei hohen Hormonwerten wird weniger TSH ausgeschüttet."
+      ] },
+      { id: "unterfunktion", heading: "Schilddrüsenunterfunktion (Hypothyreose)", paragraphs: [
+        "Bei einer Unterfunktion produziert die Schilddrüse zu wenige Hormone. Mögliche Beschwerden sind Müdigkeit, Kälteempfindlichkeit, Verstopfung, trockene Haut, verlangsamter Puls oder eine Gewichtszunahme. Diese Anzeichen sind unspezifisch und können viele andere Ursachen haben.",
+        "Eine häufige Ursache ist die Hashimoto-Thyreoiditis. Dabei richtet sich eine Autoimmunreaktion gegen Schilddrüsengewebe. Auch Operationen, Radiojodtherapie, bestimmte Medikamente oder eine unzureichende Jodversorgung können eine Unterfunktion begünstigen."
+      ] },
+      { id: "ueberfunktion", heading: "Schilddrüsenüberfunktion (Hyperthyreose)", paragraphs: [
+        "Bei einer Überfunktion stehen zu viele Schilddrüsenhormone zur Verfügung. Mögliche Anzeichen sind Herzklopfen, innere Unruhe, Schwitzen, Zittern, Schlafprobleme und ungewollter Gewichtsverlust. Auch hier gilt: Einzelne Symptome reichen nicht für eine Diagnose.",
+        "Mögliche Ursachen sind unter anderem Morbus Basedow, autonome Schilddrüsenbereiche oder eine Schilddrüsenentzündung. Die Behandlung richtet sich nach der Ursache und kann Medikamente, Radiojodtherapie oder eine Operation umfassen."
+      ] },
+      { id: "blutwerte", heading: "TSH, fT4 und fT3 richtig einordnen", paragraphs: [
+        "TSH ist häufig der erste Laborwert bei Verdacht auf eine Funktionsstörung. Bei auffälligem TSH werden je nach Situation die freien Hormone fT4 und gegebenenfalls fT3 ergänzt. Bei Verdacht auf eine Autoimmunerkrankung können Antikörper wie TPO-AK untersucht werden.",
+        "Referenzbereiche unterscheiden sich zwischen Laboren und können unter anderem von Alter, Schwangerschaft, Medikamenten und Begleiterkrankungen beeinflusst werden. Ein einzelner Wert außerhalb des Referenzbereichs bedeutet nicht automatisch, dass eine Behandlung nötig ist. Entscheidend sind Verlauf, Beschwerden und weitere Befunde.",
+        "Ein allgemeines TSH-Screening bei beschwerdefreien Erwachsenen wird nicht pauschal empfohlen. Untersuchungen sollten sich an Beschwerden, Vorgeschichte und konkreten Risikofaktoren orientieren."
+      ] },
+      { id: "untersuchungen", heading: "Wie wird eine Schilddrüsenerkrankung abgeklärt?", paragraphs: [
+        "Die Abklärung beginnt mit einem Gespräch über Beschwerden, Vorerkrankungen und eingenommene Medikamente oder Nahrungsergänzungsmittel. Es folgen je nach Fragestellung eine körperliche Untersuchung und Bluttests. Ultraschall kann Größe, Struktur und Knoten der Schilddrüse beurteilen. Weitere Untersuchungen sind nur bei bestimmten Fragestellungen erforderlich.",
+        "Schilddrüsenknoten sind relativ häufig und nicht automatisch bösartig oder hormonell aktiv. Ob Kontrollen oder weitere Diagnostik nötig sind, hängt unter anderem von Ultraschallmerkmalen, Größe und klinischem Kontext ab."
+      ] },
+      { id: "behandlung", heading: "Behandlung und Alltag", paragraphs: [
+        "Eine Unterfunktion wird häufig mit Levothyroxin behandelt. Dosis und Verlaufskontrollen werden individuell festgelegt. Bei einer Überfunktion kommen abhängig von der Ursache beispielsweise Thyreostatika, Radiojodtherapie oder eine Operation infrage. Medikamente sollten nicht eigenständig begonnen, abgesetzt oder verändert werden.",
+        "Jod ist ein notwendiger Nährstoff, aber zusätzliche hoch dosierte Präparate sind nicht automatisch hilfreich und können bei bestimmten Schilddrüsenerkrankungen ungünstig sein. Besprechen Sie Supplemente und jodhaltige Arzneimittel mit Ihrer behandelnden Praxis, besonders bei bekannter Schilddrüsenerkrankung."
+      ] },
+      { id: "warnzeichen", heading: "Wann ist ärztliche Abklärung wichtig?", paragraphs: [
+        "Lassen Sie anhaltende Beschwerden wie Herzrasen, unerklärliche Gewichtsveränderungen, ausgeprägte Müdigkeit oder eine sichtbare beziehungsweise tastbare Schwellung am Hals ärztlich beurteilen. Bei starkem Herzrasen mit Brustschmerz, Atemnot, Ohnmacht oder ausgeprägter Kreislaufstörung ist eine sofortige medizinische Abklärung erforderlich."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Laborwerte sollten immer im Zusammenhang mit Beschwerden, Vorgeschichte und weiteren Befunden beurteilt werden."
+      ] }
+    ],
+    sources: [
+      { title: "Schilddrüsenunterfunktion", publisher: "gesund.bund.de", url: "https://gesund.bund.de/schilddruesenunterfunktion", accessed: "2026-12-08" },
+      { title: "Schilddrüsenunterfunktion (Hypothyreose)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/schilddruesenunterfunktion-hypothyreose.html", accessed: "2026-12-08" },
+      { title: "Labordiagnostik Hypothyreose", publisher: "Kassenärztliche Bundesvereinigung (KBV)", url: "https://www.kbv.de/praxis/patientenversorgung/labordiagnostik/hypothyreose", accessed: "2026-12-08" },
+      { title: "Jod: Bedeutung für die Schilddrüse, Bedarf und Versorgung", publisher: "M4HealthFacts", url: "https://m4healthfacts.pages.dev/gesundheitswissen/jod-schilddruese-bedarf", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "chronische-nierenkrankheit-erkennen",
+    title: "Chronische Nierenkrankheit: Risiken, eGFR und Vorsorge",
+    category: "koerper-gesundheit",
+    tags: ["Nieren", "Nierenfunktion", "eGFR", "Kreatinin", "Albuminurie", "Blutdruck"],
+    intro: "Chronische Nierenerkrankungen bleiben lange unbemerkt. Blut- und Urinuntersuchungen können eine eingeschränkte Funktion frühzeitig erkennen. Dieser Ratgeber erklärt wichtige Risikofaktoren, Laborwerte und Möglichkeiten, das Fortschreiten zu bremsen.",
+    excerpt: "Wie eGFR und Albumin im Urin beurteilt werden, wer ein erhöhtes Risiko hat und welche Maßnahmen die Nieren schützen können.",
+    readingMinutes: 9,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Eine chronische Nierenkrankheit liegt vor, wenn Nierenschäden oder Funktionsstörungen länger als drei Monate bestehen.",
+      "Diabetes mellitus und Bluthochdruck gehören zu den häufigsten Ursachen.",
+      "Zur Beurteilung werden meist eGFR aus dem Blut und Albumin im Urin gemeinsam betrachtet.",
+      "Frühe Stadien verursachen häufig keine eindeutigen Beschwerden.",
+      "Blutdruck- und Diabetesbehandlung sowie ein vorsichtiger Umgang mit potenziell nierenschädigenden Medikamenten sind wichtige Bausteine."
+    ],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben haben die Nieren?", paragraphs: [
+        "Die Nieren filtern Abbauprodukte und überschüssige Flüssigkeit aus dem Blut und bilden Urin. Außerdem regulieren sie den Wasser- und Elektrolythaushalt, wirken an der Blutdruckregulation mit und unterstützen Blutbildung und Knochenstoffwechsel.",
+        "Eine eingeschränkte Nierenfunktion kann deshalb Auswirkungen auf viele Organsysteme haben. Die Erkrankung entwickelt sich häufig schleichend und bleibt anfangs ohne auffällige Symptome."
+      ] },
+      { id: "definition", heading: "Was bedeutet chronische Nierenkrankheit?", paragraphs: [
+        "Von einer chronischen Nierenkrankheit spricht man, wenn eine Schädigung der Nieren oder eine eingeschränkte Nierenfunktion länger als drei Monate besteht. Das Ausmaß kann sehr unterschiedlich sein: Manche Betroffene haben über Jahre stabile Werte, bei anderen nimmt die Funktion weiter ab.",
+        "Zu den häufigsten Ursachen zählen Diabetes mellitus und Bluthochdruck. Weitere Auslöser können entzündliche Nierenerkrankungen, erbliche Erkrankungen, Abflussstörungen oder eine langfristige Belastung durch bestimmte Medikamente sein."
+      ] },
+      { id: "symptome", heading: "Warum bleibt die Erkrankung oft lange unbemerkt?", paragraphs: [
+        "In frühen Stadien können die Nieren ihre Aufgaben trotz beginnender Schädigung noch ausreichend erfüllen. Beschwerden treten deshalb häufig erst später auf und sind nicht spezifisch. Möglich sind beispielsweise Wassereinlagerungen an Beinen oder im Gesicht, Müdigkeit, Appetitlosigkeit, Juckreiz, Übelkeit oder Atemnot.",
+        "Solche Beschwerden können zahlreiche Ursachen haben. Umgekehrt schließt das Fehlen von Symptomen eine Nierenerkrankung nicht aus."
+      ] },
+      { id: "laborwerte", heading: "eGFR, Kreatinin und Albumin im Urin", paragraphs: [
+        "Im Blut wird häufig Kreatinin gemessen. Aus diesem Wert sowie weiteren Angaben wie Alter und Geschlecht wird die geschätzte glomeruläre Filtrationsrate (eGFR) berechnet. Sie beschreibt, wie gut die Nieren das Blut filtern. Ein einzelner eGFR-Wert reicht jedoch nicht immer aus, um eine chronische Erkrankung festzustellen.",
+        "Zusätzlich wird der Urin auf Albumin untersucht. Albumin ist ein Bluteiweiß, das bei geschädigten Nieren vermehrt in den Urin gelangen kann. Die Kombination aus eGFR und Albuminausscheidung hilft, Risiko und Verlauf besser einzuschätzen.",
+        "Für die Diagnose ist entscheidend, ob Auffälligkeiten über mindestens drei Monate bestehen oder andere Hinweise auf eine chronische Nierenschädigung vorliegen. Messwerte können durch akute Erkrankungen, Flüssigkeitshaushalt, Muskelmasse und Medikamente beeinflusst werden."
+      ] },
+      { id: "risikogruppen", heading: "Wer sollte die Nieren kontrollieren lassen?", paragraphs: [
+        "Menschen mit Diabetes mellitus oder Bluthochdruck haben ein erhöhtes Risiko und sollten mit ihrer Hausarztpraxis besprechen, in welchen Abständen Blut- und Urinwerte kontrolliert werden. Auch bei bekannten Nierenerkrankungen, Herz-Kreislauf-Erkrankungen oder auffälligen früheren Befunden können Kontrollen sinnvoll sein.",
+        "Der Gesundheits-Check-up für gesetzlich Versicherte kann Hinweise auf bislang unerkannte Erkrankungen liefern. Welche Untersuchungen im individuellen Fall erforderlich sind, richtet sich nach Alter, Risikoprofil und Vorgeschichte."
+      ] },
+      { id: "schutz", heading: "Was schützt die Nieren?", paragraphs: [
+        "Wichtig ist eine gute Behandlung von Bluthochdruck und Diabetes. Regelmäßige Bewegung, ausgewogene Ernährung, Rauchverzicht und die Vermeidung von starkem Übergewicht können helfen, wichtige Risikofaktoren zu reduzieren. Bei bestehender Nierenerkrankung werden Ernährung, Trinkmenge und Medikamente an das Krankheitsstadium angepasst.",
+        "Nehmen Sie Schmerzmittel wie Ibuprofen oder Diclofenac nicht über längere Zeit oder in hohen Dosen ohne medizinische Rücksprache ein. Das Risiko hängt unter anderem von Dosis, Dauer, Flüssigkeitshaushalt und Vorerkrankungen ab. Auch frei verkäufliche Präparate und Nahrungsergänzungsmittel sollten bei eingeschränkter Nierenfunktion mit Arztpraxis oder Apotheke abgestimmt werden.",
+        "Eine pauschale Trinkmenge oder strenge Diät ist nicht für alle Menschen mit Nierenerkrankung geeignet. Insbesondere Eiweiß-, Kalium- oder Phosphatbeschränkungen müssen individuell begründet und begleitet werden."
+      ] },
+      { id: "behandlung", heading: "Behandlung und Verlauf", paragraphs: [
+        "Die Behandlung richtet sich nach Ursache, eGFR, Albuminausscheidung und Begleiterkrankungen. Häufig gehören eine konsequente Blutdruckkontrolle, eine gute Diabetesbehandlung und Medikamente zum Schutz von Nieren und Herz dazu. Kontrollen helfen, Veränderungen rechtzeitig zu erkennen und die Therapie anzupassen.",
+        "Bei weit fortgeschrittener Erkrankung können Dialyse oder eine Nierentransplantation notwendig werden. Das betrifft nicht alle Betroffenen; eine frühzeitige Diagnose und passende Behandlung können das Fortschreiten oft verlangsamen."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag ersetzt keine ärztliche Beratung. Auffällige Kreatinin-, eGFR- oder Urinwerte sollten medizinisch eingeordnet und bei Bedarf kontrolliert werden. Medikamente nicht eigenständig absetzen oder verändern."
+      ] }
+    ],
+    sources: [
+      { title: "Chronische Nierenerkrankung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/chronische-nierenerkrankung", accessed: "2026-12-08" },
+      { title: "Chronische Nierenkrankheit (Niereninsuffizienz)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/chronische-nierenkrankheit-niereninsuffizienz.html", accessed: "2026-12-08" },
+      { title: "Wie verläuft eine chronische Nierenkrankheit?", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/wie-verlaeuft-eine-chronische-nierenkrankheit-niereninsuffizienz.html", accessed: "2026-12-08" },
+      { title: "Patienteninformation: Chronische Nierenkrankheit Stadium 1–3", publisher: "DEGAM", url: "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-046_Erhoehter%20TSH-Wert%20in%20der%20Hausarztpraxis/oeffentlich/S2k%20LL%20TSH%202023%20Patinfo%20A5%20RZ.pdf", accessed: "2026-12-08" }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
