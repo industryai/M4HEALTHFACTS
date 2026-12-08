@@ -5972,6 +5972,72 @@ export const articles: Article[] = [
       { title: "Patienteninformation: Chronische Nierenkrankheit Stadium 1–3", publisher: "DEGAM", url: "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S3-Leitlinien/053-048_Versorgung%20von%20Patient*innen%20mit%20nicht-dialysepflichtiger%20Niereninsuffizienz%20in%20der%20Hausarztpraxis/oeffentlich-2024/2024-11-25_01vsf22011_ckdup_anlage_6_patinfo-1-3.pdf#page=2", accessed: "2026-12-08" }
     ]
   },
+
+  {
+    slug: "leberwerte-verstehen-alt-ast-ggt",
+    title: "Leberwerte verstehen: ALT, AST, GGT, Bilirubin und mehr",
+    category: "koerper-gesundheit",
+    tags: ["Leberwerte", "ALT", "AST", "GGT", "Bilirubin", "Laborwerte"],
+    intro: "Leberwerte gehören zu häufigen Blutuntersuchungen. Erhöhte oder erniedrigte Werte können Hinweise auf Veränderungen der Leber oder Gallenwege geben, sind aber keine Diagnose für sich. Dieser Ratgeber erklärt die wichtigsten Laborparameter und ihre Grenzen.",
+    excerpt: "Was ALT, AST, GGT, AP, Bilirubin, Albumin und Quickwert aussagen – und warum Laborwerte immer gemeinsam beurteilt werden müssen.",
+    readingMinutes: 8,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "ALT (GPT) und AST (GOT) sind Enzyme, die bei Zellschädigungen vermehrt im Blut messbar sein können.",
+      "AST kommt auch in Muskeln vor und ist deshalb nicht leberspezifisch.",
+      "GGT und alkalische Phosphatase können Hinweise auf Störungen der Gallenwege geben.",
+      "Bilirubin, Albumin und Gerinnungswerte liefern ergänzende Informationen zur Verarbeitung und Syntheseleistung der Leber.",
+      "Normale Transaminasen schließen eine chronische Lebererkrankung nicht sicher aus."
+    ],
+    sections: [
+      { id: "leber-aufgaben", heading: "Warum die Leber so wichtig ist", paragraphs: [
+        "Die Leber verarbeitet Nährstoffe aus dem Darm, speichert unter anderem Zucker und Vitamine, bildet Gallenbestandteile und produziert wichtige Eiweiße. Außerdem baut sie zahlreiche körpereigene und körperfremde Stoffe um, darunter Bestandteile von Medikamenten und Alkohol.",
+        "Weil die Leber viele Aufgaben erfüllt, gibt es nicht den einen Laborwert, der ihre Gesundheit vollständig abbildet. Ärztinnen und Ärzte betrachten verschiedene Enzyme und Funktionsparameter gemeinsam."
+      ] },
+      { id: "alt-ast", heading: "ALT (GPT) und AST (GOT): Hinweise auf Zellschädigung", paragraphs: [
+        "ALT wird auch GPT oder ALAT genannt und kommt besonders in Leberzellen vor. Ein erhöhter Wert kann auf eine Schädigung von Leberzellen hinweisen. AST wird auch GOT oder ASAT genannt. Dieses Enzym kommt zusätzlich in Muskel- und Herzmuskelzellen vor; intensive körperliche Belastung oder Muskelschäden können den Wert daher ebenfalls beeinflussen.",
+        "Die Höhe der Werte allein verrät nicht zuverlässig, wie schwer eine Erkrankung ist. Entscheidend sind unter anderem Verlauf, weitere Laborwerte, Beschwerden, Medikamente und mögliche Vorerkrankungen."
+      ] },
+      { id: "ggt-ap", heading: "GGT und alkalische Phosphatase: Leber und Gallenwege", paragraphs: [
+        "Die Gamma-Glutamyltransferase (GGT, Gamma-GT) kommt vor allem in der Leber und den Gallenwegen vor. Erhöhte Werte können bei verschiedenen Leber- und Gallenwegserkrankungen auftreten. Auch Alkohol und bestimmte Medikamente können die GGT beeinflussen. Eine isolierte Erhöhung beweist keine bestimmte Ursache.",
+        "Die alkalische Phosphatase (AP) stammt nicht ausschließlich aus der Leber, sondern unter anderem auch aus Knochengewebe. Sind AP und GGT gemeinsam erhöht, kann das eher für eine Ursache im Bereich von Leber oder Gallenwegen sprechen. Die Einordnung hängt dennoch vom gesamten Befund ab."
+      ] },
+      { id: "bilirubin", heading: "Bilirubin: Abbauprodukt mit diagnostischer Bedeutung", paragraphs: [
+        "Bilirubin entsteht beim Abbau des roten Blutfarbstoffs Hämoglobin. Die Leber nimmt es auf, verarbeitet es und scheidet es über die Galle aus. Ein erhöhter Bilirubinwert kann unter anderem bei Lebererkrankungen, Störungen des Galleabflusses oder verstärktem Abbau roter Blutkörperchen auftreten.",
+        "Deutlich erhöhtes Bilirubin kann eine Gelbfärbung von Haut und Augen verursachen, die als Gelbsucht oder Ikterus bezeichnet wird. Bilirubin wird deshalb zusammen mit anderen Werten und den klinischen Zeichen beurteilt."
+      ] },
+      { id: "albumin-gerinnung", heading: "Albumin, Cholinesterase und Gerinnungswerte", paragraphs: [
+        "Albumin ist ein Eiweiß, das überwiegend in der Leber gebildet wird. Ein erniedrigter Wert kann bei fortgeschrittenen Lebererkrankungen vorkommen, hat aber auch andere mögliche Ursachen, etwa Entzündungen, Mangelernährung oder Eiweißverluste über die Nieren.",
+        "Die Leber bildet außerdem mehrere Gerinnungsfaktoren. Deshalb können Quickwert beziehungsweise INR Hinweise auf die Syntheseleistung geben. Auch diese Werte sind nicht leberspezifisch und werden beispielsweise durch Medikamente wie Vitamin-K-Antagonisten beeinflusst. Die Cholinesterase kann ergänzende Informationen liefern, ist aber ebenfalls im klinischen Zusammenhang zu interpretieren."
+      ] },
+      { id: "ursachen", heading: "Warum können Leberwerte erhöht sein?", paragraphs: [
+        "Mögliche Ursachen sind unter anderem Fettlebererkrankungen, Alkohol, Virushepatitis, Autoimmunerkrankungen, Gallensteine oder andere Gallenwegserkrankungen sowie Arzneimittel und pflanzliche Präparate. Auch intensive körperliche Belastung kann einzelne Werte beeinflussen.",
+        "Die Ursache lässt sich nicht zuverlässig aus einem einzelnen Laborwert ableiten. Wichtig sind die Höhe und Kombination der Abweichungen, frühere Befunde, Beschwerden, Alkoholkonsum, Stoffwechselrisiken und eine vollständige Liste eingenommener Medikamente und Supplemente."
+      ] },
+      { id: "referenzbereiche", heading: "Referenzbereiche: Warum es keine universelle Zahl gibt", paragraphs: [
+        "Referenzbereiche unterscheiden sich je nach Labor, Messmethode, Geschlecht und teilweise Alter oder Lebenssituation. Maßgeblich ist zunächst der Referenzbereich, der auf dem eigenen Laborbefund angegeben ist. Werte aus Tabellen im Internet sind nur grobe Orientierung und dürfen nicht zur Selbstdiagnose verwendet werden.",
+        "Auch ein Wert innerhalb des Referenzbereichs schließt eine Erkrankung nicht sicher aus. Insbesondere normale ALT- und AST-Werte können bei bestimmten chronischen Lebererkrankungen vorkommen. Bei begründetem Verdacht können deshalb weitere Untersuchungen erforderlich sein."
+      ] },
+      { id: "abklaerung", heading: "Wie werden auffällige Werte abgeklärt?", paragraphs: [
+        "Die ärztliche Abklärung umfasst meist eine Anamnese, die Prüfung von Medikamenten und Nahrungsergänzungsmitteln sowie eine körperliche Untersuchung. Je nach Befund können Blutwerte wiederholt, Virushepatitis-Tests oder weitere Laboruntersuchungen veranlasst und eine Ultraschalluntersuchung durchgeführt werden.",
+        "Ob und wann eine Kontrolle sinnvoll ist, hängt von der Höhe der Abweichung, möglichen Auslösern und dem Gesundheitszustand ab. Setzen Sie verordnete Medikamente nicht eigenständig ab. Besprechen Sie auch pflanzliche Mittel und Supplemente offen mit der behandelnden Praxis."
+      ] },
+      { id: "warnzeichen", heading: "Wann sollte man rasch medizinische Hilfe suchen?", paragraphs: [
+        "Eine neu aufgetretene Gelbfärbung der Haut oder Augen sollte zeitnah ärztlich abgeklärt werden. Dringend ist medizinische Hilfe insbesondere bei Gelbsucht zusammen mit starken Bauchschmerzen, Fieber, ausgeprägter Benommenheit, Blutungen oder anhaltendem Erbrechen. Bei Bewusstseinsstörungen oder schwerem Allgemeinzustand ist der Notruf angezeigt."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Laborwerte müssen anhand des individuellen Befunds und der klinischen Situation beurteilt werden."
+      ] }
+    ],
+    sources: [
+      { title: "Leber und Leberwerte – Patienteninformation", publisher: "Deutsche Leberstiftung", url: "https://www.deutsche-leberstiftung.de/downloads/broschuren/dls_kb_leberwerte_2505-05_web", accessed: "2026-12-08" },
+      { title: "Leberwerte", publisher: "Deutsche Leberstiftung", url: "https://www.deutsche-leberstiftung.de/presse/pressemappe/diagnose/leberwerte/", accessed: "2026-12-08" },
+      { title: "Gamma-GT (GGT)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/gamma-gt-ggt.html", accessed: "2026-12-08" },
+      { title: "Aspartat-Aminotransferase (AST)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/aspartat-aminotransferase-ast.html", accessed: "2026-12-08" },
+      { title: "Bilirubin (gesamt)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/bilirubin-gesamt.html", accessed: "2026-12-08" }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
