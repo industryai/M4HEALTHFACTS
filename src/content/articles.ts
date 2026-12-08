@@ -6038,6 +6038,71 @@ export const articles: Article[] = [
       { title: "Bilirubin (gesamt)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/bilirubin-gesamt.html", accessed: "2026-12-08" }
     ]
   },
+
+  {
+    slug: "blutbild-verstehen-kleines-grosses-blutbild",
+    title: "Kleines und großes Blutbild verstehen: Die wichtigsten Werte",
+    category: "koerper-gesundheit",
+    tags: ["Blutbild", "Hämoglobin", "Erythrozyten", "Leukozyten", "Thrombozyten", "Laborwerte"],
+    intro: "Ein Blutbild gehört zu den häufigen Laboruntersuchungen. Es liefert Informationen über rote und weiße Blutkörperchen sowie Blutplättchen. Dieser Ratgeber erklärt, was kleines und großes Blutbild unterscheiden und wie typische Abweichungen eingeordnet werden.",
+    excerpt: "Was Hb, Erythrozyten, Leukozyten, Thrombozyten, MCV und MCH bedeuten – und weshalb einzelne Werte keine Diagnose ergeben.",
+    readingMinutes: 9,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Das kleine Blutbild erfasst unter anderem rote und weiße Blutkörperchen sowie Blutplättchen.",
+      "Das große Blutbild ergänzt das kleine Blutbild um ein Differentialblutbild mit Untergruppen der weißen Blutkörperchen.",
+      "Hämoglobin ist für den Sauerstofftransport zuständig; ein niedriger Wert kann auf eine Anämie hinweisen.",
+      "Leukozyten sind Teil der Immunabwehr; erhöhte oder erniedrigte Werte haben unterschiedliche mögliche Ursachen.",
+      "Referenzbereiche unterscheiden sich zwischen Laboren und müssen im klinischen Zusammenhang beurteilt werden."
+    ],
+    sections: [
+      { id: "bestandteile", heading: "Was ist ein Blutbild?", paragraphs: [
+        "Blut besteht aus flüssigem Plasma und festen Bestandteilen. Dazu gehören rote Blutkörperchen (Erythrozyten), weiße Blutkörperchen (Leukozyten) und Blutplättchen (Thrombozyten). Ein Blutbild zählt diese Zellen und bestimmt weitere Eigenschaften.",
+        "Ein Blutbild kann Hinweise auf Blutarmut, Infektionen, Entzündungen oder Störungen der Blutbildung liefern. Es stellt für sich allein jedoch keine Diagnose. Beschwerden, Vorgeschichte, Medikamente und weitere Untersuchungen sind für die Einordnung wichtig."
+      ] },
+      { id: "klein-gross", heading: "Kleines oder großes Blutbild: Wo liegt der Unterschied?", paragraphs: [
+        "Das kleine Blutbild umfasst die Anzahl der Erythrozyten, Leukozyten und Thrombozyten sowie weitere Parameter der roten Blutkörperchen, zum Beispiel Hämoglobin, Hämatokrit und Erythrozyten-Indizes.",
+        "Das große Blutbild enthält zusätzlich ein Differentialblutbild. Dabei werden die verschiedenen Arten der weißen Blutkörperchen – etwa neutrophile und eosinophile Granulozyten, Lymphozyten und Monozyten – getrennt betrachtet. Es wird häufig veranlasst, wenn die Gesamtzahl der Leukozyten auffällig ist oder eine bestimmte Fragestellung besteht."
+      ] },
+      { id: "erythrozyten-hb", heading: "Erythrozyten, Hämoglobin und Hämatokrit", paragraphs: [
+        "Erythrozyten sind rote Blutkörperchen. Sie enthalten Hämoglobin (Hb), das Sauerstoff in der Lunge aufnimmt und zu den Geweben transportiert. Der Hämatokrit beschreibt, welchen Anteil die Blutzellen am Blutvolumen ausmachen.",
+        "Ein niedriger Hämoglobinwert kann auf eine Blutarmut (Anämie) hinweisen. Mögliche Ursachen sind unter anderem Eisen-, Vitamin-B12- oder Folatmangel, Blutverluste, chronische Erkrankungen oder eine eingeschränkte Blutbildung. Ein hoher Wert kann beispielsweise bei Flüssigkeitsmangel oder länger bestehendem Sauerstoffmangel auftreten.",
+        "Zur weiteren Einordnung werden häufig MCV und MCH betrachtet. MCV beschreibt die durchschnittliche Größe der roten Blutkörperchen, MCH die durchschnittliche Hämoglobinmenge pro Zelle. Diese Indizes helfen, eine Anämie zu klassifizieren, erklären aber nicht allein ihre Ursache."
+      ] },
+      { id: "leukozyten", heading: "Leukozyten: Weiße Blutkörperchen", paragraphs: [
+        "Leukozyten sind an der Immunabwehr beteiligt. Eine erhöhte Zahl (Leukozytose) kann unter anderem bei Infektionen, Entzündungen, Stress, Rauchen oder bestimmten Blutkrankheiten auftreten. Eine erniedrigte Zahl (Leukopenie) kann beispielsweise durch Medikamente, Infektionen oder Störungen der Blutbildung entstehen.",
+        "Das Differentialblutbild zeigt, welche Untergruppen betroffen sind. Besonders die Zahl der neutrophilen Granulozyten kann für die Einschätzung des Infektionsrisikos wichtig sein. Die Interpretation richtet sich nach Ausmaß, Dauer, Beschwerden und weiteren Befunden."
+      ] },
+      { id: "thrombozyten", heading: "Thrombozyten: Blutplättchen und Gerinnung", paragraphs: [
+        "Thrombozyten helfen, Blutungen zu stillen, indem sie sich an verletzten Gefäßstellen anlagern und gemeinsam mit Gerinnungsfaktoren einen Wundverschluss ermöglichen.",
+        "Zu wenige Thrombozyten können die Blutstillung erschweren und Blutergüsse oder Blutungen begünstigen. Erhöhte Werte können vorübergehend etwa bei Entzündungen auftreten; anhaltende oder ausgeprägte Erhöhungen müssen ärztlich abgeklärt werden. Aus der Zahl allein lässt sich das individuelle Blutungs- oder Thromboserisiko nicht vollständig ableiten."
+      ] },
+      { id: "referenzwerte", heading: "Referenzbereiche und auffällige Werte", paragraphs: [
+        "Referenzbereiche hängen unter anderem von Alter, Geschlecht, Laborverfahren und Messgerät ab. Maßgeblich sind deshalb die Referenzbereiche auf dem eigenen Befund. Werte aus allgemeinen Tabellen im Internet sind nur grobe Orientierung.",
+        "Eine leichte Abweichung bedeutet nicht automatisch eine Erkrankung. Flüssigkeitshaushalt, akute Infekte, Medikamente, Schwangerschaft und andere Faktoren können Blutwerte beeinflussen. Bei unerwarteten Befunden kann eine Kontrollmessung oder eine gezielte Zusatzuntersuchung sinnvoll sein."
+      ] },
+      { id: "untersuchung", heading: "Wie läuft die Untersuchung ab?", paragraphs: [
+        "Für ein Blutbild wird üblicherweise Blut aus einer Armvene entnommen. Für ein isoliertes Blutbild ist meist keine Nüchternheit erforderlich. Wenn gleichzeitig andere Laborwerte bestimmt werden, können dafür abweichende Vorbereitungshinweise gelten. Folgen Sie den Anweisungen der behandelnden Praxis.",
+        "Informieren Sie das medizinische Personal über Medikamente, Nahrungsergänzungsmittel und aktuelle Beschwerden. Verordnete Arzneimittel sollten nicht eigenständig vor einer Blutabnahme abgesetzt werden."
+      ] },
+      { id: "wann-abklaeren", heading: "Wann sollten Blutbildveränderungen abgeklärt werden?", paragraphs: [
+        "Besprechen Sie auffällige oder wiederholt veränderte Blutwerte mit Ihrer Ärztin oder Ihrem Arzt. Eine rasche Abklärung ist insbesondere bei starken oder anhaltenden Blutungen, ausgeprägter Atemnot, Brustschmerzen, Ohnmacht oder hohem Fieber bei bekannter deutlicher Neutropenie erforderlich.",
+        "Die weitere Diagnostik richtet sich nach dem betroffenen Zelltyp und kann zusätzliche Bluttests, Eisen- und Vitaminwerte, Entzündungsparameter oder in ausgewählten Fällen eine Untersuchung des Knochenmarks umfassen."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Laborbefunde sollten stets zusammen mit Beschwerden und weiteren Untersuchungsergebnissen beurteilt werden."
+      ] }
+    ],
+    sources: [
+      { title: "Was macht das Blut?", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/was-macht-das-blut.html", accessed: "2026-12-08" },
+      { title: "Erythrozyten", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/erythrozyten.html", accessed: "2026-12-08" },
+      { title: "Hämoglobin", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/haemoglobin.html", accessed: "2026-12-08" },
+      { title: "Leukozyten (weiße Blutkörperchen)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/leukozyten-weisse-blutkoerperchen.html", accessed: "2026-12-08" },
+      { title: "Thrombozyten", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/thrombozyten.html", accessed: "2026-12-08" },
+      { title: "MCV (Mittleres Zellvolumen)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/mcv-mittleres-zellvolumen.html", accessed: "2026-12-08" }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
