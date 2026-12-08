@@ -27,3 +27,5 @@ function Home() {
  <footer className="bg-[#123d35] py-12 text-[#d3e4da]"><div className="container-page grid gap-9 md:grid-cols-3"><div><b className="text-lg text-white">M4healthfacts</b><p className="mt-4 max-w-sm text-sm leading-6 text-[#a9c5b7]">Gesundheitswissen, das Zusammenhänge verständlich macht.</p></div><div><b className="text-xs uppercase tracking-widest text-white">Entdecken</b><div className="mt-4 grid gap-3 text-sm"><a href="/gesundheitswissen">Gesundheitswissen</a><a href="/gesundheitslexikon">Gesundheitslexikon A–Z</a></div></div><div><b className="text-xs uppercase tracking-widest text-white">Informationen</b><div className="mt-4 grid gap-3 text-sm"><a href="/ueber-uns">Über uns</a><a href="/kontakt">Kontakt</a><a href="/medizinischer-hinweis">Medizinischer Hinweis</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div></div></div><div className="container-page mt-10 border-t border-white/10 pt-6 text-xs text-[#8eafa0]">© {new Date().getFullYear()} M4healthfacts</div></footer>
  </div>;
 }
+
+// Fresh route-chunk fingerprint to bypass a potentially poisoned cached asset URL.
