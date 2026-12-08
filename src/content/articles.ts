@@ -5123,6 +5123,522 @@ export const articles: Article[] = [
       "accessed": "2026-12-08"
     }
   ]
+},
+{
+  "slug": "vitamin-b1-thiamin-funktion-bedarf",
+  "title": "Vitamin B1 (Thiamin): Funktion, Bedarf und Lebensmittel",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Vitamin B1",
+    "Thiamin",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Vitamin B1, auch Thiamin genannt, ist ein wasserlösliches Vitamin. Es unterstützt den Energiestoffwechsel und die normale Funktion von Nerven und Herz. Der Körper kann Thiamin nur begrenzt speichern und ist deshalb auf eine regelmäßige Zufuhr angewiesen.",
+  "excerpt": "Welche Aufgaben Thiamin erfüllt, welche Lebensmittel es liefern und wann ein Mangel auftreten kann.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Thiamin ist als Coenzym am Energiestoffwechsel beteiligt.",
+    "Vollkornprodukte, Hülsenfrüchte, Schweinefleisch und Nüsse liefern Vitamin B1.",
+    "Der Bedarf hängt unter anderem von Energiezufuhr und Lebenssituation ab.",
+    "Ein schwerer Mangel kann Beriberi oder eine Wernicke-Enzephalopathie verursachen.",
+    "Hoch dosierte Präparate sind ohne konkreten Bedarf normalerweise nicht nötig."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Vitamin B1?",
+      "paragraphs": [
+        "Thiamin wird im Körper in seine aktive Coenzymform umgewandelt. Diese ist an enzymatischen Reaktionen beteiligt, mit denen Kohlenhydrate zur Energiegewinnung abgebaut werden. Außerdem ist Thiamin für die normale Funktion des Nervensystems wichtig.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Vitamin B1?",
+      "paragraphs": [
+        "Gute Quellen sind Vollkornprodukte, Haferflocken, Hülsenfrüchte, Schweinefleisch, Nüsse und Samen. Starkes Ausmahlen von Getreide und bestimmte Verarbeitungsverfahren können den Thiamingehalt verringern.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein Mangel kann bei längerfristig sehr einseitiger Ernährung, Alkoholabhängigkeit, chronischen Magen-Darm-Erkrankungen oder erhöhtem Bedarf auftreten. Ein ausgeprägter Mangel kann neurologische und kardiale Beschwerden verursachen. Bei Verdacht ist eine zeitnahe medizinische Abklärung wichtig.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thiamin – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/thiamin/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Thiamin – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "vitamin-b2-riboflavin-funktion-bedarf",
+  "title": "Vitamin B2 (Riboflavin): Aufgaben, Bedarf und Lebensmittel",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Vitamin B2",
+    "Riboflavin",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Vitamin B2, auch Riboflavin genannt, ist ein wasserlösliches Vitamin und Bestandteil wichtiger Coenzyme. Es ist an der Energiegewinnung und am Stoffwechsel von Fetten, Kohlenhydraten und Proteinen beteiligt.",
+  "excerpt": "Wie Riboflavin den Energiestoffwechsel unterstützt, wo es vorkommt und woran ein Mangel erkennbar sein kann.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Riboflavin ist Bestandteil der Coenzyme FMN und FAD.",
+    "Milchprodukte, Eier, Fleisch, Fisch und Vollkornprodukte können zur Versorgung beitragen.",
+    "Der Bedarf richtet sich unter anderem nach Energieumsatz und Lebensphase.",
+    "Ein Mangel kann Schleimhäute, Haut und Augen betreffen.",
+    "Riboflavinpräparate sind bei ausgewogener Ernährung meist nicht erforderlich."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Vitamin B2?",
+      "paragraphs": [
+        "Riboflavin ist Bestandteil der Coenzyme Flavinmononukleotid (FMN) und Flavinadenindinukleotid (FAD). Diese sind an zahlreichen Redoxreaktionen beteiligt und unterstützen damit die Energiegewinnung sowie den Stoffwechsel verschiedener Nährstoffe.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Vitamin B2?",
+      "paragraphs": [
+        "Riboflavin kommt unter anderem in Milch und Milchprodukten, Eiern, Fleisch, Fisch, Mandeln und Vollkornprodukten vor. Da Riboflavin lichtempfindlich ist, sollten entsprechende Lebensmittel nicht unnötig lange direktem Licht ausgesetzt werden.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein Mangel kann bei sehr einseitiger Ernährung oder bestimmten Erkrankungen auftreten. Mögliche Anzeichen sind eingerissene Mundwinkel, entzündete Mundschleimhaut, Hautveränderungen oder Augenbeschwerden. Diese Symptome sind unspezifisch und erlauben keine Selbstdiagnose.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Riboflavin – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/riboflavin/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Riboflavin – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "vitamin-b3-niacin-funktion-bedarf",
+  "title": "Vitamin B3 (Niacin): Funktion, Bedarf und sichere Zufuhr",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Vitamin B3",
+    "Niacin",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Niacin ist die Sammelbezeichnung für Nicotinsäure und Nicotinamid. Das wasserlösliche Vitamin ist Bestandteil der Coenzyme NAD und NADP, die für zahlreiche Stoffwechselreaktionen benötigt werden.",
+  "excerpt": "Was Niacin im Körper bewirkt, welche Lebensmittel es enthalten und warum hoch dosierte Präparate Risiken bergen.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Niacin ist Bestandteil der Coenzyme NAD und NADP.",
+    "Fleisch, Fisch, Erdnüsse, Pilze und Vollkornprodukte enthalten Niacin beziehungsweise niacinwirksame Verbindungen.",
+    "Der Körper kann Niacin teilweise aus der Aminosäure Tryptophan bilden.",
+    "Ein ausgeprägter Mangel kann Pellagra verursachen.",
+    "Hohe Nicotinsäure-Dosen können Flush und weitere Nebenwirkungen auslösen."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Vitamin B3?",
+      "paragraphs": [
+        "Die Coenzyme NAD und NADP sind an zahlreichen Reaktionen des Energiestoffwechsels und an Aufbau- und Abbauprozessen beteiligt. Niacin trägt damit zur normalen Funktion von Haut, Nervensystem und Energiestoffwechsel bei.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Vitamin B3?",
+      "paragraphs": [
+        "Niacin kommt in Fleisch, Fisch, Geflügel, Erdnüssen, Pilzen und Vollkornprodukten vor. Der Körper kann außerdem aus der Aminosäure Tryptophan Niacin bilden. Deshalb werden Referenzwerte häufig in Niacin-Äquivalenten angegeben.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein schwerer Niacinmangel kann Pellagra verursachen. Typisch sind Hautentzündungen, Durchfall und neurologische Veränderungen. In Industrieländern ist ein ausgeprägter Mangel selten, kann aber bei schwerer Mangelernährung oder bestimmten Erkrankungen auftreten.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Niacin – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/niacin/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Niacin – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "vitamin-b5-pantothensaeure-funktion",
+  "title": "Vitamin B5 (Pantothensäure): Aufgaben und Lebensmittel",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Vitamin B5",
+    "Pantothensäure",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Pantothensäure ist ein wasserlösliches Vitamin und Bestandteil des Coenzyms A. Dieses Molekül ist zentral für den Stoffwechsel von Fettsäuren und Kohlenhydraten sowie für zahlreiche Aufbau- und Abbauprozesse.",
+  "excerpt": "Welche Rolle Pantothensäure im Stoffwechsel spielt, welche Lebensmittel sie liefern und warum ein Mangel selten ist.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Pantothensäure ist Bestandteil des Coenzyms A.",
+    "Sie kommt in vielen tierischen und pflanzlichen Lebensmitteln vor.",
+    "Die DGE nennt für Erwachsene einen Schätzwert von 5 mg täglich.",
+    "Ein isolierter Mangel ist bei üblicher Ernährung sehr selten.",
+    "Für hoch dosierte Präparate ist kein allgemeiner Zusatznutzen belegt."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Vitamin B5?",
+      "paragraphs": [
+        "Pantothensäure wird für die Bildung von Coenzym A benötigt. Dieses ist an der Energiegewinnung, am Fettsäurestoffwechsel und an der Synthese verschiedener körpereigener Substanzen beteiligt.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Vitamin B5?",
+      "paragraphs": [
+        "Pantothensäure ist weit verbreitet. Quellen sind Fleisch, Fisch, Eier, Vollkornprodukte, Hülsenfrüchte, Pilze und verschiedene Gemüsesorten. Da sie in vielen Lebensmitteln vorkommt, ist eine ausreichende Zufuhr bei abwechslungsreicher Ernährung meist gut erreichbar.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein isolierter Pantothensäuremangel ist sehr selten und tritt eher im Zusammenhang mit schwerer allgemeiner Mangelernährung auf. Unspezifische Beschwerden wie Müdigkeit oder Kribbeln sind kein Beleg für einen Mangel.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pantothensäure – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/pantothensaeure/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "PantothenicAcid – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "vitamin-b6-pyridoxin-funktion-bedarf",
+  "title": "Vitamin B6: Funktion, Bedarf, Lebensmittel und Überdosierung",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Vitamin B6",
+    "Pyridoxin",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Vitamin B6 umfasst mehrere verwandte Verbindungen, darunter Pyridoxin. Es ist als Coenzym an zahlreichen Stoffwechselprozessen beteiligt, insbesondere am Aminosäurestoffwechsel sowie an der Bildung bestimmter Botenstoffe und des Hämoglobins.",
+  "excerpt": "Welche Aufgaben Vitamin B6 erfüllt, wie die Versorgung gelingt und warum dauerhaft hohe Supplementdosen Nervenschäden verursachen können.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Vitamin B6 ist an mehr als hundert enzymatischen Reaktionen beteiligt.",
+    "Geflügel, Fisch, Kartoffeln, Bananen und Vollkornprodukte liefern Vitamin B6.",
+    "Ein Mangel kann unter anderem bei bestimmten Erkrankungen oder Medikamenteneinnahme auftreten.",
+    "Eine langfristig hohe Zufuhr über Präparate kann eine periphere Neuropathie auslösen.",
+    "Die EFSA hat 2023 einen deutlich niedrigeren UL für Erwachsene festgelegt als früher."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Vitamin B6?",
+      "paragraphs": [
+        "Die aktive Coenzymform Pyridoxal-5-phosphat ist an vielen Reaktionen des Aminosäurestoffwechsels beteiligt. Vitamin B6 unterstützt außerdem die Bildung von Neurotransmittern, Hämoglobin und die normale Funktion des Immunsystems.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Vitamin B6?",
+      "paragraphs": [
+        "Vitamin B6 kommt in Geflügel, Fisch, Schweinefleisch, Kartoffeln, Bananen, Nüssen und Vollkornprodukten vor. Eine abwechslungsreiche Ernährung deckt den Bedarf normalerweise.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein Mangel kann bei bestimmten Erkrankungen, Alkoholabhängigkeit oder durch einzelne Arzneimittel begünstigt werden. Eine übermäßige Zufuhr aus hoch dosierten Nahrungsergänzungsmitteln kann bei längerer Einnahme Nervenschäden mit Kribbeln, Taubheitsgefühl und Gangunsicherheit verursachen. Prüfen Sie die B6-Menge aller gleichzeitig verwendeten Präparate.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyridoxin – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-b6/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "VitaminB6 – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "biotin-vitamin-b7-funktion-bedarf",
+  "title": "Biotin (Vitamin B7): Funktion, Bedarf und Lebensmittel",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Biotin",
+    "Vitamin B7",
+    "B-Vitamine",
+    "Vitamine"
+  ],
+  "intro": "Biotin, auch Vitamin B7 genannt, ist ein wasserlösliches Vitamin und Cofaktor mehrerer Carboxylasen. Diese Enzyme sind unter anderem am Fett-, Kohlenhydrat- und Aminosäurestoffwechsel beteiligt.",
+  "excerpt": "Was Biotin im Körper leistet, welche Lebensmittel es enthalten und warum Haar- und Nagelversprechen kritisch zu bewerten sind.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Biotin ist Cofaktor mehrerer Carboxylasen.",
+    "Eier, Nüsse, Hülsenfrüchte und Innereien enthalten Biotin.",
+    "Die DGE nennt für Erwachsene einen Schätzwert von 40 µg täglich.",
+    "Ein Biotinmangel ist selten.",
+    "Hoch dosiertes Biotin kann bestimmte Laboruntersuchungen verfälschen."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Biotin?",
+      "paragraphs": [
+        "Biotin ist Cofaktor von Enzymen, die unter anderem Fettsäuren aufbauen sowie bestimmte Stoffwechselzwischenprodukte umwandeln. Es unterstützt damit den normalen Energie- und Nährstoffstoffwechsel.",
+        "Als wasserlösliches Vitamin wird ein Teil der aufgenommenen Menge nicht langfristig gespeichert. Eine regelmäßige Zufuhr über die Ernährung ist daher wichtig."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE veröffentlicht alters- und geschlechtsspezifische Referenzwerte. Je nach Vitamin handelt es sich um eine empfohlene Zufuhr oder einen Schätzwert. Für Erwachsene nennt die DGE beispielsweise 5 mg Pantothensäure und 40 µg Biotin pro Tag; die Werte für Thiamin, Riboflavin, Niacin und Vitamin B6 unterscheiden sich nach Alter, Geschlecht und teilweise Energiebedarf.",
+        "Referenzwerte beschreiben die Zufuhr aus der gesamten Ernährung. Sie sind keine Aufforderung, dieselbe Menge zusätzlich als Nahrungsergänzungsmittel einzunehmen."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Welche Lebensmittel enthalten Biotin?",
+      "paragraphs": [
+        "Biotin kommt in vielen Lebensmitteln vor, beispielsweise in Eiern, Nüssen, Haferflocken, Hülsenfrüchten, Fisch und Innereien. Darmbakterien können ebenfalls Biotin bilden; ihr Beitrag zur Versorgung lässt sich jedoch nicht zuverlässig quantifizieren.",
+        "Die konkrete Versorgung hängt von den Essgewohnheiten und der Lebenssituation ab. Bei ausgewogener Ernährung ist eine zusätzliche Einnahme meist nicht erforderlich."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Risikofaktoren und Anzeichen",
+      "paragraphs": [
+        "Ein Mangel ist selten, kann aber bei bestimmten angeborenen Stoffwechselstörungen, schwerer Mangelernährung oder besonderen medizinischen Situationen auftreten. Hoch dosierte Biotinpräparate können Laborwerte beeinflussen, darunter bestimmte Schilddrüsen- und Herzmarker. Informieren Sie medizinisches Personal vor Bluttests über die Einnahme.",
+        "Beschwerden sind häufig unspezifisch und können viele Ursachen haben. Eine Selbstdiagnose anhand einzelner Symptome ist nicht zuverlässig. Bei anhaltenden Beschwerden oder Risikofaktoren sollte die medizinische Abklärung klären, ob tatsächlich ein Mangel vorliegt."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung: sinnvoll oder unnötig?",
+      "paragraphs": [
+        "Nahrungsergänzungsmittel können bei nachgewiesenem Mangel, bestimmten Erkrankungen oder besonderen Lebenssituationen sinnvoll sein. Für gesunde Menschen mit abwechslungsreicher Ernährung sind hoch dosierte B-Komplex-Präparate in der Regel nicht notwendig.",
+        "Achten Sie auf die Dosierung und addieren Sie die Mengen aus Multivitamin-, B-Komplex- und Einzelpräparaten. Für Vitamin B6 ist besondere Vorsicht geboten, da eine chronisch hohe Zufuhr Nervenschäden verursachen kann. Biotin kann außerdem Laboruntersuchungen verfälschen."
+      ]
+    },
+    {
+      "id": "medizinischer-hinweis",
+      "heading": "Medizinischer Hinweis",
+      "paragraphs": [
+        "Dieser Beitrag dient der allgemeinen Gesundheitsinformation und ersetzt keine ärztliche Untersuchung, Diagnose oder Behandlung. Bei Beschwerden, bekannten Erkrankungen, Schwangerschaft oder regelmäßiger Medikamenteneinnahme sollte eine mögliche Ergänzung mit qualifiziertem medizinischem Fachpersonal abgestimmt werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitamin B7 – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/biotin/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Biotin – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
 }
 ];
 
