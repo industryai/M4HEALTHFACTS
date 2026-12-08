@@ -4524,7 +4524,182 @@ export const articles: Article[] = [
       }
     ]
   },
-
+,
+  {
+    slug: "calcium-knochen-muskeln",
+    title: "Calcium: Aufgaben, Bedarf, Lebensmittel und sichere Ergänzung",
+    category: "vitamine-naehrstoffe",
+    tags: ["Calcium","Kalzium","Knochen","Zähne","Mineralstoffe"],
+    intro: "Calcium ist der mengenmäßig wichtigste Mineralstoff im menschlichen Körper. Es stabilisiert Knochen und Zähne und wird außerdem für Muskelarbeit, Nervenleitung und Blutgerinnung benötigt. Dieser Ratgeber erklärt, wie die Versorgung gelingt und wann Präparate sinnvoll sein können.",
+    excerpt: "Welche Lebensmittel Calcium liefern, wie hoch der Bedarf ist und worauf bei Calciumpräparaten zu achten ist.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Der größte Teil des Körper-Calciums befindet sich in Knochen und Zähnen.","Die DGE empfiehlt Erwachsenen in der Regel 1.000 mg Calcium täglich.","Milchprodukte, calciumreiche Mineralwässer und bestimmte pflanzliche Lebensmittel tragen zur Versorgung bei.","Eine zusätzliche Einnahme ist nicht automatisch nötig und sollte Ernährung sowie persönliche Risiken berücksichtigen.","Sehr hohe Calciumzufuhr kann unter anderem Verstopfung und bei entsprechender Veranlagung Nierensteine begünstigen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Calcium?", paragraphs: ["Calcium ist Bestandteil von Knochen und Zähnen und verleiht ihnen Stabilität. Darüber hinaus ist es an Muskelkontraktionen, der Weiterleitung von Nervensignalen und der Blutgerinnung beteiligt.","Der Körper reguliert den Calciumspiegel im Blut eng. Bei unzureichender Zufuhr kann Calcium unter anderem aus dem Knochen mobilisiert werden. Eine langfristig unzureichende Versorgung kann deshalb die Knochengesundheit beeinträchtigen."] },
+      { id: "bedarf", heading: "Wie viel Calcium wird benötigt?", paragraphs: ["Die DGE nennt für Erwachsene ab 19 Jahren eine empfohlene Zufuhr von 1.000 mg pro Tag. Für Kinder, Jugendliche und bestimmte Lebensphasen gelten andere Referenzwerte. Der Wert beschreibt die Gesamtzufuhr aus Lebensmitteln und gegebenenfalls Präparaten, nicht eine Supplementdosis.","Der individuelle Bedarf kann unter anderem durch Alter, Wachstum, Schwangerschaft, Stillzeit, Erkrankungen und Ernährungsweise beeinflusst werden. Für die persönliche Einordnung sind die aktuellen DGE/ÖGE-Referenzwerte maßgeblich."] },
+      { id: "lebensmittel", heading: "Gute Calciumquellen in der Ernährung", paragraphs: ["Milch, Joghurt und Käse liefern gut verfügbares Calcium. Pflanzliche Quellen sind beispielsweise calciumreiches Mineralwasser, Grünkohl und einige andere Gemüse sowie mit Calcium angereicherte Pflanzendrinks. Bei pflanzlichen Lebensmitteln beeinflussen Oxalate und Phytate die Aufnahme.","Wer Milchprodukte meidet, sollte gezielt calciumreiche Alternativen wählen und bei angereicherten Produkten das Etikett prüfen. Nicht jeder Pflanzendrink enthält Calcium."] },
+      { id: "mangel", heading: "Unterversorgung und Risikogruppen", paragraphs: ["Eine geringe Calciumzufuhr bleibt oft lange ohne eindeutige Symptome. Bei dauerhaft unzureichender Versorgung kann der Knochenstoffwechsel beeinträchtigt werden. Ein niedriger Calciumwert im Blut ist nicht gleichbedeutend mit einer niedrigen Calciumzufuhr, da der Körper den Blutspiegel reguliert.","Ein erhöhtes Risiko kann bei stark eingeschränkter Ernährung, bestimmten Darmerkrankungen, Laktoseintoleranz ohne geeignete Alternativen oder im höheren Lebensalter bestehen. Bei Verdacht sollte die Ursache medizinisch beurteilt werden."] },
+      { id: "praeparate", heading: "Calciumpräparate: Nutzen und Risiken", paragraphs: ["Ein Präparat kann erwogen werden, wenn der Bedarf über die Ernährung dauerhaft nicht gedeckt werden kann oder eine medizinische Indikation besteht. Die benötigte Ergänzungsmenge sollte aus der Ernährung abgeleitet und nicht pauschal hoch dosiert werden.","Calcium kann die Aufnahme bestimmter Arzneimittel beeinflussen, darunter Levothyroxin, einige Antibiotika und Bisphosphonate. Einnahmeabstände sind abhängig vom Arzneimittel. Bei Nierenerkrankungen, Nierensteinen oder erhöhtem Calcium im Blut ist ärztliche Rücksprache besonders wichtig."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Diagnose oder Behandlung. Bei bekannten Nieren- oder Stoffwechselerkrankungen, regelmäßiger Medikamenteneinnahme oder Verdacht auf einen Mangel sollte die Versorgung individuell medizinisch beurteilt werden."] }
+    ],
+    sources: [
+      { title: "Calcium – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/calcium/", accessed: "2026-12-08" },
+      { title: "Referenzwerte für die Nährstoffzufuhr", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/", accessed: "2026-12-08" },
+      { title: "Calcium – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "eisen-bedarf-mangel-lebensmittel",
+    title: "Eisen: Funktion, Bedarf, Eisenmangel und Präparate",
+    category: "vitamine-naehrstoffe",
+    tags: ["Eisen","Eisenmangel","Ferritin","Blutbildung","Spurenelemente"],
+    intro: "Eisen wird für den Sauerstofftransport und zahlreiche Stoffwechselprozesse benötigt. Ein Mangel kann zu Eisenmangel und Blutarmut führen, zu viel Eisen kann jedoch ebenfalls schaden. Entscheidend sind Ursache, Laborbefunde und eine gezielte Behandlung.",
+    excerpt: "Wie Eisen aufgenommen wird, wer ein erhöhtes Mangelrisiko hat und warum Eisenpräparate nicht auf Verdacht eingenommen werden sollten.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Eisen ist Bestandteil von Hämoglobin und ermöglicht den Sauerstofftransport im Blut.","Der Eisenbedarf unterscheidet sich unter anderem nach Alter, Geschlecht und Menstruationsstatus.","Ferritin ist ein wichtiger Marker der Eisenspeicher, muss aber im Entzündungskontext interpretiert werden.","Pflanzliches Nicht-Häm-Eisen wird anders aufgenommen als Eisen aus Fleisch und Fisch.","Eisenpräparate können Nebenwirkungen haben und sind bei bestimmten Erkrankungen ungeeignet."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Eisen?", paragraphs: ["Eisen ist Bestandteil des Hämoglobins in roten Blutkörperchen und des Myoglobins in der Muskulatur. Es ist außerdem an Enzymfunktionen und der Energiegewinnung beteiligt.","Ein Eisenmangel kann zunächst die Eisenspeicher leeren und später die Bildung roter Blutkörperchen beeinträchtigen. Eine Eisenmangelanämie ist nur eine mögliche Folge und sollte von anderen Formen der Blutarmut unterschieden werden."] },
+      { id: "bedarf", heading: "Bedarf und Referenzwerte", paragraphs: ["Der Eisenbedarf hängt unter anderem von Alter, Wachstum, Menstruation, Schwangerschaft und Blutverlusten ab. Die DGE-Referenzwerte unterscheiden deshalb verschiedene Personengruppen; für menstruierende Frauen ist der Referenzwert höher als für Männer und nicht menstruierende Frauen.","Referenzwerte sind Orientierungswerte für die Zufuhr und keine individuelle Dosierungsempfehlung. Bei Schwangerschaft, chronischen Erkrankungen oder wiederkehrenden Blutverlusten ist eine medizinische Beurteilung erforderlich."] },
+      { id: "quellen", heading: "Eisenreiche Lebensmittel und Aufnahme", paragraphs: ["Gute Quellen sind Fleisch und bestimmte Fischarten. Pflanzliches Eisen liefern beispielsweise Hülsenfrüchte, Vollkornprodukte, Nüsse und einige Gemüse. Vitamin C kann die Aufnahme von pflanzlichem Nicht-Häm-Eisen verbessern.","Kaffee und Tee können durch enthaltene Polyphenole die Eisenaufnahme aus einer Mahlzeit vermindern, wenn sie gleichzeitig getrunken werden. Eine abwechslungsreiche Ernährung ist meist der erste Ansatz; eine restriktive Selbstbehandlung ist nicht sinnvoll."] },
+      { id: "mangel", heading: "Eisenmangel: Ursachen und Diagnostik", paragraphs: ["Mögliche Ursachen sind starke Menstruationsblutungen, Blutverluste im Magen-Darm-Trakt, Schwangerschaft, Wachstum, geringe Zufuhr oder eine gestörte Aufnahme. Bei Männern und Frauen nach der Menopause muss ein neu festgestellter Eisenmangel besonders sorgfältig auf mögliche Blutungsquellen untersucht werden.","Zur Abklärung werden je nach Situation Blutbild, Ferritin und weitere Eisenparameter bestimmt. Ferritin kann bei Entzündungen erhöht sein und einen Mangel dadurch verschleiern. Müdigkeit, Blässe oder Leistungsabfall sind unspezifisch und beweisen keinen Eisenmangel."] },
+      { id: "supplemente", heading: "Eisenpräparate: nur bei begründetem Bedarf", paragraphs: ["Eisen sollte nicht vorsorglich hoch dosiert eingenommen werden. Die Behandlung richtet sich nach Ausmaß und Ursache des Mangels; manchmal muss zusätzlich eine Blutungsquelle oder Aufnahmestörung behandelt werden.","Häufige Nebenwirkungen oraler Präparate sind Übelkeit, Bauchbeschwerden, Verstopfung und dunkler Stuhl. Eisen kann mit Levothyroxin, bestimmten Antibiotika und anderen Arzneimitteln wechselwirken. Eine Überdosierung ist insbesondere für Kinder gefährlich; Präparate müssen sicher aufbewahrt werden."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Bei anhaltender Müdigkeit, Atemnot, Herzklopfen, auffälliger Blässe oder Blut im Stuhl ist eine ärztliche Abklärung sinnvoll. Eisenpräparate sollten nicht ohne geklärten Bedarf und geeignete Dosierung begonnen werden."] }
+    ],
+    sources: [
+      { title: "Eisen – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/eisen/", accessed: "2026-12-08" },
+      { title: "Referenzwerte für die Nährstoffzufuhr", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/", accessed: "2026-12-08" },
+      { title: "Iron – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "vitamin-b12-funktion-versorgung-mangel",
+    title: "Vitamin B12: Versorgung, Mangel, Blutwerte und Supplemente",
+    category: "vitamine-naehrstoffe",
+    tags: ["Vitamin B12","Cobalamin","B12-Mangel","Nervensystem","Vitamine"],
+    intro: "Vitamin B12 ist für die Blutbildung, Zellteilung und die normale Funktion des Nervensystems erforderlich. Ein Mangel kann sich schleichend entwickeln und neurologische Schäden verursachen. Besonders Menschen mit veganer Ernährung oder bestimmten Aufnahmestörungen benötigen eine verlässliche Versorgungsstrategie.",
+    excerpt: "Wer Vitamin B12 benötigt, wie ein Mangel erkannt wird und weshalb eine vegane Ernährung eine zuverlässige Supplementierung erfordert.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Vitamin B12 kommt natürlicherweise vor allem in tierischen Lebensmitteln vor.","Die DGE nennt für Erwachsene einen Schätzwert von 4,0 µg täglich.","Bei veganer Ernährung ist eine zuverlässige Vitamin-B12-Supplementierung erforderlich.","Ein Mangel kann Blutbildveränderungen und neurologische Beschwerden verursachen.","Bestimmte Magen-Darm-Erkrankungen und Medikamente können die Aufnahme beeinträchtigen."],
+    sections: [
+      { id: "aufgaben", heading: "Wofür braucht der Körper Vitamin B12?", paragraphs: ["Vitamin B12 (Cobalamin) ist an der DNA-Synthese, der Zellteilung und der Bildung roter Blutkörperchen beteiligt. Es unterstützt außerdem die normale Funktion des Nervensystems und den Stoffwechsel bestimmter Fettsäuren und Aminosäuren.","Der Körper kann Vitamin B12 über längere Zeit speichern. Deshalb können Beschwerden bei unzureichender Zufuhr oder Aufnahme verzögert auftreten."] },
+      { id: "quellen", heading: "Lebensmittel und Versorgung", paragraphs: ["Vitamin B12 kommt natürlicherweise vor allem in Fleisch, Fisch, Eiern und Milchprodukten vor. Pflanzliche Lebensmittel sind keine verlässliche natürliche Quelle, sofern sie nicht gezielt angereichert wurden. Fermentierte Produkte und Algen sind keine sichere Alternative für die Bedarfsdeckung.","Menschen, die vegan leben, benötigen eine zuverlässige B12-Quelle durch geeignete Supplemente oder medizinisch überwachte Versorgung. Bei vegetarischer Ernährung hängt die Versorgung davon ab, welche tierischen Lebensmittel regelmäßig gegessen werden."] },
+      { id: "bedarf", heading: "Wie hoch ist der Bedarf?", paragraphs: ["Die DGE nennt für Erwachsene einen Schätzwert von 4,0 µg Vitamin B12 pro Tag. Für Kinder und Jugendliche gelten altersabhängige Werte. Der Schätzwert ist keine Dosierungsvorgabe für ein Präparat und bei Aufnahmestörungen kann die notwendige therapeutische Dosis deutlich davon abweichen.","Bei älteren Menschen, Personen mit Magen-Darm-Erkrankungen oder nach bestimmten Operationen kann die Aufnahme vermindert sein. Auch langfristige Einnahme bestimmter Medikamente kann eine Rolle spielen."] },
+      { id: "mangel", heading: "Vitamin-B12-Mangel: Anzeichen und Ursachen", paragraphs: ["Ein Mangel kann Müdigkeit, Blutarmut, Zungenveränderungen, Kribbeln, Taubheitsgefühle, Gangunsicherheit oder Konzentrationsprobleme verursachen. Neurologische Beschwerden können auch ohne ausgeprägte Blutbildveränderungen auftreten und bei verzögerter Behandlung teilweise dauerhaft bleiben.","Ursachen sind unter anderem eine unzureichende Zufuhr, autoimmune Gastritis mit Intrinsic-Factor-Mangel, Erkrankungen des Dünndarms oder operative Eingriffe. Symptome allein reichen nicht zur Diagnose."] },
+      { id: "diagnostik", heading: "Blutwerte und Behandlung", paragraphs: ["Zur Abklärung werden Gesamt-Vitamin-B12 oder Holotranscobalamin und je nach Ergebnis weitere Marker wie Methylmalonsäure herangezogen. Blutbild und klinische Beschwerden ergänzen die Beurteilung. Grenzwerte und Testauswahl hängen vom Labor und der Situation ab.","Die Behandlung richtet sich nach Ursache und Schweregrad. Sie kann hoch dosierte orale Präparate oder Injektionen umfassen. Bei einer dauerhaften Aufnahmestörung kann eine langfristige Behandlung erforderlich sein."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Bei Kribbeln, Taubheitsgefühlen, Gangstörungen, ungeklärter Blutarmut oder Verdacht auf Vitamin-B12-Mangel sollte zeitnah ärztlich abgeklärt werden. Eine Selbstbehandlung kann die Diagnostik erschweren und neurologische Folgen verzögern."] }
+    ],
+    sources: [
+      { title: "Vitamin B12 – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-b12/", accessed: "2026-12-08" },
+      { title: "Vitamin B12 – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Vitamin B12-Mangel", publisher: "NHS", url: "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "vitamin-c-funktion-lebensmittel",
+    title: "Vitamin C: Aufgaben, Lebensmittel, Bedarf und Supplemente",
+    category: "vitamine-naehrstoffe",
+    tags: ["Vitamin C","Ascorbinsäure","Immunsystem","Antioxidantien","Vitamine"],
+    intro: "Vitamin C ist ein wasserlösliches Vitamin, das unter anderem für die Kollagenbildung, den Schutz von Zellen und die Eisenaufnahme wichtig ist. Eine ausgewogene Ernährung deckt den Bedarf meist problemlos. Hoch dosierte Präparate sind nicht automatisch vorteilhaft.",
+    excerpt: "Welche Lebensmittel Vitamin C liefern, wie sich ein Mangel zeigt und was Vitamin-C-Präparate tatsächlich leisten.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Vitamin C ist an der Kollagenbildung und normalen Funktion des Immunsystems beteiligt.","Paprika, Zitrusfrüchte, Beeren und Kohlgemüse sind gute Quellen.","Die DGE empfiehlt Erwachsenen je nach Geschlecht 95 bis 110 mg täglich.","Vitamin C verbessert die Aufnahme von pflanzlichem Nicht-Häm-Eisen.","Hoch dosierte Supplemente können Magen-Darm-Beschwerden verursachen und sind nicht für jeden geeignet."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Vitamin C?", paragraphs: ["Vitamin C (Ascorbinsäure) wirkt als Antioxidans und ist Cofaktor verschiedener Enzyme. Es wird für die Bildung von Kollagen benötigt, das unter anderem Bindegewebe, Haut, Knochen und Blutgefäße stabilisiert.","Außerdem unterstützt Vitamin C die normale Immunfunktion und verbessert die Aufnahme von Eisen aus pflanzlichen Lebensmitteln. Diese Funktionen bedeuten nicht, dass zusätzliche hohe Dosen Krankheiten verhindern oder behandeln."] },
+      { id: "bedarf", heading: "Tagesbedarf und Referenzwerte", paragraphs: ["Die DGE empfiehlt für Erwachsene 95 mg pro Tag für Frauen und 110 mg für Männer. Für Rauchende gelten höhere Referenzwerte. Für Kinder, Jugendliche, Schwangerschaft und Stillzeit gelten alters- beziehungsweise situationsabhängige Angaben.","Die Referenzwerte beziehen sich auf die tägliche Gesamtzufuhr. Sie müssen nicht durch Nahrungsergänzungsmittel erreicht werden, wenn die Ernährung ausreichend Vitamin C liefert."] },
+      { id: "quellen", heading: "Vitamin-C-reiche Lebensmittel", paragraphs: ["Gute Quellen sind Paprika, schwarze Johannisbeeren, Zitrusfrüchte, Beeren, Brokkoli, Rosenkohl und andere Kohlgemüse. Auch Kartoffeln tragen zur Versorgung bei.","Vitamin C ist hitze- und wasserempfindlich. Langes Lagern, Wässern und Kochen in viel Wasser kann Verluste erhöhen. Frische oder schonend zubereitete Lebensmittel helfen, den Gehalt besser zu erhalten."] },
+      { id: "mangel", heading: "Vitamin-C-Mangel", paragraphs: ["Ein ausgeprägter Mangel kann Skorbut verursachen. Mögliche Anzeichen sind Zahnfleischbluten, schlechte Wundheilung, Hautveränderungen, Gelenkschmerzen und ausgeprägte Schwäche. Ein solcher Mangel ist bei abwechslungsreicher Ernährung selten.","Das Risiko kann bei stark einseitiger Ernährung, Alkoholabhängigkeit, bestimmten Erkrankungen oder ausgeprägten Aufnahmestörungen steigen. Unspezifische Müdigkeit allein ist kein Nachweis eines Vitamin-C-Mangels."] },
+      { id: "supplemente", heading: "Vitamin-C-Präparate und Erkältung", paragraphs: ["Bei ausreichender Ernährung ist ein zusätzliches Präparat in der Regel nicht notwendig. Die regelmäßige Einnahme kann die Dauer einer Erkältung in der Allgemeinbevölkerung allenfalls geringfügig beeinflussen; ein verlässlicher Schutz vor Erkältungen ist nicht belegt.","Sehr hohe Mengen können Durchfall, Übelkeit und Bauchkrämpfe auslösen. Bei Neigung zu Nierensteinen, bestimmten Stoffwechselstörungen oder Eisenüberladung sollte eine hoch dosierte Einnahme medizinisch besprochen werden."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Dieser Beitrag ersetzt keine medizinische Beratung. Bei Verdacht auf Mangel, chronischen Erkrankungen oder Fragen zu hoch dosierten Präparaten sollte die Einnahme mit medizinischem Fachpersonal abgestimmt werden."] }
+    ],
+    sources: [
+      { title: "Vitamin C – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/", accessed: "2026-12-08" },
+      { title: "Vitamin C – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Scurvy", publisher: "NHS", url: "https://www.nhs.uk/conditions/scurvy/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "zink-funktion-bedarf-supplemente",
+    title: "Zink: Aufgaben, Bedarf, Lebensmittel und sichere Einnahme",
+    category: "vitamine-naehrstoffe",
+    tags: ["Zink","Spurenelemente","Immunsystem","Nahrungsergänzung"],
+    intro: "Zink ist ein essenzielles Spurenelement und Bestandteil zahlreicher Enzyme. Es wird für Zellteilung, Wundheilung und normale Immunfunktionen benötigt. Der Bedarf hängt auch davon ab, wie viele Phytate die Ernährung enthält.",
+    excerpt: "Wie Zink aufgenommen wird, welche Lebensmittel gute Quellen sind und warum eine dauerhafte Überdosierung problematisch sein kann.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Zink ist an zahlreichen Enzymen und Prozessen der Zellteilung beteiligt.","Die DGE-Referenzwerte berücksichtigen die Phytatzufuhr der Ernährung.","Fleisch, Käse, Eier, Hülsenfrüchte, Nüsse und Vollkornprodukte liefern Zink.","Eine routinemäßige Supplementierung ist bei ausreichender Ernährung meist nicht erforderlich.","Zu viel Zink kann einen Kupfermangel verursachen und die Immunfunktion beeinträchtigen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Zink?", paragraphs: ["Zink ist Bestandteil oder Cofaktor zahlreicher Enzyme und an DNA-Synthese, Zellteilung, Eiweißstoffwechsel und Wundheilung beteiligt. Es trägt außerdem zu einer normalen Funktion des Immunsystems sowie zum Erhalt von Haut, Haaren und Nägeln bei.","Da der Körper nur begrenzte Zinkreserven besitzt, ist eine regelmäßige Zufuhr über die Ernährung wichtig."] },
+      { id: "bedarf", heading: "Bedarf und Phytat", paragraphs: ["Die DGE-Referenzwerte für Erwachsene unterscheiden die empfohlene Zinkzufuhr nach Geschlecht und Phytatgehalt der Ernährung. Phytat kommt unter anderem in Vollkorngetreide, Hülsenfrüchten und Samen vor und kann die Aufnahme von Zink vermindern.","Eine pauschale Zahl für alle Ernährungsweisen ist deshalb ungenau. Die aktuellen DGE/ÖGE-Referenzwerte berücksichtigen niedrige, mittlere und hohe Phytatzufuhr."] },
+      { id: "quellen", heading: "Lebensmittel mit Zink", paragraphs: ["Fleisch, Käse und Eier liefern gut verfügbares Zink. Pflanzliche Quellen sind Hafer, Vollkornprodukte, Hülsenfrüchte, Nüsse und Samen. Einweichen, Keimen und Fermentieren kann den Phytatgehalt bestimmter pflanzlicher Lebensmittel reduzieren.","Eine abwechslungsreiche Ernährung kann den Bedarf in der Regel decken. Bei rein pflanzlicher Ernährung ist eine bewusste Auswahl zinkreicher Lebensmittel sinnvoll."] },
+      { id: "mangel", heading: "Zinkmangel: Risiken und Anzeichen", paragraphs: ["Ein Mangel kann sich unter anderem durch Hautveränderungen, verzögerte Wundheilung, Haarausfall, Geschmacksstörungen oder erhöhte Infektanfälligkeit zeigen. Diese Beschwerden sind unspezifisch und erlauben keine sichere Selbstdiagnose.","Ein erhöhtes Risiko besteht bei bestimmten Darmerkrankungen, chronischen Durchfällen, stark eingeschränkter Ernährung oder erhöhtem Bedarf. Die Diagnostik muss klinischen Kontext und Ernährung berücksichtigen; Serumwerte sind nicht immer eindeutig."] },
+      { id: "supplemente", heading: "Zinkpräparate: Wechselwirkungen und Überdosierung", paragraphs: ["Zinkpräparate sind bei nachgewiesenem Mangel oder konkreter Indikation sinnvoll, nicht als pauschale Immunstärkung. Hohe oder langfristige Zufuhr kann die Kupferaufnahme hemmen und dadurch Blutbild- und Nervensystemstörungen verursachen.","Zink kann die Aufnahme bestimmter Antibiotika und Penicillamin beeinträchtigen. Die erforderlichen Einnahmeabstände unterscheiden sich je nach Arzneimittel. Halten Sie sich an die Produktangaben und lassen Sie eine längerfristige Einnahme medizinisch prüfen."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Bei Verdacht auf Zinkmangel, chronischen Erkrankungen oder regelmäßiger Medikamenteneinnahme sollte eine Ergänzung medizinisch abgestimmt werden. Hoch dosierte Zinkpräparate sind keine harmlose Vorsorgemaßnahme."] }
+    ],
+    sources: [
+      { title: "Zink – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/zink/", accessed: "2026-12-08" },
+      { title: "Zinc – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Höchstmengenvorschläge für Vitamine und Mineralstoffe in Nahrungsergänzungsmitteln", publisher: "Bundesinstitut für Risikobewertung (BfR)", url: "https://www.bfr.bund.de/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "kalium-blutdruck-muskeln",
+    title: "Kalium: Aufgaben, Lebensmittel, Blutwerte und Risiken",
+    category: "vitamine-naehrstoffe",
+    tags: ["Kalium","Elektrolyte","Blutdruck","Nieren","Mineralstoffe"],
+    intro: "Kalium ist ein lebenswichtiger Elektrolyt. Es trägt zur normalen Funktion von Nerven und Muskeln bei und ist an der Regulation des Flüssigkeits- und Säure-Basen-Haushalts beteiligt. Sowohl zu niedrige als auch zu hohe Kaliumwerte können gefährliche Herzrhythmusstörungen auslösen.",
+    excerpt: "Warum Kalium wichtig ist, welche Lebensmittel es liefern und weshalb Kaliumpräparate besondere Vorsicht erfordern.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Kalium ist wichtig für elektrische Signale in Nerven- und Muskelzellen.","Die DGE nennt für Erwachsene einen Schätzwert von 4.000 mg pro Tag.","Kartoffeln, Gemüse, Obst, Hülsenfrüchte und Nüsse liefern Kalium.","Die Nieren regulieren den Kaliumspiegel im Blut.","Bei Nierenerkrankungen oder bestimmten Medikamenten kann Kalium gefährlich ansteigen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Kalium?", paragraphs: ["Kalium ist das wichtigste positiv geladene Ion innerhalb der Körperzellen. Es ist für das Membranpotenzial und damit für die Erregbarkeit von Nerven- und Muskelzellen entscheidend. Auch die normale Herzfunktion hängt von einer engen Regulation des Kaliumspiegels ab.","Kalium wirkt außerdem am Flüssigkeits- und Säure-Basen-Haushalt mit. Der Blutwert wird vor allem über die Nieren und hormonelle Regelkreise gesteuert."] },
+      { id: "bedarf", heading: "Wie viel Kalium wird benötigt?", paragraphs: ["Die DGE nennt für Erwachsene einen Schätzwert für eine angemessene Zufuhr von 4.000 mg täglich. Das ist eine Orientierungsgröße für die Ernährung und keine Empfehlung, Kalium als Supplement einzunehmen.","Der Bedarf und die sichere Zufuhr müssen bei Nierenerkrankungen, bestimmten Herzkrankheiten oder der Einnahme kaliumwirksamer Medikamente individuell beurteilt werden."] },
+      { id: "quellen", heading: "Kaliumreiche Lebensmittel", paragraphs: ["Kalium steckt in Kartoffeln, Gemüse, Obst, Hülsenfrüchten, Nüssen und Vollkornprodukten. Eine Ernährung mit vielen wenig verarbeiteten pflanzlichen Lebensmitteln trägt meist gut zur Versorgung bei.","Kaliumsalz als Ersatz für Speisesalz kann die Kaliumzufuhr deutlich erhöhen. Menschen mit eingeschränkter Nierenfunktion oder bestimmten Medikamenten sollten solche Produkte nicht ohne medizinische Rücksprache verwenden."] },
+      { id: "abweichungen", heading: "Zu niedrige und zu hohe Kaliumwerte", paragraphs: ["Ein Kaliummangel (Hypokaliämie) kann beispielsweise durch Erbrechen, Durchfall, bestimmte Entwässerungsmedikamente oder hormonelle Störungen entstehen. Mögliche Folgen sind Muskelschwäche, Verstopfung und Herzrhythmusstörungen.","Ein erhöhter Kaliumwert (Hyperkaliämie) kann bei eingeschränkter Nierenfunktion, bestimmten Arzneimitteln oder Gewebeschäden auftreten. Er kann gefährliche Herzrhythmusstörungen verursachen und bleibt mitunter zunächst symptomarm."] },
+      { id: "diagnostik", heading: "Blutwerte und Supplemente", paragraphs: ["Kalium wird im Blutserum oder Plasma gemessen. Ein unerwartet hoher Wert kann auch durch eine Probenveränderung, etwa Hämolyse, entstehen und muss je nach Situation kontrolliert werden. Die Interpretation gehört in den medizinischen Kontext.","Kaliumpräparate und kaliumhaltige Salzersatzprodukte können bei falscher Anwendung gefährlich sein. Besonders ACE-Hemmer, Sartane, kaliumsparende Diuretika und Nierenerkrankungen können das Risiko erhöhter Werte steigern. Nehmen Sie Kalium nicht eigenständig zur Behandlung von Krämpfen ein."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Bei Herzstolpern, ausgeprägter Muskelschwäche oder bekannten auffälligen Kaliumwerten ist medizinische Abklärung erforderlich. Bei Nierenerkrankungen oder entsprechender Medikation keine Kaliumpräparate ohne ärztliche Anweisung einnehmen."] }
+    ],
+    sources: [
+      { title: "Kalium – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/kalium/", accessed: "2026-12-08" },
+      { title: "Potassium – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Potassium disorders: hypokalemia and hyperkalemia", publisher: "Merck Manual Professional", url: "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypokalemia", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "selen-funktion-bedarf-lebensmittel",
+    title: "Selen: Funktion, Bedarf, Lebensmittel und Überdosierung",
+    category: "vitamine-naehrstoffe",
+    tags: ["Selen","Spurenelemente","Schilddrüse","Nahrungsergänzung"],
+    intro: "Selen ist ein essenzielles Spurenelement und Bestandteil von Selenoproteinen. Es unterstützt unter anderem antioxidative Enzyme und den Schilddrüsenstoffwechsel. Zwischen ausreichender Versorgung und schädlicher Überdosierung liegt jedoch ein begrenzter Bereich.",
+    excerpt: "Welche Aufgaben Selen erfüllt, wie die Versorgung gelingt und warum hoch dosierte Präparate problematisch sein können.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: ["Selen ist Bestandteil von Enzymen, die unter anderem am Schilddrüsenhormonstoffwechsel beteiligt sind.","Die DGE nennt Schätzwerte von 70 µg täglich für Männer und 60 µg für Frauen.","Fisch, Fleisch, Eier und einige Getreideprodukte können Selen liefern.","Der Selengehalt pflanzlicher Lebensmittel hängt stark vom Boden ab.","Eine chronisch zu hohe Zufuhr kann Selenose mit Haar- und Nagelveränderungen verursachen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Selen?", paragraphs: ["Selen wird in Selenoproteine eingebaut. Dazu gehören Enzyme, die oxidative Prozesse regulieren und am Stoffwechsel der Schilddrüsenhormone beteiligt sind. Selen trägt außerdem zur normalen Funktion des Immunsystems bei.","Aus diesen biologischen Funktionen folgt nicht, dass zusätzliche Selenpräparate bei gut versorgten Menschen Erkrankungen verhindern oder behandeln."] },
+      { id: "bedarf", heading: "Bedarf und Referenzwerte", paragraphs: ["Die DGE nennt für Erwachsene Schätzwerte von 70 µg täglich für Männer und 60 µg für Frauen. Für Kinder und Jugendliche gelten altersabhängige Werte. Ein Schätzwert beschreibt die angemessene Zufuhr und ist keine Supplementdosierung.","Der tatsächliche Selengehalt von Lebensmitteln kann regional schwanken, weil er vom Selengehalt des Bodens und der Tierfütterung abhängt."] },
+      { id: "quellen", heading: "Welche Lebensmittel enthalten Selen?", paragraphs: ["Selen liefern unter anderem Fisch, Fleisch, Eier und bestimmte Getreideprodukte. Der Gehalt pflanzlicher Lebensmittel hängt stark von Anbaugebiet und Bodenbeschaffenheit ab.","Paranüsse können sehr hohe und stark schwankende Selenmengen enthalten. Sie eignen sich deshalb nicht als exakt dosierbare tägliche Selenquelle; regelmäßiger hoher Verzehr kann zu einer übermäßigen Zufuhr führen."] },
+      { id: "mangel", heading: "Selenmangel und Risikogruppen", paragraphs: ["Ein ausgeprägter Selenmangel ist in Deutschland bei abwechslungsreicher Ernährung eher selten. Ein Risiko kann bei schwerer Mangelernährung, bestimmten chronischen Erkrankungen oder langfristig künstlicher Ernährung ohne ausreichende Spurenelementversorgung bestehen.","Unspezifische Beschwerden wie Müdigkeit oder Haarausfall sind kein Beweis für einen Selenmangel. Eine Supplementierung allein aufgrund solcher Symptome ist nicht sinnvoll."] },
+      { id: "ueberdosierung", heading: "Überdosierung und Nahrungsergänzung", paragraphs: ["Eine chronisch zu hohe Selenzufuhr kann eine Selenose verursachen. Mögliche Anzeichen sind knoblauchartiger Atem, metallischer Geschmack, Übelkeit, Durchfall, Hautausschläge sowie brüchige oder ausfallende Haare und Nägel. Sehr hohe Mengen können schwerwiegende Folgen haben.","Selenpräparate sollten nicht ohne konkreten Grund kombiniert werden, insbesondere wenn Multivitaminprodukte oder Paranüsse bereits Selen liefern. Die sichere Höchstmenge ist nicht mit dem empfohlenen Bedarf gleichzusetzen."] },
+      { id: "hinweis", heading: "Medizinischer Hinweis", paragraphs: ["Bei Schilddrüsenerkrankungen, chronischen Erkrankungen oder dem Wunsch nach hoch dosierter Supplementierung sollte die Versorgung medizinisch besprochen werden. Selen ist kein Ersatz für eine Schilddrüsentherapie."] }
+    ],
+    sources: [
+      { title: "Selen – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/selen/", accessed: "2026-12-08" },
+      { title: "Selenium – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Selen in Nahrungsergänzungsmitteln", publisher: "Bundesinstitut für Risikobewertung (BfR)", url: "https://www.bfr.bund.de/", accessed: "2026-12-08" }
+    ]
+  }
 ];
 
 export function getArticle(slug: string): Article | undefined {
