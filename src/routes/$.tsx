@@ -40,7 +40,7 @@ function ContentPage() {
   "omega-3-fettsaeuren": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000&auto=format&fit=crop&q=85",
   "opc-traubenkernextrakt": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=85",
   "darmmikrobiom-ernaehrung": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1000&auto=format&fit=crop&q=85",
-  "cholesterin-blutfette": "https://images.unsplash.com/photo-1505576399273-565b52d4ac71?w=1000&auto=format&fit=crop&q=85",
+  "cholesterin-blutfette": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&fm=jpg&q=85&w=1200",
   "blutzucker-insulinresistenz": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1000&auto=format&fit=crop&q=85",
   "gefaessgesundheit-atherosklerose": "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1000&auto=format&fit=crop&q=85",
   "naechtliche-wadenkraempfe": "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=1000&auto=format&fit=crop&q=85",
