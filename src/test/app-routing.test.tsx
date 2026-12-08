@@ -73,6 +73,14 @@ describe("App routing", () => {
     }
   });
 
+  it("does not contain duplicate article slugs or visible titles", () => {
+    const normalize = (value: string) => value.toLocaleLowerCase("de").normalize("NFC").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim();
+    const slugs = articles.map((article) => article.slug);
+    const titles = articles.map((article) => normalize(article.title));
+    expect(new Set(slugs).size).toBe(slugs.length);
+    expect(new Set(titles).size).toBe(titles.length);
+  });
+
   it("does not link lexicon entries to missing articles", () => {
     const articleSlugs = new Set(articles.map((article) => article.slug));
     for (const entry of lexicon) {
