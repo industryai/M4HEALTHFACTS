@@ -4811,7 +4811,319 @@ export const articles: Article[] = [
       { title: "Phosphor – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/phosphor/", accessed: "2026-12-08" },
       { title: "Phosphorus – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/", accessed: "2026-12-08" }
     ]
-  }
+  },
+{
+  "slug": "kupfer-funktion-bedarf-lebensmittel",
+  "title": "Kupfer: Funktion, Bedarf, Lebensmittel und Überversorgung",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Kupfer",
+    "Spurenelemente",
+    "Mineralstoffe"
+  ],
+  "intro": "Kupfer ist ein essentielles Spurenelement und Bestandteil zahlreicher Enzyme. Es unterstützt unter anderem den Eisenstoffwechsel, die Energiegewinnung und das Bindegewebe. Ein Mangel ist selten; hoch dosierte Präparate können schaden.",
+  "excerpt": "Nüsse, Vollkornprodukte, Kakao und Hülsenfrüchte liefern Kupfer. Präparate sind normalerweise nicht nötig.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Kupfer ist ein Spurenelement und an bestimmten Enzymfunktionen beteiligt.",
+    "Die DGE nennt für diese Spurenelemente Schätzwerte für eine angemessene Zufuhr.",
+    "Eine ausgewogene Ernährung deckt den Bedarf normalerweise.",
+    "Ein isolierter Nährstoffmangel ist selten und lässt sich nicht anhand unspezifischer Symptome feststellen.",
+    "Hoch dosierte Präparate sollten nicht ohne medizinischen Grund eingenommen werden."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Kupfer?",
+      "paragraphs": [
+        "Kupfer ist ein essentielles Spurenelement und Bestandteil zahlreicher Enzyme. Es unterstützt unter anderem den Eisenstoffwechsel, die Energiegewinnung und das Bindegewebe. Ein Mangel ist selten; hoch dosierte Präparate können schaden.",
+        "Spurenelemente werden nur in kleinen Mengen benötigt. Ihre physiologische Funktion bedeutet nicht automatisch, dass zusätzliche Präparate bei ausreichender Versorgung einen gesundheitlichen Vorteil bieten."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE führt für Jugendliche und Erwachsene Schätzwerte für eine angemessene Zufuhr auf. Bei Kupfer werden 1,0 bis 1,5 mg pro Tag, bei Mangan 2 bis 5 mg, bei Chrom 30 bis 100 µg und bei Molybdän 50 bis 100 µg genannt.",
+        "Diese Orientierungswerte beziehen sich auf die gesamte Zufuhr aus Lebensmitteln und Getränken. Sie sind keine Dosierungsempfehlung für Nahrungsergänzungsmittel."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Lebensmittelquellen",
+      "paragraphs": [
+        "Nüsse, Vollkornprodukte, Kakao und Hülsenfrüchte liefern Kupfer. Präparate sind normalerweise nicht nötig.",
+        "Der Gehalt kann je nach Lebensmittel, Anbau, Bodenbeschaffenheit und Verarbeitung schwanken. Eine abwechslungsreiche Ernährung ist der sinnvollste Weg, den Bedarf zu decken."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Wie häufig ist er?",
+      "paragraphs": [
+        "Ein klinisch relevanter Mangel ist bei gesunden Menschen mit üblicher Ernährung selten. Bestimmte Erkrankungen, Aufnahmestörungen oder besondere medizinische Ernährungssituationen können die Versorgung beeinträchtigen.",
+        "Unspezifische Beschwerden wie Müdigkeit, Haarausfall oder Konzentrationsprobleme beweisen keinen Mangel. Eine gezielte Diagnostik sollte medizinisch erfolgen."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung und mögliche Risiken",
+      "paragraphs": [
+        "Bei ausgewogener Ernährung ist eine zusätzliche Einnahme normalerweise nicht erforderlich. Hoch dosierte Präparate können zu einer übermäßigen Zufuhr führen und je nach Spurenelement gesundheitliche Risiken bergen.",
+        "Chrompräparate sind keine Behandlung für Diabetes oder Übergewicht. Kupferpräparate sind beispielsweise bei Morbus Wilson besonders problematisch. Bei chronischen Erkrankungen oder regelmäßiger Medikamenteneinnahme sollte eine Ergänzung vorher ärztlich oder pharmazeutisch geprüft werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kupfer, Mangan, Chrom, Molybdän – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/kupfer-mangan-chrom-molybdaen/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Copper – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "mangan-funktion-bedarf-lebensmittel",
+  "title": "Mangan: Aufgaben, Lebensmittel und sichere Versorgung",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Mangan",
+    "Spurenelemente",
+    "Mineralstoffe"
+  ],
+  "intro": "Mangan ist ein Spurenelement, das der Körper für verschiedene Enzyme benötigt. Es kommt vor allem in pflanzlichen Lebensmitteln vor. Ein Mangel ist selten, eine übermäßige Aufnahme kann insbesondere das Nervensystem beeinträchtigen.",
+  "excerpt": "Vollkornprodukte, Haferflocken, Nüsse und Tee enthalten Mangan. Hoch dosierte Präparate sind ohne medizinischen Grund nicht ratsam.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Mangan ist ein Spurenelement und an bestimmten Enzymfunktionen beteiligt.",
+    "Die DGE nennt für diese Spurenelemente Schätzwerte für eine angemessene Zufuhr.",
+    "Eine ausgewogene Ernährung deckt den Bedarf normalerweise.",
+    "Ein isolierter Nährstoffmangel ist selten und lässt sich nicht anhand unspezifischer Symptome feststellen.",
+    "Hoch dosierte Präparate sollten nicht ohne medizinischen Grund eingenommen werden."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Mangan?",
+      "paragraphs": [
+        "Mangan ist ein Spurenelement, das der Körper für verschiedene Enzyme benötigt. Es kommt vor allem in pflanzlichen Lebensmitteln vor. Ein Mangel ist selten, eine übermäßige Aufnahme kann insbesondere das Nervensystem beeinträchtigen.",
+        "Spurenelemente werden nur in kleinen Mengen benötigt. Ihre physiologische Funktion bedeutet nicht automatisch, dass zusätzliche Präparate bei ausreichender Versorgung einen gesundheitlichen Vorteil bieten."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE führt für Jugendliche und Erwachsene Schätzwerte für eine angemessene Zufuhr auf. Bei Kupfer werden 1,0 bis 1,5 mg pro Tag, bei Mangan 2 bis 5 mg, bei Chrom 30 bis 100 µg und bei Molybdän 50 bis 100 µg genannt.",
+        "Diese Orientierungswerte beziehen sich auf die gesamte Zufuhr aus Lebensmitteln und Getränken. Sie sind keine Dosierungsempfehlung für Nahrungsergänzungsmittel."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Lebensmittelquellen",
+      "paragraphs": [
+        "Vollkornprodukte, Haferflocken, Nüsse und Tee enthalten Mangan. Hoch dosierte Präparate sind ohne medizinischen Grund nicht ratsam.",
+        "Der Gehalt kann je nach Lebensmittel, Anbau, Bodenbeschaffenheit und Verarbeitung schwanken. Eine abwechslungsreiche Ernährung ist der sinnvollste Weg, den Bedarf zu decken."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Wie häufig ist er?",
+      "paragraphs": [
+        "Ein klinisch relevanter Mangel ist bei gesunden Menschen mit üblicher Ernährung selten. Bestimmte Erkrankungen, Aufnahmestörungen oder besondere medizinische Ernährungssituationen können die Versorgung beeinträchtigen.",
+        "Unspezifische Beschwerden wie Müdigkeit, Haarausfall oder Konzentrationsprobleme beweisen keinen Mangel. Eine gezielte Diagnostik sollte medizinisch erfolgen."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung und mögliche Risiken",
+      "paragraphs": [
+        "Bei ausgewogener Ernährung ist eine zusätzliche Einnahme normalerweise nicht erforderlich. Hoch dosierte Präparate können zu einer übermäßigen Zufuhr führen und je nach Spurenelement gesundheitliche Risiken bergen.",
+        "Chrompräparate sind keine Behandlung für Diabetes oder Übergewicht. Kupferpräparate sind beispielsweise bei Morbus Wilson besonders problematisch. Bei chronischen Erkrankungen oder regelmäßiger Medikamenteneinnahme sollte eine Ergänzung vorher ärztlich oder pharmazeutisch geprüft werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kupfer, Mangan, Chrom, Molybdän – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/kupfer-mangan-chrom-molybdaen/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Manganese – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "chrom-funktion-bedarf-lebensmittel",
+  "title": "Chrom: Bedeutung, Lebensmittel und was Supplemente leisten",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Chrom",
+    "Spurenelemente",
+    "Mineralstoffe"
+  ],
+  "intro": "Chrom wird in der Ernährungswissenschaft als Spurenelement geführt und mit dem Kohlenhydrat- und Fettstoffwechsel in Verbindung gebracht. Die genaue Bedeutung für den Menschen und der Nutzen zusätzlicher Präparate sind jedoch nicht abschließend geklärt.",
+  "excerpt": "Chrom kommt unter anderem in Fleisch, Vollkornprodukten und Gemüse vor. Präparate sind kein Ersatz für eine Diabetesbehandlung und ihre Wirkung zur Gewichtsabnahme ist nicht überzeugend belegt.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Chrom ist ein Spurenelement und an bestimmten Enzymfunktionen beteiligt.",
+    "Die DGE nennt für diese Spurenelemente Schätzwerte für eine angemessene Zufuhr.",
+    "Eine ausgewogene Ernährung deckt den Bedarf normalerweise.",
+    "Ein isolierter Nährstoffmangel ist selten und lässt sich nicht anhand unspezifischer Symptome feststellen.",
+    "Hoch dosierte Präparate sollten nicht ohne medizinischen Grund eingenommen werden."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Chrom?",
+      "paragraphs": [
+        "Chrom wird in der Ernährungswissenschaft als Spurenelement geführt und mit dem Kohlenhydrat- und Fettstoffwechsel in Verbindung gebracht. Die genaue Bedeutung für den Menschen und der Nutzen zusätzlicher Präparate sind jedoch nicht abschließend geklärt.",
+        "Spurenelemente werden nur in kleinen Mengen benötigt. Ihre physiologische Funktion bedeutet nicht automatisch, dass zusätzliche Präparate bei ausreichender Versorgung einen gesundheitlichen Vorteil bieten."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE führt für Jugendliche und Erwachsene Schätzwerte für eine angemessene Zufuhr auf. Bei Kupfer werden 1,0 bis 1,5 mg pro Tag, bei Mangan 2 bis 5 mg, bei Chrom 30 bis 100 µg und bei Molybdän 50 bis 100 µg genannt.",
+        "Diese Orientierungswerte beziehen sich auf die gesamte Zufuhr aus Lebensmitteln und Getränken. Sie sind keine Dosierungsempfehlung für Nahrungsergänzungsmittel."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Lebensmittelquellen",
+      "paragraphs": [
+        "Chrom kommt unter anderem in Fleisch, Vollkornprodukten und Gemüse vor. Präparate sind kein Ersatz für eine Diabetesbehandlung und ihre Wirkung zur Gewichtsabnahme ist nicht überzeugend belegt.",
+        "Der Gehalt kann je nach Lebensmittel, Anbau, Bodenbeschaffenheit und Verarbeitung schwanken. Eine abwechslungsreiche Ernährung ist der sinnvollste Weg, den Bedarf zu decken."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Wie häufig ist er?",
+      "paragraphs": [
+        "Ein klinisch relevanter Mangel ist bei gesunden Menschen mit üblicher Ernährung selten. Bestimmte Erkrankungen, Aufnahmestörungen oder besondere medizinische Ernährungssituationen können die Versorgung beeinträchtigen.",
+        "Unspezifische Beschwerden wie Müdigkeit, Haarausfall oder Konzentrationsprobleme beweisen keinen Mangel. Eine gezielte Diagnostik sollte medizinisch erfolgen."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung und mögliche Risiken",
+      "paragraphs": [
+        "Bei ausgewogener Ernährung ist eine zusätzliche Einnahme normalerweise nicht erforderlich. Hoch dosierte Präparate können zu einer übermäßigen Zufuhr führen und je nach Spurenelement gesundheitliche Risiken bergen.",
+        "Chrompräparate sind keine Behandlung für Diabetes oder Übergewicht. Kupferpräparate sind beispielsweise bei Morbus Wilson besonders problematisch. Bei chronischen Erkrankungen oder regelmäßiger Medikamenteneinnahme sollte eine Ergänzung vorher ärztlich oder pharmazeutisch geprüft werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kupfer, Mangan, Chrom, Molybdän – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/kupfer-mangan-chrom-molybdaen/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Chromium – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+},
+{
+  "slug": "molybdaen-funktion-bedarf-lebensmittel",
+  "title": "Molybdän: Funktion, Bedarf und Lebensmittelquellen",
+  "category": "vitamine-naehrstoffe",
+  "tags": [
+    "Molybdän",
+    "Spurenelemente",
+    "Mineralstoffe"
+  ],
+  "intro": "Molybdän ist ein essentielles Spurenelement und Bestandteil bestimmter Enzyme. Der Körper benötigt davon nur sehr kleine Mengen. Eine ausgewogene Ernährung deckt den Bedarf normalerweise; ein Mangel ist ausgesprochen selten.",
+  "excerpt": "Hülsenfrüchte und Getreide sind wichtige Lebensmittelquellen. Ein spezielles Molybdänpräparat ist in der Regel nicht notwendig.",
+  "readingMinutes": 6,
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "keyFacts": [
+    "Molybdän ist ein Spurenelement und an bestimmten Enzymfunktionen beteiligt.",
+    "Die DGE nennt für diese Spurenelemente Schätzwerte für eine angemessene Zufuhr.",
+    "Eine ausgewogene Ernährung deckt den Bedarf normalerweise.",
+    "Ein isolierter Nährstoffmangel ist selten und lässt sich nicht anhand unspezifischer Symptome feststellen.",
+    "Hoch dosierte Präparate sollten nicht ohne medizinischen Grund eingenommen werden."
+  ],
+  "sections": [
+    {
+      "id": "funktion",
+      "heading": "Welche Aufgaben hat Molybdän?",
+      "paragraphs": [
+        "Molybdän ist ein essentielles Spurenelement und Bestandteil bestimmter Enzyme. Der Körper benötigt davon nur sehr kleine Mengen. Eine ausgewogene Ernährung deckt den Bedarf normalerweise; ein Mangel ist ausgesprochen selten.",
+        "Spurenelemente werden nur in kleinen Mengen benötigt. Ihre physiologische Funktion bedeutet nicht automatisch, dass zusätzliche Präparate bei ausreichender Versorgung einen gesundheitlichen Vorteil bieten."
+      ]
+    },
+    {
+      "id": "bedarf",
+      "heading": "Wie hoch ist der Bedarf?",
+      "paragraphs": [
+        "Die DGE führt für Jugendliche und Erwachsene Schätzwerte für eine angemessene Zufuhr auf. Bei Kupfer werden 1,0 bis 1,5 mg pro Tag, bei Mangan 2 bis 5 mg, bei Chrom 30 bis 100 µg und bei Molybdän 50 bis 100 µg genannt.",
+        "Diese Orientierungswerte beziehen sich auf die gesamte Zufuhr aus Lebensmitteln und Getränken. Sie sind keine Dosierungsempfehlung für Nahrungsergänzungsmittel."
+      ]
+    },
+    {
+      "id": "lebensmittel",
+      "heading": "Lebensmittelquellen",
+      "paragraphs": [
+        "Hülsenfrüchte und Getreide sind wichtige Lebensmittelquellen. Ein spezielles Molybdänpräparat ist in der Regel nicht notwendig.",
+        "Der Gehalt kann je nach Lebensmittel, Anbau, Bodenbeschaffenheit und Verarbeitung schwanken. Eine abwechslungsreiche Ernährung ist der sinnvollste Weg, den Bedarf zu decken."
+      ]
+    },
+    {
+      "id": "mangel",
+      "heading": "Mangel: Wie häufig ist er?",
+      "paragraphs": [
+        "Ein klinisch relevanter Mangel ist bei gesunden Menschen mit üblicher Ernährung selten. Bestimmte Erkrankungen, Aufnahmestörungen oder besondere medizinische Ernährungssituationen können die Versorgung beeinträchtigen.",
+        "Unspezifische Beschwerden wie Müdigkeit, Haarausfall oder Konzentrationsprobleme beweisen keinen Mangel. Eine gezielte Diagnostik sollte medizinisch erfolgen."
+      ]
+    },
+    {
+      "id": "supplemente",
+      "heading": "Nahrungsergänzung und mögliche Risiken",
+      "paragraphs": [
+        "Bei ausgewogener Ernährung ist eine zusätzliche Einnahme normalerweise nicht erforderlich. Hoch dosierte Präparate können zu einer übermäßigen Zufuhr führen und je nach Spurenelement gesundheitliche Risiken bergen.",
+        "Chrompräparate sind keine Behandlung für Diabetes oder Übergewicht. Kupferpräparate sind beispielsweise bei Morbus Wilson besonders problematisch. Bei chronischen Erkrankungen oder regelmäßiger Medikamenteneinnahme sollte eine Ergänzung vorher ärztlich oder pharmazeutisch geprüft werden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kupfer, Mangan, Chrom, Molybdän – Referenzwerte",
+      "publisher": "Deutsche Gesellschaft für Ernährung (DGE)",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/kupfer-mangan-chrom-molybdaen/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Molybdenum – Fact Sheet for Health Professionals",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
 ];
 
 export function getArticle(slug: string): Article | undefined {
