@@ -81,7 +81,11 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Zöliakie", definition: "Chronische immunvermittelte Erkrankung, bei der Gluten eine Entzündung und Schädigung der Dünndarmschleimhaut auslöst.", relatedArticle: "zoeliakie-verstehen" },  { term: "Vitamin A", definition: "Vitamin A ist wichtig für den Sehprozess und die normale Funktion von Haut und Schleimhäuten.", relatedArticle: "vitamin-a-sehen-immunsystem" },
   { term: "Vitamin E", definition: "Vitamin E schützt Zellmembranen vor oxidativen Schäden.", relatedArticle: "vitamin-e-antioxidans-versorgung" },
   { term: "Phosphor", definition: "Phosphat ist Bestandteil von Knochen und Zähnen sowie von ATP und DNA.", relatedArticle: "phosphor-knochen-energiestoffwechsel" },
-
+,
+{"term":"Chrom","definition":"Spurenelement, das mit dem Kohlenhydrat- und Fettstoffwechsel in Verbindung gebracht wird; seine essenzielle Bedeutung beim Menschen wird wissenschaftlich diskutiert.","relatedArticle":"chrom-funktion-bedarf-lebensmittel"},
+{"term":"Kupfer","definition":"Essentielles Spurenelement und Bestandteil verschiedener Enzyme; es ist unter anderem am Eisenstoffwechsel beteiligt.","relatedArticle":"kupfer-funktion-bedarf-lebensmittel"},
+{"term":"Mangan","definition":"Spurenelement und Cofaktor verschiedener Enzyme, das unter anderem am Stoffwechsel sowie an der Knochen- und Knorpelbildung beteiligt ist.","relatedArticle":"mangan-funktion-bedarf-lebensmittel"},
+{"term":"Molybdän","definition":"Essentielles Spurenelement und Bestandteil eines Cofaktors mehrerer Enzyme des Stoffwechsels.","relatedArticle":"molybdaen-funktion-bedarf-lebensmittel"}
 ];
 
 export function slugify(s: string): string {
