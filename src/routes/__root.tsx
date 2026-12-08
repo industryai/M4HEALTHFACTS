@@ -91,7 +91,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:site", content: "@M4healthfacts" },
     ],
     links: [
-      { rel: "stylesheet", href: appCss },
+      { rel: "stylesheet", href: `${appCss}?v=20261208-202` },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
