@@ -5768,6 +5768,93 @@ export const articles: Article[] = [
       { title: "Hausärztliche Risikoberatung zur kardiovaskulären Prävention", publisher: "AWMF", url: "https://www.awmf.org/aktuelles/awmf-aktuell/hausaerztliche-risikoberatung-zur-kardiovaskulaeren-praevention-1", accessed: "2026-12-08" }
     ]
   },
+
+  {
+    slug: "impfstatus-erwachsene-stiko",
+    title: "Impfstatus im Erwachsenenalter: Auffrischungen und STIKO-Empfehlungen",
+    category: "praevention",
+    tags: ["Impfungen", "STIKO", "RKI", "Prävention", "Erwachsene"],
+    intro: "Impfempfehlungen gelten nicht nur für Kinder. Auch im Erwachsenenalter können Auffrischungen, Nachholimpfungen und bestimmte Impfungen abhängig von Alter, Vorerkrankungen, Schwangerschaft oder beruflicher Exposition sinnvoll sein. Maßgeblich sind die jeweils aktuellen Empfehlungen der STIKO.",
+    excerpt: "Wie Erwachsene ihren Impfstatus prüfen, welche Faktoren Empfehlungen beeinflussen und warum der aktuelle STIKO-Impfkalender entscheidend ist.",
+    readingMinutes: 8,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Der Impfstatus sollte anhand des Impfpasses und der aktuellen STIKO-Empfehlungen geprüft werden.",
+      "Auffrisch- und Nachholimpfungen unterscheiden sich je nach Impfstoff und dokumentierter Impfgeschichte.",
+      "Alter, Grunderkrankungen, Schwangerschaft, Beruf und individuelle Risiken können die Empfehlungen verändern."
+    ],
+    sections: [
+      { id: "warum", heading: "Warum Impfungen auch im Erwachsenenalter wichtig bleiben", paragraphs: [
+        "Einige Impfungen benötigen in bestimmten Abständen Auffrischungen, damit der Schutz erhalten bleibt. Andere Impfungen werden empfohlen, wenn eine Grundimmunisierung fehlt oder unvollständig dokumentiert ist.",
+        "Zusätzlich können Impfungen im höheren Lebensalter oder bei bestimmten Erkrankungen besonders relevant sein. Empfehlungen ändern sich, wenn neue wissenschaftliche Erkenntnisse oder eine veränderte Infektionslage dies erforderlich machen."
+      ]},
+      { id: "impfpass", heading: "Impfpass prüfen und Impfstatus klären", paragraphs: [
+        "Der erste Schritt ist ein Blick in den Impfpass. Fehlende Einträge bedeuten nicht automatisch, dass eine Impfung nie erfolgt ist; sie sollten aber mit der Hausarztpraxis oder einer anderen impfenden Stelle geklärt werden.",
+        "Bei unvollständigen oder fehlenden Unterlagen können Nachholimpfungen möglich sein. Ob eine Impfserie neu begonnen oder fortgesetzt wird, hängt vom jeweiligen Impfstoff und den dokumentierten Dosen ab. Das sollte nicht eigenständig aus allgemeinen Tabellen abgeleitet werden."
+      ]},
+      { id: "stiko", heading: "Welche Faktoren beeinflussen die Empfehlungen?", paragraphs: [
+        "Die STIKO unterscheidet Standard-, Indikations- und beruflich bedingte Impfempfehlungen. Alter, chronische Erkrankungen, Immunschwäche, Schwangerschaft, Reisen und bestimmte Tätigkeiten können beeinflussen, welche Impfungen empfohlen werden.",
+        "Der Impfkalender wird regelmäßig aktualisiert. Deshalb ist es wichtig, die aktuelle Fassung des Robert Koch-Instituts zu verwenden und nicht ausschließlich auf ältere Merkblätter oder pauschale Online-Listen zu vertrauen."
+      ]},
+      { id: "beratung", heading: "Impfungen mit medizinischem Fachpersonal besprechen", paragraphs: [
+        "Bei chronischen Erkrankungen, immunsuppressiver Behandlung, Schwangerschaft, früheren schweren Impfreaktionen oder Unsicherheit über den Impfstatus sollte die individuelle Situation ärztlich besprochen werden. Auch mögliche Abstände zwischen verschiedenen Impfungen können relevant sein.",
+        "Dieser Beitrag ersetzt keine persönliche Impfberatung. Verbindlich für die aktuelle Empfehlung sind die STIKO-Veröffentlichungen und die Beratung durch medizinisches Fachpersonal."
+      ]},
+      { id: "fazit", heading: "Fazit: Impfstatus regelmäßig überprüfen", paragraphs: [
+        "Ein vollständiger und nachvollziehbarer Impfpass erleichtert die Planung. Wer den Impfstatus regelmäßig prüfen lässt und den aktuellen STIKO-Impfkalender berücksichtigt, kann fehlende oder fällige Impfungen gezielt klären."
+      ]}
+    ],
+    sources: [
+      { title: "Impfkalender 2026 und Empfehlungen der STIKO", publisher: "Robert Koch-Institut", url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender-node.html", accessed: "2026-12-08" },
+      { title: "Vorsorge durch Impfungen", publisher: "gesund.bund.de", url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/vorsorge-und-frueherkennung/impfungen", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "krebsfrueherkennung-nutzen-grenzen",
+    title: "Krebsfrüherkennung: Nutzen, Risiken und informierte Entscheidungen",
+    category: "praevention",
+    tags: ["Krebsfrüherkennung", "Screening", "Vorsorge", "Prävention", "Früherkennung"],
+    intro: "Früherkennungsuntersuchungen können bestimmte Krebserkrankungen oder Vorstufen entdecken, bevor Beschwerden auftreten. Sie bieten Chancen, haben aber auch Grenzen und mögliche Nachteile. Welche Untersuchung sinnvoll ist, hängt unter anderem von Alter, Geschlecht, persönlichem Risiko und dem jeweiligen Screening-Verfahren ab.",
+    excerpt: "Welche Krebs-Screenings es in Deutschland gibt, was sie leisten können und warum falsch-positive Befunde und Überdiagnosen zur Aufklärung gehören.",
+    readingMinutes: 9,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Früherkennung kann bestimmte Krebserkrankungen oder Vorstufen in einem früheren Stadium entdecken.",
+      "Kein Screening-Test ist vollkommen zuverlässig; falsch-positive und falsch-negative Ergebnisse sind möglich.",
+      "Nutzen und mögliche Schäden unterscheiden sich je nach Krebsart und Untersuchungsmethode."
+    ],
+    sections: [
+      { id: "screening", heading: "Was bedeutet Krebsfrüherkennung?", paragraphs: [
+        "Bei der Krebsfrüherkennung werden Menschen ohne bekannte Beschwerden gezielt untersucht, um bestimmte Krebserkrankungen oder Vorstufen möglichst früh zu entdecken. Bei einigen Krebsarten kann die Behandlung dadurch früher beginnen; bei bestimmten Verfahren können Vorstufen sogar entfernt werden.",
+        "Früherkennung ist nicht dasselbe wie eine Untersuchung bei Beschwerden. Wer neue oder anhaltende Symptome bemerkt, sollte diese unabhängig vom Alter oder dem nächsten Screening-Termin medizinisch abklären lassen."
+      ]},
+      { id: "angebote", heading: "Welche Angebote gibt es in Deutschland?", paragraphs: [
+        "Das gesetzliche Früherkennungsprogramm umfasst Untersuchungen unter anderem für Gebärmutterhals-, Brust-, Haut-, Prostata- und Darmkrebs. Anspruchsalter, Intervalle und Verfahren unterscheiden sich je nach Untersuchung und können sich durch Beschlüsse des Gemeinsamen Bundesausschusses ändern.",
+        "Beispiele sind Abstrich- und HPV-Untersuchungen am Gebärmutterhals, Mammographie, Hautuntersuchungen, die Prostatauntersuchung sowie Darmspiegelung oder Stuhltests. Die jeweils aktuellen Teilnahmebedingungen sollten bei gesund.bund.de, der Krankenkasse oder der behandelnden Praxis geprüft werden."
+      ]},
+      { id: "nutzen", heading: "Welche Vorteile kann Früherkennung haben?", paragraphs: [
+        "Ein früher entdeckter Tumor kann in manchen Fällen besser behandelbar sein. Bei Darm- und Gebärmutterhalskrebs können bestimmte Verfahren auch Vorstufen finden, deren Behandlung die Entstehung einer invasiven Krebserkrankung verhindern kann.",
+        "Der tatsächliche Nutzen hängt von der jeweiligen Krebsart, dem Test, dem Alter und dem persönlichen Risiko ab. Eine pauschale Aussage, dass jedes Screening für jede Person gleichermaßen sinnvoll ist, wäre daher nicht korrekt."
+      ]},
+      { id: "grenzen", heading: "Welche Risiken und Grenzen gibt es?", paragraphs: [
+        "Ein auffälliger Test bedeutet nicht automatisch, dass Krebs vorliegt. Es können falsch-positive Befunde entstehen, die weitere Untersuchungen und Belastungen nach sich ziehen. Umgekehrt kann ein unauffälliges Ergebnis eine Erkrankung nicht mit absoluter Sicherheit ausschließen.",
+        "Bei einer Überdiagnose wird eine Veränderung entdeckt, die zu Lebzeiten möglicherweise nie Beschwerden verursacht hätte. Eine anschließende Behandlung kann dann Nachteile haben, ohne dass ein entsprechender gesundheitlicher Nutzen entsteht. Wie groß diese Risiken sind, unterscheidet sich zwischen den Screening-Programmen."
+      ]},
+      { id: "entscheidung", heading: "Wie trifft man eine informierte Entscheidung?", paragraphs: [
+        "Vor einer Untersuchung sollten Ziel, möglicher Nutzen, Grenzen, Folgeuntersuchungen und mögliche Überdiagnosen verständlich erklärt werden. Hilfreich ist die Frage, welche Konsequenzen ein auffälliger oder unklarer Befund hätte und ob persönliche Risikofaktoren das Vorgehen verändern.",
+        "Bei familiärer Belastung, früheren Krebserkrankungen oder bekannten genetischen Risiken kann eine individuelle Beratung sinnvoll sein. Die Teilnahme an gesetzlichen Früherkennungsangeboten ist grundsätzlich freiwillig."
+      ]},
+      { id: "fazit", heading: "Fazit: Früherkennung bewusst nutzen", paragraphs: [
+        "Krebsfrüherkennung kann Leben retten und Vorstufen entdecken, ist aber kein fehlerfreier Suchtest. Eine informierte Entscheidung berücksichtigt sowohl den möglichen Nutzen als auch falsch-positive Befunde, Überdiagnosen und Folgeuntersuchungen."
+      ]}
+    ],
+    sources: [
+      { title: "Informationen zu Krebsfrüherkennung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/krebsfrueherkennung", accessed: "2026-12-08" },
+      { title: "Früherkennung von Krankheiten im Erwachsenenleben", publisher: "gesund.bund.de", url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/vorsorge-und-frueherkennung/default-91fcf3192114f791799b20ab51c0a639", accessed: "2026-12-08" }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
