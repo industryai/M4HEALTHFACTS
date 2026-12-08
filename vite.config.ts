@@ -5,6 +5,14 @@ const isGitHubPages = process.env.GITHUB_PAGES === "true";
 const githubPagesBasepath = "/M4HEALTHFACTS";
 
 export default defineConfig({
+  // Avoid runtime route-chunk fetches on Cloudflare Pages; ship one client JS bundle.
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: false,
+      },
+    },
+  },
   // Cloudflare Pages serves this app at the domain root.
   // The repository prefix is only needed for an optional GitHub Pages build.
   base: isGitHubPages ? `${githubPagesBasepath}/` : "/",
