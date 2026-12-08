@@ -5969,7 +5969,7 @@ export const articles: Article[] = [
       { title: "Chronische Nierenerkrankung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/chronische-nierenerkrankung", accessed: "2026-12-08" },
       { title: "Chronische Nierenkrankheit (Niereninsuffizienz)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/chronische-nierenkrankheit-niereninsuffizienz.html", accessed: "2026-12-08" },
       { title: "Wie verläuft eine chronische Nierenkrankheit?", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/wie-verlaeuft-eine-chronische-nierenkrankheit-niereninsuffizienz.html", accessed: "2026-12-08" },
-      { title: "Patienteninformation: Chronische Nierenkrankheit Stadium 1–3", publisher: "DEGAM", url: "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-046_Erhoehter%20TSH-Wert%20in%20der%20Hausarztpraxis/oeffentlich/S2k%20LL%20TSH%202023%20Patinfo%20A5%20RZ.pdf", accessed: "2026-12-08" }
+      { title: "Patienteninformation: Chronische Nierenkrankheit Stadium 1–3", publisher: "DEGAM", url: "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S3-Leitlinien/053-048_Versorgung%20von%20Patientinnen%20mit%20nicht-dialysepflichtiger%20Niereninsuffizienz%20in%20der%20Hausarztpraxis/oeffentlich-2024/2024-11-25_01vsf22011_ckdup_anlage_6_patinfo-1-3.pdf", accessed: "2026-12-08" }
     ]
   },
 ];
