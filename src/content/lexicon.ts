@@ -94,6 +94,11 @@ const raw: Omit<LexiconEntry, "slug">[] = [
 {"term":"Biotin","definition":"Biotin, auch Vitamin B7 genannt, ist ein wasserlösliches Vitamin und Cofaktor mehrerer Carboxylasen. Diese Enzyme sind unter anderem am Fett-, Kohlenhydrat- und Aminosäurestoffwechsel beteiligt.","relatedArticle":"biotin-vitamin-b7-funktion-bedarf"},
 {"term":"Cholin","definition":"Essenzieller Nährstoff, der Bestandteil von Zellmembranen ist und unter anderem für Leberfunktion, Fettstoffwechsel und die Bildung von Acetylcholin benötigt wird.","relatedArticle":"cholin"},
 {"term":"Vitamin K2","definition":"Gruppe fettlöslicher Menachinone, die zu den Vitamin-K-Verbindungen gehören und an der Aktivierung bestimmter Proteine beteiligt sind.","relatedArticle":"vitamin-k2"}
+  { term: "Krafttraining", definition: "Training gegen einen Widerstand, das die Muskelkraft und die Funktion der Skelettmuskulatur verbessern soll.", relatedArticle: "krafttraining-gesundheit-grundlagen" },
+  { term: "Sitzverhalten", definition: "Zeit, die im Sitzen oder Liegen mit sehr geringem Energieverbrauch verbracht wird; lange ununterbrochene Phasen sollten regelmäßig durch Bewegung unterbrochen werden.", relatedArticle: "sitzverhalten-gesundheit-reduzieren" },
+  { term: "Bewegungspause", definition: "Kurze Phase körperlicher Aktivität, die längere sitzende oder bewegungsarme Abschnitte unterbricht.", relatedArticle: "sitzverhalten-gesundheit-reduzieren" },
+  { term: "Kardiovaskuläres Risiko", definition: "Wahrscheinlichkeit, innerhalb eines bestimmten Zeitraums eine Herz-Kreislauf-Erkrankung wie Herzinfarkt oder Schlaganfall zu erleiden; sie hängt von mehreren individuellen Faktoren ab.", relatedArticle: "herz-kreislauf-risiko-verstehen" },
+  { term: "Risikofaktor", definition: "Merkmal oder Verhalten, das mit einer erhöhten Wahrscheinlichkeit für eine Erkrankung verbunden ist; mehrere Faktoren werden bei der Risikoeinschätzung gemeinsam betrachtet.", relatedArticle: "herz-kreislauf-risiko-verstehen" },
 ];
 
 export function slugify(s: string): string {
