@@ -99,6 +99,10 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Bewegungspause", definition: "Kurze Phase körperlicher Aktivität, die längere sitzende oder bewegungsarme Abschnitte unterbricht.", relatedArticle: "sitzverhalten-gesundheit-reduzieren" },
   { term: "Kardiovaskuläres Risiko", definition: "Wahrscheinlichkeit, innerhalb eines bestimmten Zeitraums eine Herz-Kreislauf-Erkrankung wie Herzinfarkt oder Schlaganfall zu erleiden; sie hängt von mehreren individuellen Faktoren ab.", relatedArticle: "herz-kreislauf-risiko-verstehen" },
   { term: "Risikofaktor", definition: "Merkmal oder Verhalten, das mit einer erhöhten Wahrscheinlichkeit für eine Erkrankung verbunden ist; mehrere Faktoren werden bei der Risikoeinschätzung gemeinsam betrachtet.", relatedArticle: "herz-kreislauf-risiko-verstehen" },
+  { term: "STIKO", definition: "Ständige Impfkommission am Robert Koch-Institut. Sie entwickelt wissenschaftlich begründete Empfehlungen zu Schutzimpfungen in Deutschland.", relatedArticle: "impfstatus-erwachsene-stiko" },
+  { term: "Auffrischimpfung", definition: "Weitere Impfdosis, die je nach Impfstoff und Empfehlung in einem bestimmten Abstand verabreicht wird, um den Impfschutz aufrechtzuerhalten oder zu verbessern.", relatedArticle: "impfstatus-erwachsene-stiko" },
+  { term: "Krebsfrüherkennung", definition: "Untersuchung von Menschen ohne bekannte Beschwerden mit dem Ziel, bestimmte Krebserkrankungen oder Vorstufen frühzeitig zu entdecken.", relatedArticle: "krebsfrueherkennung-nutzen-grenzen" },
+  { term: "Überdiagnose", definition: "Entdeckung einer Erkrankung oder Gewebeveränderung, die ohne Screening zu Lebzeiten möglicherweise nie Beschwerden verursacht hätte.", relatedArticle: "krebsfrueherkennung-nutzen-grenzen" },
 ];
 
 export function slugify(s: string): string {
