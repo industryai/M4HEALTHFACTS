@@ -110,6 +110,13 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "eGFR", definition: "Geschätzte glomeruläre Filtrationsrate; Laborwert zur Beurteilung, wie gut die Nieren das Blut filtern.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
   { term: "Kreatinin", definition: "Abbauprodukt des Muskelstoffwechsels, dessen Konzentration im Blut unter anderem zur Abschätzung der Nierenfunktion dient.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
   { term: "Albuminurie", definition: "Vermehrte Ausscheidung des Bluteiweißes Albumin über den Urin; kann ein Hinweis auf eine Nierenschädigung sein.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
+  { term: "ALT", definition: "Alanin-Aminotransferase; Enzym, das besonders in Leberzellen vorkommt und bei Zellschädigung im Blut ansteigen kann.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "AST", definition: "Aspartat-Aminotransferase; Enzym aus Leber- und Muskelzellen, dessen Blutwert im Zusammenhang interpretiert werden muss.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "GGT", definition: "Gamma-Glutamyltransferase; Enzym, dessen Blutwert unter anderem bei Leber- und Gallenwegserkrankungen ansteigen kann.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "Bilirubin", definition: "Abbauprodukt des roten Blutfarbstoffs, das von der Leber verarbeitet und über die Galle ausgeschieden wird.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "Alkalische Phosphatase", definition: "Enzym aus verschiedenen Geweben, dessen Erhöhung unter anderem auf Störungen des Galleabflusses hinweisen kann.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "Albumin", definition: "Bluteiweiß, das überwiegend in der Leber gebildet wird und unter anderem den Flüssigkeitshaushalt beeinflusst.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "Ikterus", definition: "Medizinischer Begriff für Gelbsucht, eine gelbliche Verfärbung von Haut und Augen durch erhöhtes Bilirubin.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
 ];
 
 export function slugify(s: string): string {
