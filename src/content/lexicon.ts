@@ -91,7 +91,9 @@ const raw: Omit<LexiconEntry, "slug">[] = [
 {"term":"Vitamin B3","definition":"Niacin ist die Sammelbezeichnung für Nicotinsäure und Nicotinamid. Das wasserlösliche Vitamin ist Bestandteil der Coenzyme NAD und NADP, die für zahlreiche Stoffwechselreaktionen benötigt werden.","relatedArticle":"vitamin-b3-niacin-funktion-bedarf"},
 {"term":"Vitamin B5","definition":"Pantothensäure ist ein wasserlösliches Vitamin und Bestandteil des Coenzyms A. Dieses Molekül ist zentral für den Stoffwechsel von Fettsäuren und Kohlenhydraten sowie für zahlreiche Aufbau- und Abbauprozesse.","relatedArticle":"vitamin-b5-pantothensaeure-funktion"},
 {"term":"Vitamin B6","definition":"Vitamin B6 umfasst mehrere verwandte Verbindungen, darunter Pyridoxin. Es ist als Coenzym an zahlreichen Stoffwechselprozessen beteiligt, insbesondere am Aminosäurestoffwechsel sowie an der Bildung bestimmter Botenstoffe und des Hämoglobins.","relatedArticle":"vitamin-b6-pyridoxin-funktion-bedarf"},
-{"term":"Biotin","definition":"Biotin, auch Vitamin B7 genannt, ist ein wasserlösliches Vitamin und Cofaktor mehrerer Carboxylasen. Diese Enzyme sind unter anderem am Fett-, Kohlenhydrat- und Aminosäurestoffwechsel beteiligt.","relatedArticle":"biotin-vitamin-b7-funktion-bedarf"}
+{"term":"Biotin","definition":"Biotin, auch Vitamin B7 genannt, ist ein wasserlösliches Vitamin und Cofaktor mehrerer Carboxylasen. Diese Enzyme sind unter anderem am Fett-, Kohlenhydrat- und Aminosäurestoffwechsel beteiligt.","relatedArticle":"biotin-vitamin-b7-funktion-bedarf"},
+{"term":"Cholin","definition":"Essenzieller Nährstoff, der Bestandteil von Zellmembranen ist und unter anderem für Leberfunktion, Fettstoffwechsel und die Bildung von Acetylcholin benötigt wird.","relatedArticle":"cholin-funktion-bedarf-lebensmittel"},
+{"term":"Vitamin K2","definition":"Gruppe fettlöslicher Menachinone, die zu den Vitamin-K-Verbindungen gehören und an der Aktivierung bestimmter Proteine beteiligt sind.","relatedArticle":"vitamin-k2-knochen-blutgerinnung"}
 ];
 
 export function slugify(s: string): string {
