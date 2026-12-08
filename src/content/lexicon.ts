@@ -102,6 +102,14 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Auffrischimpfung", definition: "Weitere Impfdosis, die je nach Impfstoff und Empfehlung in einem bestimmten Abstand verabreicht wird, um den Impfschutz aufrechtzuerhalten oder zu verbessern.", relatedArticle: "impfstatus-erwachsene-stiko" },
   { term: "Krebsfrüherkennung", definition: "Untersuchung von Menschen ohne bekannte Beschwerden mit dem Ziel, bestimmte Krebserkrankungen oder Vorstufen frühzeitig zu entdecken.", relatedArticle: "krebsfrueherkennung-nutzen-grenzen" },
   { term: "Überdiagnose", definition: "Entdeckung einer Erkrankung oder Gewebeveränderung, die ohne Screening zu Lebzeiten möglicherweise nie Beschwerden verursacht hätte.", relatedArticle: "krebsfrueherkennung-nutzen-grenzen" },
+
+  { term: "TSH", definition: "Thyreoidea-stimulierendes Hormon aus der Hirnanhangdrüse, das die Hormonproduktion der Schilddrüse reguliert.", relatedArticle: "schilddruesenfunktion-werte-stoerungen" },
+  { term: "Hypothyreose", definition: "Schilddrüsenunterfunktion, bei der zu wenige Schilddrüsenhormone zur Verfügung stehen.", relatedArticle: "schilddruesenfunktion-werte-stoerungen" },
+  { term: "Hyperthyreose", definition: "Schilddrüsenüberfunktion mit einer erhöhten Wirkung beziehungsweise Verfügbarkeit von Schilddrüsenhormonen.", relatedArticle: "schilddruesenfunktion-werte-stoerungen" },
+  { term: "Hashimoto-Thyreoiditis", definition: "Autoimmun bedingte Entzündung der Schilddrüse, die häufig zu einer Schilddrüsenunterfunktion führt.", relatedArticle: "schilddruesenfunktion-werte-stoerungen" },
+  { term: "eGFR", definition: "Geschätzte glomeruläre Filtrationsrate; Laborwert zur Beurteilung, wie gut die Nieren das Blut filtern.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
+  { term: "Kreatinin", definition: "Abbauprodukt des Muskelstoffwechsels, dessen Konzentration im Blut unter anderem zur Abschätzung der Nierenfunktion dient.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
+  { term: "Albuminurie", definition: "Vermehrte Ausscheidung des Bluteiweißes Albumin über den Urin; kann ein Hinweis auf eine Nierenschädigung sein.", relatedArticle: "chronische-nierenkrankheit-erkennen" },
 ];
 
 export function slugify(s: string): string {
