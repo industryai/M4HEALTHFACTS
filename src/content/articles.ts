@@ -5640,6 +5640,134 @@ export const articles: Article[] = [
     }
   ]
 },
+
+  {
+    slug: "krafttraining-gesundheit-grundlagen",
+    title: "Krafttraining: Vorteile, Einstieg und sicheres Training",
+    category: "bewegung-fitness",
+    tags: ["Krafttraining", "Muskeln", "Bewegung", "Gesundheit", "Training"],
+    intro: "Krafttraining stärkt die Muskulatur und kann die körperliche Leistungsfähigkeit in jedem Erwachsenenalter verbessern. Entscheidend sind ein angepasster Einstieg, regelmäßiges Training und eine Technik, die zum eigenen Leistungsstand passt.",
+    excerpt: "Warum Muskelkräftigung wichtig ist, wie oft Erwachsene trainieren sollten und worauf Einsteiger bei Belastung und Erholung achten können.",
+    readingMinutes: 8,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Die WHO empfiehlt Erwachsenen muskelkräftigende Aktivitäten für alle großen Muskelgruppen an mindestens zwei Tagen pro Woche.",
+      "Körpergewicht, Widerstandsbänder und Gewichte können als Trainingswiderstand dienen.",
+      "Belastung und Umfang sollten schrittweise an Fitness, Alter und mögliche Erkrankungen angepasst werden."
+    ],
+    sections: [
+      { id: "nutzen", heading: "Warum ist Krafttraining sinnvoll?", paragraphs: [
+        "Krafttraining beansprucht die Skelettmuskulatur gegen einen Widerstand. Regelmäßige Muskelkräftigung unterstützt Kraft, Funktion und die Fähigkeit, alltägliche Aufgaben wie Tragen, Treppensteigen oder Aufstehen zu bewältigen.",
+        "Muskelkräftigende Aktivität ist nicht nur für sportlich trainierte Menschen gedacht. Auch ältere Erwachsene und Menschen mit chronischen Erkrankungen können profitieren, sofern die Übungen an ihre Möglichkeiten angepasst werden."
+      ]},
+      { id: "empfehlung", heading: "Wie häufig sollte man trainieren?", paragraphs: [
+        "Die WHO empfiehlt Erwachsenen, an mindestens zwei Tagen pro Woche Aktivitäten zur Muskelkräftigung einzubauen, die alle großen Muskelgruppen beanspruchen. Diese Empfehlung ergänzt – sie ersetzt nicht – die Empfehlungen für regelmäßige Ausdaueraktivität.",
+        "Zwischen intensiven Belastungen derselben Muskelgruppen kann Erholung sinnvoll sein. Ein starres Trainingsschema ist nicht für alle erforderlich; entscheidend sind Regelmäßigkeit und eine passende Belastungssteuerung."
+      ]},
+      { id: "einstieg", heading: "Wie gelingt der Einstieg?", paragraphs: [
+        "Ein Einstieg kann mit einfachen Bewegungen wie kontrollierten Kniebeugen zum Stuhl, Wandliegestützen oder Übungen mit einem leichten Widerstandsband erfolgen. Beginnen Sie mit wenigen Übungen und einem Umfang, den Sie technisch sauber bewältigen.",
+        "Steigern Sie zuerst die Bewegungskontrolle und Regelmäßigkeit, danach bei Bedarf Wiederholungen oder Widerstand. Schmerzen, Schwindel oder ungewöhnliche Atemnot sind kein Trainingsziel und sollten ernst genommen werden."
+      ]},
+      { id: "sicherheit", heading: "Sicher trainieren und Grenzen beachten", paragraphs: [
+        "Bei bekannten Herz-Kreislauf-Erkrankungen, erheblichen Gelenkbeschwerden, längerer Inaktivität oder anderen gesundheitlichen Einschränkungen sollte der passende Trainingsbeginn gegebenenfalls medizinisch oder physiotherapeutisch abgestimmt werden.",
+        "Bei akuten Brustschmerzen, Ohnmacht oder ausgeprägter Atemnot ist Training abzubrechen und je nach Situation sofort medizinische Hilfe erforderlich. Dieser Ratgeber ersetzt keine individuelle Untersuchung."
+      ]},
+      { id: "fazit", heading: "Fazit: Regelmäßigkeit vor maximaler Belastung", paragraphs: [
+        "Krafttraining lässt sich mit wenig Ausrüstung in den Alltag integrieren. Zwei oder mehr Einheiten pro Woche mit Übungen für die großen Muskelgruppen entsprechen der WHO-Empfehlung. Ein sicherer, schrittweiser Aufbau ist wichtiger als ein möglichst intensiver Start."
+      ]}
+    ],
+    sources: [
+      { title: "WHO Guidelines on physical activity and sedentary behaviour: at a glance", publisher: "World Health Organization", url: "https://www.who.int/europe/publications/i/item/9789240014886", accessed: "2026-12-08" },
+      { title: "Physical activity – Fact sheet", publisher: "WHO Regional Office for Europe", url: "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "sitzverhalten-gesundheit-reduzieren",
+    title: "Sitzverhalten: Warum Bewegungspausen wichtig sind",
+    category: "bewegung-fitness",
+    tags: ["Sitzverhalten", "Bewegungspausen", "Bewegungsmangel", "Alltag"],
+    intro: "Langes Sitzen ist im Alltag weit verbreitet. Regelmäßige Bewegung und das Unterbrechen langer Sitzphasen können helfen, insgesamt aktiver zu sein. Einzelne Bewegungspausen gleichen jedoch nicht automatisch alle Folgen eines bewegungsarmen Tages aus.",
+    excerpt: "Was langes Sitzen mit Gesundheit zu tun hat, wie Bewegungspausen in den Alltag passen und warum jede zusätzliche Aktivität zählt.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Viel sitzende Zeit ist mit gesundheitlichen Risiken verbunden; regelmäßige Bewegung wirkt dem entgegen.",
+      "Die WHO empfiehlt Erwachsenen mindestens 150 bis 300 Minuten moderate Ausdaueraktivität pro Woche.",
+      "Kurze Geh- und Bewegungsphasen können helfen, Sitzzeiten zu unterbrechen; eine universelle optimale Pausenlänge ist nicht festgelegt."
+    ],
+    sections: [
+      { id: "sitzen", heading: "Warum ist langes Sitzen ein Thema?", paragraphs: [
+        "Langes Sitzen kommt bei Büroarbeit, Autofahrten und in der Freizeit vor. Ein insgesamt bewegungsarmer Lebensstil ist mit einem höheren Risiko für verschiedene nichtübertragbare Erkrankungen verbunden.",
+        "Sitzzeit und körperliche Aktivität sind verwandte, aber nicht identische Aspekte: Wer regelmäßig Sport treibt, kann trotzdem viele Stunden am Tag sitzen. Deshalb ist es sinnvoll, sowohl Bewegung aufzubauen als auch lange Sitzphasen zu unterbrechen."
+      ]},
+      { id: "bewegung", heading: "Wie viel Bewegung wird empfohlen?", paragraphs: [
+        "Für Erwachsene empfiehlt die WHO mindestens 150 bis 300 Minuten moderate Ausdaueraktivität pro Woche oder 75 bis 150 Minuten intensive Aktivität beziehungsweise eine entsprechende Kombination. Zusätzlich sollen an mindestens zwei Tagen pro Woche die großen Muskelgruppen gekräftigt werden.",
+        "Auch geringere Mengen sind ein sinnvoller Anfang. Die WHO betont, dass jede Bewegung zählt und körperliche Aktivität nicht ausschließlich aus Sport bestehen muss."
+      ]},
+      { id: "pausen", heading: "Wie lassen sich Sitzphasen unterbrechen?", paragraphs: [
+        "Praktische Möglichkeiten sind kurze Wege zu Fuß, Treppen statt Aufzug, Telefonate im Stehen, kleine Mobilisationsübungen oder ein kurzer Gang in der Pause. Erinnerungen am Arbeitsplatz können helfen, Bewegung nicht vollständig dem Feierabend zu überlassen.",
+        "Es gibt keine für alle Menschen verbindliche Minutenzahl, nach der eine Sitzpause erfolgen muss. Wichtiger ist, lange ununterbrochene Sitzphasen regelmäßig zu reduzieren und über den Tag mehr Aktivität zu sammeln."
+      ]},
+      { id: "alltag", heading: "Was ist bei gesundheitlichen Einschränkungen zu beachten?", paragraphs: [
+        "Bewegung kann an Alter, Fitness, Behinderung und chronische Erkrankungen angepasst werden. Auch langsames Gehen, Rollstuhlfahren oder geeignete Übungen im Sitzen können körperliche Aktivität sein.",
+        "Bei neuen Beschwerden, Schmerzen oder Unsicherheit über geeignete Belastungen kann eine medizinische oder physiotherapeutische Beratung helfen, passende Möglichkeiten zu finden."
+      ]},
+      { id: "fazit", heading: "Fazit: Weniger sitzen und mehr bewegen", paragraphs: [
+        "Bewegungspausen sind ein alltagstauglicher Baustein, ersetzen aber nicht die regelmäßige Ausdauer- und Muskelaktivität. Schon kleine Veränderungen können den Einstieg erleichtern und helfen, einen bewegungsärmeren Tagesablauf schrittweise aktiver zu gestalten."
+      ]}
+    ],
+    sources: [
+      { title: "WHO Guidelines on physical activity and sedentary behaviour: at a glance", publisher: "World Health Organization", url: "https://www.who.int/europe/publications/i/item/9789240014886", accessed: "2026-12-08" },
+      { title: "Physical activity – Fact sheet", publisher: "WHO Regional Office for Europe", url: "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "herz-kreislauf-risiko-verstehen",
+    title: "Herz-Kreislauf-Risiko: Faktoren erkennen und gemeinsam vorbeugen",
+    category: "herz-kreislauf",
+    tags: ["Herz-Kreislauf-Risiko", "Prävention", "Blutdruck", "Cholesterin", "Rauchen"],
+    intro: "Das persönliche Risiko für Herzinfarkt und Schlaganfall hängt von mehreren Faktoren ab. Blutdruck, Blutfette, Blutzucker, Rauchen, Bewegung, Alter und familiäre Belastung sollten gemeinsam betrachtet werden – nicht als isolierte Einzelwerte.",
+    excerpt: "Welche Faktoren das Herz-Kreislauf-Risiko beeinflussen, warum eine Gesamteinschätzung wichtig ist und wie Prävention individuell geplant wird.",
+    readingMinutes: 9,
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    keyFacts: [
+      "Das kardiovaskuläre Risiko ergibt sich aus dem Zusammenspiel mehrerer Faktoren und der persönlichen Vorgeschichte.",
+      "Die DEGAM-S3-Leitlinie zur hausärztlichen Risikoberatung wurde 2025 veröffentlicht und ist bis November 2029 gültig.",
+      "Präventionsentscheidungen sollten gemeinsam mit medizinischem Fachpersonal und passend zum individuellen Risiko getroffen werden."
+    ],
+    sections: [
+      { id: "risiko", heading: "Was bedeutet Herz-Kreislauf-Risiko?", paragraphs: [
+        "Gemeint ist die Wahrscheinlichkeit, innerhalb eines bestimmten Zeitraums eine Herz-Kreislauf-Erkrankung wie Herzinfarkt oder Schlaganfall zu erleiden. Das Risiko lässt sich nicht aus einem einzigen Messwert zuverlässig ableiten.",
+        "Alter, Blutdruck, Cholesterinwerte, Diabetes, Rauchen, körperliche Aktivität, weitere Erkrankungen und die Familiengeschichte können die Einschätzung beeinflussen. Welche Faktoren besonders ins Gewicht fallen, ist individuell verschieden."
+      ]},
+      { id: "faktoren", heading: "Welche Risikofaktoren spielen eine Rolle?", paragraphs: [
+        "Zu den wichtigen beeinflussbaren Faktoren gehören Rauchen, erhöhter Blutdruck, ungünstige Blutfettwerte, Diabetes beziehungsweise erhöhte Blutzuckerwerte und Bewegungsmangel. Auch Ernährung und Körpergewicht können Teil des Gesamtbildes sein.",
+        "Nicht beeinflussbare Faktoren wie Alter und familiäre Vorbelastung bleiben dennoch wichtig. Sie sind kein Grund zur Resignation, sondern helfen dabei, die Prävention passend auszurichten."
+      ]},
+      { id: "einschaetzung", heading: "Warum zählt die Gesamteinschätzung?", paragraphs: [
+        "Die deutsche DEGAM-S3-Leitlinie zur hausärztlichen Risikoberatung empfiehlt eine strukturierte, individuelle Einschätzung und eine gemeinsame Entscheidungsfindung. Ziel ist, Menschen mit deutlich erhöhtem Risiko zu erkennen und zugleich unnötige Untersuchungen oder Behandlungen bei niedrigem Risiko zu vermeiden.",
+        "Je nach Situation können Blutdruckmessung, Lipidprofil, Blutzucker beziehungsweise HbA1c, Rauchstatus, Vorerkrankungen und Familiengeschichte berücksichtigt werden. Welche Untersuchungen sinnvoll sind, hängt von Alter, Beschwerden und Risikoprofil ab."
+      ]},
+      { id: "vorbeugung", heading: "Was kann das Risiko beeinflussen?", paragraphs: [
+        "Rauchstopp, regelmäßige Bewegung, eine ausgewogene Ernährung und die Behandlung festgestellter Risikofaktoren können zur Prävention beitragen. Die DEGAM-Leitlinie betont, dass regelmäßige Bewegung unabhängig vom individuellen Risikoniveau empfohlen werden soll; auch geringe Aktivität ist besser als keine.",
+        "Ob Medikamente zur Blutdruck-, Blutzucker- oder Cholesterinsenkung sinnvoll sind, richtet sich nach dem individuellen Risiko und der medizinischen Gesamtsituation. Medikamente sollten weder eigenständig begonnen noch abgesetzt werden."
+      ]},
+      { id: "arztgespraech", heading: "Welche Fragen sind beim Arzttermin sinnvoll?", paragraphs: [
+        "Hilfreich ist, nach dem persönlichen Gesamtrisiko zu fragen und zu klären, welche Messwerte tatsächlich relevant sind, wann Kontrollen sinnvoll sind und welche Veränderungen den größten Nutzen versprechen könnten.",
+        "Bei akuten Warnzeichen wie starkem Druck oder Schmerz in der Brust, plötzlicher Atemnot, Lähmungs- oder Sprachstörungen ist keine reguläre Vorsorge gefragt: Dann muss unverzüglich der Notruf 112 gewählt werden."
+      ]},
+      { id: "fazit", heading: "Fazit: Prävention ist individuell", paragraphs: [
+        "Herz-Kreislauf-Prävention bedeutet, mehrere Risikofaktoren gemeinsam zu betrachten und realistische Schritte festzulegen. Eine ärztliche Gesamteinschätzung ist aussagekräftiger als die isolierte Interpretation eines einzelnen Labor- oder Blutdruckwertes."
+      ]}
+    ],
+    sources: [
+      { title: "Hausärztliche Risikoberatung zur kardiovaskulären Prävention – S3-Leitlinie", publisher: "DEGAM", url: "https://www.degam.de/leitlinie-s3-053-024", accessed: "2026-12-08" },
+      { title: "Hausärztliche Risikoberatung zur kardiovaskulären Prävention", publisher: "AWMF", url: "https://www.awmf.org/aktuelles/awmf-aktuell/hausaerztliche-risikoberatung-zur-kardiovaskulaeren-praevention-1", accessed: "2026-12-08" }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
