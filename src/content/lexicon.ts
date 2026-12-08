@@ -29,7 +29,7 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Atherosklerose", definition: "Langfristiger Prozess, bei dem sich Plaques in Arterien bilden und die Durchblutung beeinträchtigen können.", relatedArticle: "gefaessgesundheit-atherosklerose" },
   { term: "Hausmittel", definition: "Überlieferte, meist einfache Anwendungen aus dem Haushalt. Ihre Wirksamkeit ist je nach Anwendung unterschiedlich gut untersucht.", relatedArticle: "hausmittel-erkaeltung-was-hilft" },
   { term: "Immunsystem", definition: "Das körpereigene Abwehrsystem gegen Krankheitserreger und fremde Stoffe.", relatedArticle: "abwehrkraefte-staerken" },
-  { term: "Jod", definition: "Spurenelement, das für die Bildung von Schilddrüsenhormonen benötigt wird.", relatedArticle: "nahrungsergaenzungsmittel-sinnvoll" },
+  { term: "Jod", definition: "Spurenelement, das für die Bildung von Schilddrüsenhormonen benötigt wird.", relatedArticle: "jod-schilddruese-bedarf" },
   { term: "Krafttraining", definition: "Trainingsform, bei der die Muskulatur durch Widerstände gezielt beansprucht und gekräftigt wird.", relatedArticle: "bewegung-im-alltag" },
   { term: "Kalorie", definition: "Maßeinheit für Energie, im Alltag meist als Kilokalorie (kcal) für den Energiegehalt von Lebensmitteln verwendet.", relatedArticle: "freie-zucker-ernaehrung" },
   { term: "Lymphe", definition: "Gewebsflüssigkeit, die über das Lymphsystem transportiert wird und an der Immunabwehr beteiligt ist.", relatedArticle: "abwehrkraefte-staerken" },
@@ -60,7 +60,7 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Darmflora", definition: "Alltagsbegriff für die Gesamtheit der Mikroorganismen im Darm. Fachlich wird meist von Darmmikrobiota gesprochen.", relatedArticle: "darmmikrobiom-ernaehrung" },
   { term: "Diabetes mellitus Typ 2", definition: "Chronische Stoffwechselerkrankung, bei der die Wirkung von Insulin vermindert ist und der Blutzucker dauerhaft erhöht sein kann.", relatedArticle: "diabetes-typ-2" },
   { term: "Enzyme", definition: "Biologische Katalysatoren, meist Eiweiße, die chemische Reaktionen im Körper beschleunigen, ohne dabei dauerhaft verbraucht zu werden.", relatedArticle: "darmmikrobiom-ernaehrung" },
-  { term: "Folsäure", definition: "Synthetische Form des Vitamins Folat, die unter anderem in angereicherten Lebensmitteln und Nahrungsergänzungsmitteln vorkommt. Folat wird für Zellteilung und Blutbildung benötigt.", relatedArticle: "nahrungsergaenzungsmittel-sinnvoll" },
+  { term: "Folsäure", definition: "Synthetische Form des Vitamins Folat, die unter anderem in angereicherten Lebensmitteln und Nahrungsergänzungsmitteln vorkommt. Folat wird für Zellteilung und Blutbildung benötigt.", relatedArticle: "folat-folsaeure-unterschied" },
   { term: "Glukose", definition: "Einfachzucker (Traubenzucker), der für viele Körperzellen eine wichtige Energiequelle ist und im Blut als Blutzucker gemessen wird.", relatedArticle: "blutzucker-insulinresistenz" },
   { term: "Hämoglobin", definition: "Roter Blutfarbstoff in den roten Blutkörperchen. Er bindet Sauerstoff in der Lunge und ermöglicht dessen Transport zu den Geweben.", relatedArticle: "staendige-muedigkeit-erschoepfung" },
   { term: "Herzfrequenz", definition: "Anzahl der Herzschläge pro Minute. Sie verändert sich unter anderem durch körperliche Aktivität, Schlaf, Stress, Alter und Gesundheitszustand.", relatedArticle: "bewegung-im-alltag" },
@@ -69,7 +69,7 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Leber", definition: "Zentrales Stoffwechselorgan. Sie verarbeitet Nährstoffe, bildet Galle, speichert bestimmte Stoffe und baut zahlreiche körpereigene und körperfremde Substanzen um.", relatedArticle: "fettleber-masld" },
   { term: "LDL-Cholesterin", definition: "Cholesterin, das in LDL-Partikeln transportiert wird. Erhöhte LDL-Werte gelten als wichtiger beeinflussbarer Risikofaktor für atherosklerotische Herz-Kreislauf-Erkrankungen.", relatedArticle: "cholesterin-blutfette" },
   { term: "Mikronährstoffe", definition: "Sammelbegriff für Vitamine und Mineralstoffe, die der Körper im Vergleich zu energieliefernden Nährstoffen in kleineren Mengen benötigt.", relatedArticle: "nahrungsergaenzungsmittel-sinnvoll" },
-  { term: "Natrium", definition: "Mengenelement und wichtigstes positiv geladenes Ion außerhalb der Körperzellen. Es trägt unter anderem zur Regulation des Flüssigkeitshaushalts und der Nervenfunktion bei.", relatedArticle: "blutdruck-verstehen" },
+  { term: "Natrium", definition: "Mengenelement und wichtigstes positiv geladenes Ion außerhalb der Körperzellen. Es trägt unter anderem zur Regulation des Flüssigkeitshaushalts und der Nervenfunktion bei.", relatedArticle: "natrium-salz-blutdruck" },
   { term: "Osteoporose", definition: "Skelett-Erkrankung, bei der Knochenmasse und Knochenfestigkeit vermindert sein können. Dadurch steigt das Risiko für Knochenbrüche.", relatedArticle: "vitamin-d-grundlagen" },
   { term: "Präbiotika", definition: "Bestandteile, häufig bestimmte Ballaststoffe, die von Mikroorganismen im Darm gezielt genutzt werden und dadurch die Zusammensetzung oder Aktivität der Darmmikrobiota beeinflussen können.", relatedArticle: "darmmikrobiom-ernaehrung" },
   { term: "Probiotika", definition: "Lebende Mikroorganismen, die bei ausreichender Menge und für bestimmte Stämme und Anwendungsgebiete einen gesundheitlichen Nutzen haben können. Wirkungen sind nicht pauschal auf alle Produkte übertragbar.", relatedArticle: "darmmikrobiom-ernaehrung" },
@@ -77,8 +77,11 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Triglyceride", definition: "Auch Neutralfette genannt. Sie dienen als Energiespeicher und werden im Blut zusammen mit anderen Blutfetten transportiert.", relatedArticle: "cholesterin-blutfette" },
   { term: "Vitamin B12", definition: "Wasserlösliches Vitamin, das unter anderem für Blutbildung und normale Funktion des Nervensystems benötigt wird. Es kommt natürlicherweise vor allem in tierischen Lebensmitteln vor.", relatedArticle: "vitamin-b12-funktion-versorgung-mangel" },
   { term: "Vitamin C", definition: "Wasserlösliches Vitamin, das unter anderem zur normalen Kollagenbildung, zur Funktion des Immunsystems und zum Schutz der Zellen vor oxidativem Stress beiträgt.", relatedArticle: "vitamin-c-funktion-lebensmittel" },
-  { term: "Vitamin K", definition: "Gruppe fettlöslicher Vitamine, die unter anderem für die normale Blutgerinnung und den Knochenstoffwechsel benötigt werden.", relatedArticle: "vitamin-k2" },
-  { term: "Zöliakie", definition: "Chronische immunvermittelte Erkrankung, bei der Gluten eine Entzündung und Schädigung der Dünndarmschleimhaut auslöst.", relatedArticle: "zoeliakie-verstehen" },
+  { term: "Vitamin K", definition: "Gruppe fettlöslicher Vitamine, die unter anderem für die normale Blutgerinnung und den Knochenstoffwechsel benötigt werden.", relatedArticle: "vitamin-k-blutgerinnung-knochen" },
+  { term: "Zöliakie", definition: "Chronische immunvermittelte Erkrankung, bei der Gluten eine Entzündung und Schädigung der Dünndarmschleimhaut auslöst.", relatedArticle: "zoeliakie-verstehen" },  { term: "Vitamin A", definition: "Vitamin A ist wichtig für den Sehprozess und die normale Funktion von Haut und Schleimhäuten.", relatedArticle: "vitamin-a-sehen-immunsystem" },
+  { term: "Vitamin E", definition: "Vitamin E schützt Zellmembranen vor oxidativen Schäden.", relatedArticle: "vitamin-e-antioxidans-versorgung" },
+  { term: "Phosphor", definition: "Phosphat ist Bestandteil von Knochen und Zähnen sowie von ATP und DNA.", relatedArticle: "phosphor-knochen-energiestoffwechsel" },
+
 ];
 
 export function slugify(s: string): string {
