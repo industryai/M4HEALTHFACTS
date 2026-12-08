@@ -30,7 +30,7 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Hausmittel", definition: "Überlieferte, meist einfache Anwendungen aus dem Haushalt. Ihre Wirksamkeit ist je nach Anwendung unterschiedlich gut untersucht.", relatedArticle: "hausmittel-erkaeltung-was-hilft" },
   { term: "Immunsystem", definition: "Das körpereigene Abwehrsystem gegen Krankheitserreger und fremde Stoffe.", relatedArticle: "abwehrkraefte-staerken" },
   { term: "Jod", definition: "Spurenelement, das für die Bildung von Schilddrüsenhormonen benötigt wird.", relatedArticle: "jod-schilddruese-bedarf" },
-  { term: "Krafttraining", definition: "Trainingsform, bei der die Muskulatur durch Widerstände gezielt beansprucht und gekräftigt wird.", relatedArticle: "bewegung-im-alltag" },
+  { term: "Krafttraining", definition: "Trainingsform, bei der die Muskulatur durch Widerstände gezielt beansprucht und gekräftigt wird.", relatedArticle: "krafttraining-gesundheit-grundlagen" },
   { term: "Kalorie", definition: "Maßeinheit für Energie, im Alltag meist als Kilokalorie (kcal) für den Energiegehalt von Lebensmitteln verwendet.", relatedArticle: "freie-zucker-ernaehrung" },
   { term: "Lymphe", definition: "Gewebsflüssigkeit, die über das Lymphsystem transportiert wird und an der Immunabwehr beteiligt ist.", relatedArticle: "abwehrkraefte-staerken" },
   { term: "Magnesium", definition: "Mineralstoff, der an vielen Stoffwechselprozessen sowie an Nerven- und Muskelfunktion beteiligt ist.", relatedArticle: "magnesium-im-alltag" },
