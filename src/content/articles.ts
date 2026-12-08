@@ -4712,8 +4712,8 @@ export const articles: Article[] = [
       { id: "praeparate", heading: "Jodpräparate und medizinische Abklärung", paragraphs: ["Ob ein Präparat sinnvoll ist, hängt von Ernährung, Lebensphase und Schilddrüsengesundheit ab. Bei Schwangerschaft oder Kinderwunsch sollte die Jodversorgung frühzeitig medizinisch besprochen werden.","Bei bekannten Schilddrüsenerkrankungen, Knoten oder laufender Behandlung sollten Jodpräparate nur nach ärztlicher Empfehlung eingenommen werden."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/jod/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Jod – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/jod/", accessed: "2026-12-08" },
+      { title: "Iodine – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4728,8 +4728,8 @@ export const articles: Article[] = [
       { id: "mangel", heading: "Folatmangel und Blutbild", paragraphs: ["Ein ausgeprägter Mangel kann eine megaloblastäre Anämie verursachen. Mögliche Ursachen sind geringe Zufuhr, bestimmte Medikamente oder Aufnahmestörungen.","Ein Vitamin-B12-Mangel kann ähnliche Blutbildveränderungen hervorrufen und neurologische Schäden verursachen. Vor einer längerfristigen hoch dosierten Folsäureeinnahme sollte deshalb ein möglicher B12-Mangel berücksichtigt werden."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/folat/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Folat – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/folat/", accessed: "2026-12-08" },
+      { title: "Folate – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4744,8 +4744,8 @@ export const articles: Article[] = [
       { id: "medikamente", heading: "Vitamin K und Blutverdünner", paragraphs: ["Vitamin-K-Antagonisten wie Phenprocoumon oder Warfarin hemmen den Vitamin-K-Stoffwechsel. Starke Schwankungen der Vitamin-K-Zufuhr können deshalb die Einstellung der Gerinnungshemmung beeinflussen.","Betroffene sollten Vitamin-K-reiche Lebensmittel nicht eigenständig vollständig meiden. Wichtig ist eine möglichst gleichmäßige Zufuhr und die Abstimmung größerer Ernährungsänderungen oder Präparate mit der behandelnden Praxis."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Vitamin K – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-k/", accessed: "2026-12-08" },
+      { title: "Vitamin K – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4760,8 +4760,8 @@ export const articles: Article[] = [
       { id: "blutdruck", heading: "Salz und Blutdruck", paragraphs: ["Eine hohe Salzzufuhr kann bei vielen Menschen den Blutdruck erhöhen. Die WHO empfiehlt Erwachsenen weniger als 2 g Natrium beziehungsweise weniger als 5 g Salz pro Tag.","Salzreduktion ist eine mögliche Maßnahme zur Blutdruckprävention, ersetzt aber bei diagnostiziertem Bluthochdruck keine ärztlich empfohlene Behandlung."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.who.int/news-room/fact-sheets/detail/salt-reduction", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Natrium – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/natrium/", accessed: "2026-12-08" },
+      { title: "Sodium reduction", publisher: "World Health Organization (WHO)", url: "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4776,8 +4776,8 @@ export const articles: Article[] = [
       { id: "risiken", heading: "Mangel und Überversorgung", paragraphs: ["Ein ausgeprägter Vitamin-A-Mangel kann Nachtblindheit und bei schwerem Verlauf Schäden an der Augenoberfläche verursachen.","Eine chronisch hohe Retinolzufuhr kann unter anderem Leber, Knochen und Nervensystem schädigen. Hoch dosierte Präparate sollten nicht ohne medizinische Indikation eingenommen werden."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Vitamin A – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-a/", accessed: "2026-12-08" },
+      { title: "Vitamin A – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4792,8 +4792,8 @@ export const articles: Article[] = [
       { id: "supplemente", heading: "Vitamin-E-Präparate: Nutzen und Risiken", paragraphs: ["Für die routinemäßige Einnahme hoch dosierter Vitamin-E-Präparate zur Krankheitsvorbeugung ist kein allgemeiner Nutzen belegt. Hohe Dosen können die Blutgerinnung beeinflussen und insbesondere zusammen mit gerinnungshemmenden Medikamenten das Blutungsrisiko erhöhen.","Bei chronischen Erkrankungen oder Medikamenteneinnahme sollte die Anwendung individuell medizinisch abgestimmt werden."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Vitamin E – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-e/", accessed: "2026-12-08" },
+      { title: "Vitamin E – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/", accessed: "2026-12-08" }
     ]
   },
   {
@@ -4808,8 +4808,8 @@ export const articles: Article[] = [
       { id: "supplemente", heading: "Phosphatpräparate", paragraphs: ["Phosphatpräparate sind keine allgemeine Nahrungsergänzung. Sie werden nur bei bestimmten medizinischen Indikationen und unter Kontrolle von Blutwerten eingesetzt.","Eine eigenständige Einnahme kann den Elektrolythaushalt stören und insbesondere bei Nierenproblemen gefährlich sein."] }
     ],
     sources: [
-      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/", accessed: "2026-12-08" },
-      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+      { title: "Phosphor – Referenzwerte", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/phosphor/", accessed: "2026-12-08" },
+      { title: "Phosphorus – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/", accessed: "2026-12-08" }
     ]
   }
 ];
