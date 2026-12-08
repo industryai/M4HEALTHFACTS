@@ -4699,6 +4699,118 @@ export const articles: Article[] = [
       { title: "Selenium – Fact Sheet for Health Professionals", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/", accessed: "2026-12-08" },
       { title: "Selen in Nahrungsergänzungsmitteln", publisher: "Bundesinstitut für Risikobewertung (BfR)", url: "https://www.bfr.bund.de/", accessed: "2026-12-08" }
     ]
+  },
+  {
+    slug: "jod-schilddruese-bedarf", title: "Jod: Bedeutung für die Schilddrüse, Bedarf und Versorgung", category: "vitamine-naehrstoffe",
+    tags: ["Jod","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Jod ist ein essenzielles Spurenelement, das die Schilddrüse zur Bildung ihrer Hormone benötigt. Sowohl eine zu geringe als auch eine sehr hohe Zufuhr kann problematisch sein.", excerpt: "Jodversorgung, Lebensmittelquellen, Mangel und Risiken von Präparaten verständlich erklärt.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Jod wird für die Bildung der Schilddrüsenhormone T4 und T3 benötigt.","Jodsalz, Seefisch, Milch und Milchprodukte können zur Versorgung beitragen.","Algenprodukte können extrem hohe und schwankende Jodmengen enthalten.","Bei Schilddrüsenerkrankungen sollten Jodpräparate nicht eigenständig begonnen werden."],
+    sections: [
+      { id: "aufgaben", heading: "Warum braucht der Körper Jod?", paragraphs: ["Jod ist Bestandteil der Schilddrüsenhormone Thyroxin (T4) und Trijodthyronin (T3). Diese Hormone beeinflussen unter anderem Energieumsatz, Wachstum und Entwicklung des Nervensystems.","Besonders während Schwangerschaft und früher Kindheit ist eine ausreichende Versorgung wichtig. Ein Mangel kann die Schilddrüsenfunktion beeinträchtigen; eine sehr hohe Zufuhr kann bei empfindlichen Personen ebenfalls Funktionsstörungen auslösen."] },
+      { id: "quellen", heading: "Lebensmittel mit Jod", paragraphs: ["Jodsalz, Seefisch, Milch und Milchprodukte können wichtige Beiträge liefern. Der Jodgehalt pflanzlicher Lebensmittel schwankt je nach Boden und Anbaugebiet.","Algen und Seetang können extrem hohe Jodmengen enthalten. Produkte mit nicht ausgewiesenem oder stark schwankendem Jodgehalt sind für eine gezielte Versorgung ungeeignet."] },
+      { id: "mangel", heading: "Jodmangel und zu hohe Zufuhr", paragraphs: ["Ein längerfristiger Jodmangel kann eine Vergrößerung der Schilddrüse und eine unzureichende Hormonproduktion begünstigen. Beschwerden wie Müdigkeit oder Gewichtszunahme sind unspezifisch und erlauben keine Selbstdiagnose.","Eine sehr hohe Jodzufuhr kann bei bestimmten Personen eine Über- oder Unterfunktion auslösen. Besondere Vorsicht gilt bei bestehenden Schilddrüsenerkrankungen und hoch konzentrierten Algenpräparaten."] },
+      { id: "praeparate", heading: "Jodpräparate und medizinische Abklärung", paragraphs: ["Ob ein Präparat sinnvoll ist, hängt von Ernährung, Lebensphase und Schilddrüsengesundheit ab. Bei Schwangerschaft oder Kinderwunsch sollte die Jodversorgung frühzeitig medizinisch besprochen werden.","Bei bekannten Schilddrüsenerkrankungen, Knoten oder laufender Behandlung sollten Jodpräparate nur nach ärztlicher Empfehlung eingenommen werden."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/jod/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "folat-folsaeure-unterschied", title: "Folat und Folsäure: Aufgaben, Lebensmittel und Schwangerschaft", category: "vitamine-naehrstoffe",
+    tags: ["Folsäure","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Folat ist ein wasserlösliches B-Vitamin für Zellteilung und Blutbildung. Folsäure ist die synthetische Form, die in Präparaten und angereicherten Lebensmitteln verwendet wird.", excerpt: "Unterschied zwischen Folat und Folsäure, Lebensmittelquellen, Schwangerschaft und Mangel.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Folat ist an DNA-Synthese und Zellteilung beteiligt.","Grünes Blattgemüse, Hülsenfrüchte und Vollkornprodukte liefern Folat.","Eine ausreichende Folsäureversorgung vor und zu Beginn der Schwangerschaft senkt das Risiko von Neuralrohrdefekten.","Ein Folatmangel kann eine megaloblastäre Blutarmut verursachen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Folat?", paragraphs: ["Folat ist an der Bildung von DNA und RNA sowie an Zellteilung und Blutbildung beteiligt. Besonders Gewebe mit hoher Zellteilungsrate ist auf eine ausreichende Versorgung angewiesen.","Folat kommt natürlicherweise in Lebensmitteln vor. Folsäure bezeichnet die stabilere synthetische Form, die Lebensmitteln zugesetzt oder in Präparaten verwendet wird."] },
+      { id: "quellen", heading: "Folat über Lebensmittel aufnehmen", paragraphs: ["Gute Quellen sind grünes Blattgemüse, Salate, Tomaten, Hülsenfrüchte, Nüsse und Vollkornprodukte. Folat ist empfindlich gegenüber Hitze und Auslaugen; schonende Zubereitung kann Verluste reduzieren.","Eine abwechslungsreiche Ernährung unterstützt die Versorgung, ersetzt aber nicht die gezielte Empfehlung zur Folsäureeinnahme bei Kinderwunsch und in der frühen Schwangerschaft."] },
+      { id: "schwangerschaft", heading: "Folsäure bei Kinderwunsch und Schwangerschaft", paragraphs: ["Eine ausreichende Folsäureversorgung bereits vor der Empfängnis und in den ersten Schwangerschaftswochen senkt das Risiko für Neuralrohrdefekte beim Kind. Da die frühe Entwicklung oft beginnt, bevor eine Schwangerschaft bemerkt wird, ist der Zeitpunkt entscheidend.","Die konkrete Einnahmeempfehlung richtet sich nach aktuellen nationalen Empfehlungen und individuellen Risikofaktoren. Bei Kinderwunsch sollte die Einnahme rechtzeitig mit medizinischem Fachpersonal besprochen werden."] },
+      { id: "mangel", heading: "Folatmangel und Blutbild", paragraphs: ["Ein ausgeprägter Mangel kann eine megaloblastäre Anämie verursachen. Mögliche Ursachen sind geringe Zufuhr, bestimmte Medikamente oder Aufnahmestörungen.","Ein Vitamin-B12-Mangel kann ähnliche Blutbildveränderungen hervorrufen und neurologische Schäden verursachen. Vor einer längerfristigen hoch dosierten Folsäureeinnahme sollte deshalb ein möglicher B12-Mangel berücksichtigt werden."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.dge.de/wissenschaft/referenzwerte/folat/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "vitamin-k-blutgerinnung-knochen", title: "Vitamin K: Blutgerinnung, Knochen und Nahrungsergänzung", category: "vitamine-naehrstoffe",
+    tags: ["Vitamin K","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Vitamin K ist ein fettlösliches Vitamin, das für die normale Blutgerinnung benötigt wird und am Knochenstoffwechsel beteiligt ist.", excerpt: "Vitamin K1 und K2, Lebensmittelquellen und wichtige Wechselwirkungen mit Gerinnungshemmern.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Vitamin K wird für die Aktivierung mehrerer an der Blutgerinnung beteiligter Proteine benötigt.","Grünes Blattgemüse ist eine wichtige Quelle für Vitamin K1.","Vitamin K2 kommt unter anderem in fermentierten Lebensmitteln vor.","Bei Vitamin-K-Antagonisten ist eine gleichmäßige Vitamin-K-Zufuhr wichtig."],
+    sections: [
+      { id: "formen", heading: "Vitamin K1 und K2", paragraphs: ["Vitamin K umfasst mehrere fettlösliche Verbindungen. Vitamin K1 (Phyllochinon) kommt vor allem in grünen Pflanzen vor. Vitamin K2 bezeichnet eine Gruppe von Menachinonen, die in bestimmten tierischen und fermentierten Lebensmitteln vorkommen.","Aus der Bezeichnung K2 allein lässt sich keine allgemeine gesundheitliche Überlegenheit eines Präparats ableiten."] },
+      { id: "aufgaben", heading: "Welche Aufgaben hat Vitamin K?", paragraphs: ["Vitamin K ist Cofaktor eines Enzyms, das bestimmte Proteine aktiviert. Dazu gehören Gerinnungsfaktoren sowie Proteine, die am Knochenstoffwechsel beteiligt sind.","Eine zusätzliche Einnahme über den Bedarf hinaus verbessert die Gerinnung oder Knochengesundheit nicht automatisch."] },
+      { id: "quellen", heading: "Lebensmittel mit Vitamin K", paragraphs: ["Vitamin K1 liefern insbesondere Grünkohl, Spinat, Brokkoli und andere grüne Gemüse. Vitamin K2 findet sich unter anderem in einigen fermentierten Lebensmitteln sowie in bestimmten tierischen Produkten.","Da Vitamin K fettlöslich ist, kann etwas Nahrungsfett die Aufnahme aus einer Mahlzeit unterstützen."] },
+      { id: "medikamente", heading: "Vitamin K und Blutverdünner", paragraphs: ["Vitamin-K-Antagonisten wie Phenprocoumon oder Warfarin hemmen den Vitamin-K-Stoffwechsel. Starke Schwankungen der Vitamin-K-Zufuhr können deshalb die Einstellung der Gerinnungshemmung beeinflussen.","Betroffene sollten Vitamin-K-reiche Lebensmittel nicht eigenständig vollständig meiden. Wichtig ist eine möglichst gleichmäßige Zufuhr und die Abstimmung größerer Ernährungsänderungen oder Präparate mit der behandelnden Praxis."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "natrium-salz-blutdruck", title: "Natrium und Salz: Blutdruck, Bedarf und Ernährung", category: "vitamine-naehrstoffe",
+    tags: ["Natrium","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Natrium ist ein wichtiger Elektrolyt und reguliert gemeinsam mit anderen Mineralstoffen den Flüssigkeitshaushalt. Die wichtigste Natriumquelle in der Ernährung ist Kochsalz.", excerpt: "Natrium im Körper, versteckte Salzquellen und der Zusammenhang zwischen Salzzufuhr und Blutdruck.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Natrium ist wichtig für Flüssigkeitshaushalt sowie Nerven- und Muskelfunktion.","Kochsalz besteht aus Natrium und Chlorid.","Die WHO empfiehlt Erwachsenen weniger als 2 g Natrium beziehungsweise 5 g Salz pro Tag.","Ein großer Teil der Salzzufuhr stammt aus verarbeiteten Lebensmitteln."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Natrium?", paragraphs: ["Natrium ist das wichtigste positiv geladene Ion außerhalb der Körperzellen. Es trägt zur Regulation des Flüssigkeitshaushalts und des Blutvolumens bei und ist für die elektrische Signalübertragung in Nerven und Muskeln erforderlich.","Der Natriumspiegel im Blut wird durch Nieren, Hormone und Wasserhaushalt reguliert. Ein auffälliger Blutwert ist nicht einfach ein Maß für den Salzkonsum."] },
+      { id: "salz", heading: "Unterschied zwischen Natrium und Salz", paragraphs: ["Kochsalz ist Natriumchlorid. Natrium macht ungefähr 40 Prozent der Masse von Kochsalz aus. Deshalb entsprechen 5 g Salz etwa 2 g Natrium.","Lebensmittelkennzeichnungen nennen häufig den Salzgehalt. Achten Sie auf die Angabe pro 100 g und auf die tatsächlich verzehrte Portion."] },
+      { id: "quellen", heading: "Wo steckt besonders viel Salz?", paragraphs: ["Hohe Mengen finden sich häufig in Brot und Backwaren, Wurst, Käse, Fertiggerichten, salzigen Snacks und Würzsoßen. Ein Teil der Zufuhr stammt aus Lebensmitteln, bei denen der Salzgehalt nicht sofort auffällt.","Weniger stark verarbeitete Lebensmittel, Kräuter und Gewürze statt zusätzlichem Salz sowie ein Blick auf Nährwertangaben können helfen, die Zufuhr zu senken."] },
+      { id: "blutdruck", heading: "Salz und Blutdruck", paragraphs: ["Eine hohe Salzzufuhr kann bei vielen Menschen den Blutdruck erhöhen. Die WHO empfiehlt Erwachsenen weniger als 2 g Natrium beziehungsweise weniger als 5 g Salz pro Tag.","Salzreduktion ist eine mögliche Maßnahme zur Blutdruckprävention, ersetzt aber bei diagnostiziertem Bluthochdruck keine ärztlich empfohlene Behandlung."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://www.who.int/news-room/fact-sheets/detail/salt-reduction", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "vitamin-a-sehen-immunsystem", title: "Vitamin A: Sehen, Immunsystem, Lebensmittel und Risiken", category: "vitamine-naehrstoffe",
+    tags: ["Vitamin A","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Vitamin A ist ein fettlösliches Vitamin, das unter anderem für Sehvorgänge, Zellwachstum und Immunfunktion benötigt wird.", excerpt: "Retinol und Beta-Carotin, Lebensmittelquellen und Risiken hoch dosierter Präparate.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Vitamin A ist wichtig für den Sehprozess und die normale Funktion von Haut und Schleimhäuten.","Retinol kommt in tierischen Lebensmitteln vor; Beta-Carotin ist eine Vorstufe aus Pflanzen.","Leber kann sehr hohe Mengen Vitamin A enthalten.","Eine übermäßige Retinolzufuhr kann in der Schwangerschaft besonders relevant sein."],
+    sections: [
+      { id: "formen", heading: "Retinol und Provitamin A", paragraphs: ["Vitamin A umfasst Retinoide wie Retinol sowie pflanzliche Carotinoide, die der Körper teilweise in Vitamin A umwandeln kann. Beta-Carotin ist eine wichtige Provitamin-A-Quelle.","Die Umwandlung von Carotinoiden unterscheidet sich von der direkten Aufnahme von Retinol."] },
+      { id: "aufgaben", heading: "Welche Aufgaben hat Vitamin A?", paragraphs: ["Vitamin A ist am Sehvorgang beteiligt, unterstützt die normale Funktion von Haut und Schleimhäuten und spielt eine Rolle bei Zellwachstum und Immunfunktion.","Ein Mangel kann insbesondere die Dunkeladaptation beeinträchtigen. Ein ausgeprägter Mangel ist bei abwechslungsreicher Ernährung selten, kann aber bei bestimmten Aufnahmestörungen auftreten."] },
+      { id: "quellen", heading: "Lebensmittel mit Vitamin A", paragraphs: ["Retinol liefern unter anderem Leber, Eier und Milchprodukte. Beta-Carotin kommt in Karotten, Süßkartoffeln, Spinat und anderen orangefarbenen oder dunkelgrünen Gemüsen vor.","Leber enthält sehr hohe Retinolmengen. Schwangere sollten aktuelle Empfehlungen zum Verzehr von Leber beachten."] },
+      { id: "risiken", heading: "Mangel und Überversorgung", paragraphs: ["Ein ausgeprägter Vitamin-A-Mangel kann Nachtblindheit und bei schwerem Verlauf Schäden an der Augenoberfläche verursachen.","Eine chronisch hohe Retinolzufuhr kann unter anderem Leber, Knochen und Nervensystem schädigen. Hoch dosierte Präparate sollten nicht ohne medizinische Indikation eingenommen werden."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "vitamin-e-antioxidans-versorgung", title: "Vitamin E: Funktion, Lebensmittel und Supplemente", category: "vitamine-naehrstoffe",
+    tags: ["Vitamin E","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Vitamin E ist ein fettlösliches Antioxidans, das Zellmembranen vor oxidativen Schäden schützt. Es kommt vor allem in pflanzlichen Ölen, Nüssen und Samen vor.", excerpt: "Lebensmittelquellen, Mangelrisiken und mögliche Nebenwirkungen hoch dosierter Vitamin-E-Präparate.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Vitamin E schützt Zellmembranen vor oxidativen Schäden.","Pflanzenöle, Nüsse und Samen sind wichtige Quellen.","Ein ausgeprägter Mangel ist selten und tritt vor allem bei Fettaufnahmestörungen auf.","Hoch dosiertes Vitamin E kann das Blutungsrisiko beeinflussen."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Vitamin E?", paragraphs: ["Vitamin E bezeichnet eine Gruppe fettlöslicher Verbindungen; Alpha-Tocopherol ist die Form, die für den menschlichen Bedarf maßgeblich ist. Es wirkt als Antioxidans und schützt mehrfach ungesättigte Fettsäuren in Zellmembranen vor Oxidation.","Die antioxidative Funktion bedeutet nicht, dass hoch dosierte Präparate automatisch vor Herz-Kreislauf-Erkrankungen oder Krebs schützen."] },
+      { id: "quellen", heading: "Vitamin-E-reiche Lebensmittel", paragraphs: ["Gute Quellen sind Sonnenblumen- und Weizenkeimöl, Nüsse, Samen und einige Gemüse. Eine abwechslungsreiche Ernährung mit pflanzlichen Ölen und Nüssen deckt den Bedarf häufig gut ab.","Da Vitamin E fettlöslich ist, wird es zusammen mit Nahrungsfett aufgenommen."] },
+      { id: "mangel", heading: "Vitamin-E-Mangel", paragraphs: ["Ein ausgeprägter Mangel ist selten. Er kann bei schweren Fettaufnahmestörungen, bestimmten genetischen Erkrankungen oder langjähriger unzureichender Versorgung auftreten.","Mögliche Folgen betreffen Nerven und Muskeln, etwa Koordinationsstörungen oder Muskelschwäche."] },
+      { id: "supplemente", heading: "Vitamin-E-Präparate: Nutzen und Risiken", paragraphs: ["Für die routinemäßige Einnahme hoch dosierter Vitamin-E-Präparate zur Krankheitsvorbeugung ist kein allgemeiner Nutzen belegt. Hohe Dosen können die Blutgerinnung beeinflussen und insbesondere zusammen mit gerinnungshemmenden Medikamenten das Blutungsrisiko erhöhen.","Bei chronischen Erkrankungen oder Medikamenteneinnahme sollte die Anwendung individuell medizinisch abgestimmt werden."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
+  },
+  {
+    slug: "phosphor-knochen-energiestoffwechsel", title: "Phosphor: Aufgaben, Lebensmittel und Versorgung", category: "vitamine-naehrstoffe",
+    tags: ["Phosphor","Vitamine","Mineralstoffe","Nahrungsergänzung"], intro: "Phosphor liegt im Körper überwiegend als Phosphat vor und ist Bestandteil von Knochen, Zähnen, Zellmembranen und energiereichen Molekülen.", excerpt: "Phosphatquellen, Zusatzstoffe und die Bedeutung der Nieren für den Phosphathaushalt.",
+    readingMinutes: 6, publishedAt: "2026-12-08", updatedAt: "2026-12-08",
+    keyFacts: ["Phosphat ist Bestandteil von Knochen und Zähnen sowie von ATP und DNA.","Eiweißreiche Lebensmittel enthalten natürlicherweise Phosphor.","Phosphatzusätze in verarbeiteten Lebensmitteln werden besonders gut aufgenommen.","Bei chronischer Nierenerkrankung kann sich Phosphat im Blut anreichern."],
+    sections: [
+      { id: "aufgaben", heading: "Welche Aufgaben hat Phosphor?", paragraphs: ["Phosphor ist im Körper überwiegend als Phosphat vorhanden. Es ist Bestandteil von Knochen und Zähnen, Zellmembranen, DNA und RNA sowie ATP, dem zentralen Energieträger der Zellen.","Der Phosphatspiegel wird durch Darm, Knochen, Nieren und Hormone reguliert."] },
+      { id: "quellen", heading: "Lebensmittel mit Phosphor", paragraphs: ["Phosphor kommt in Milchprodukten, Fleisch, Fisch, Eiern, Hülsenfrüchten, Nüssen und Vollkornprodukten vor. In vielen verarbeiteten Lebensmitteln werden zusätzlich Phosphate als Zusatzstoffe eingesetzt.","Phosphate aus Zusatzstoffen sind häufig besser verfügbar als Phosphor aus pflanzlichen Lebensmitteln."] },
+      { id: "nieren", heading: "Phosphat und Nierenerkrankungen", paragraphs: ["Die Nieren scheiden überschüssiges Phosphat aus. Bei chronischer Nierenerkrankung kann diese Regulation gestört sein; erhöhte Phosphatwerte können dann zum Mineral- und Knochenstoffwechselproblem beitragen.","Menschen mit Nierenerkrankungen sollten Ernährung und mögliche Phosphatbinder mit dem nephrologischen Behandlungsteam abstimmen."] },
+      { id: "supplemente", heading: "Phosphatpräparate", paragraphs: ["Phosphatpräparate sind keine allgemeine Nahrungsergänzung. Sie werden nur bei bestimmten medizinischen Indikationen und unter Kontrolle von Blutwerten eingesetzt.","Eine eigenständige Einnahme kann den Elektrolythaushalt stören und insbesondere bei Nierenproblemen gefährlich sein."] }
+    ],
+    sources: [
+      { title: "Referenzwerte und Fachinformationen", publisher: "Deutsche Gesellschaft für Ernährung (DGE)", url: "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/", accessed: "2026-12-08" },
+      { title: "Fachinformation", publisher: "NIH Office of Dietary Supplements", url: "https://ods.od.nih.gov/", accessed: "2026-12-08" }
+    ]
   }
 ];
 
