@@ -117,6 +117,13 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Alkalische Phosphatase", definition: "Enzym aus verschiedenen Geweben, dessen Erhöhung unter anderem auf Störungen des Galleabflusses hinweisen kann.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
   { term: "Albumin", definition: "Bluteiweiß, das überwiegend in der Leber gebildet wird und unter anderem den Flüssigkeitshaushalt beeinflusst.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
   { term: "Ikterus", definition: "Medizinischer Begriff für Gelbsucht, eine gelbliche Verfärbung von Haut und Augen durch erhöhtes Bilirubin.", relatedArticle: "leberwerte-verstehen-alt-ast-ggt" },
+  { term: "Erythrozyten", definition: "Rote Blutkörperchen, die mithilfe des Hämoglobins Sauerstoff zu den Geweben transportieren.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "Leukozyten", definition: "Weiße Blutkörperchen, die an der Immunabwehr beteiligt sind.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "Thrombozyten", definition: "Blutplättchen, die gemeinsam mit weiteren Blutbestandteilen den Wundverschluss und die Blutstillung unterstützen.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "Hämatokrit", definition: "Anteil der Blutzellen am Gesamtvolumen des Blutes.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "MCV", definition: "Mittleres Zellvolumen; beschreibt die durchschnittliche Größe der roten Blutkörperchen.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "MCH", definition: "Mittlerer Hämoglobingehalt; beschreibt die durchschnittliche Hämoglobinmenge pro rotem Blutkörperchen.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+  { term: "Differentialblutbild", definition: "Erweiterung des kleinen Blutbilds, bei der die verschiedenen Untergruppen der weißen Blutkörperchen getrennt gezählt werden.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
 ];
 
 export function slugify(s: string): string {
