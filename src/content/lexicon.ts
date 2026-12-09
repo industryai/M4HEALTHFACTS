@@ -134,6 +134,15 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "Thrombolyse", definition: "Medikamentöse Behandlung, bei der ein Blutgerinnsel aufgelöst werden soll; sie kommt bei ausgewählten Schlaganfällen durch Gefäßverschluss infrage.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
   { term: "Thrombektomie", definition: "Kathetergestütztes Verfahren, bei dem ein Blutgerinnsel aus einem Blutgefäß entfernt wird.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
 
+
+  { term: "Tiefe Venenthrombose", definition: "Blutgerinnsel in einer größeren, tief liegenden Vene, meist im Bein; kann eine Lungenembolie verursachen.", relatedArticle: "tiefe-venenthrombose-erkennen" },
+  { term: "Thrombus", definition: "Blutgerinnsel, das sich innerhalb eines Blutgefäßes oder im Herzen bildet.", relatedArticle: "tiefe-venenthrombose-erkennen" },
+  { term: "D-Dimere", definition: "Spaltprodukte, die beim Abbau von Fibrin-Gerinnseln entstehen und im Bluttest bei der Abklärung einer Thrombose oder Lungenembolie helfen können.", relatedArticle: "tiefe-venenthrombose-erkennen" },
+  { term: "Antikoagulanzien", definition: "Arzneimittel, die die Blutgerinnung hemmen und unter anderem zur Behandlung und Vorbeugung von Thrombosen eingesetzt werden.", relatedArticle: "tiefe-venenthrombose-erkennen" },
+  { term: "Lungenembolie", definition: "Verschluss eines Lungengefäßes durch ein eingeschwemmtes Gerinnsel; kann die Atmung und den Kreislauf akut gefährden.", relatedArticle: "lungenembolie-erkennen" },
+  { term: "Duplexsonografie", definition: "Ultraschallverfahren, das Gefäße und den Blutfluss darstellt und zur Diagnose einer tiefen Venenthrombose eingesetzt wird.", relatedArticle: "tiefe-venenthrombose-erkennen" },
+  { term: "Antikoagulation", definition: "Medikamentöse Hemmung der Blutgerinnung, beispielsweise zur Behandlung einer tiefen Venenthrombose oder Lungenembolie.", relatedArticle: "lungenembolie-erkennen" },
+
 ];
 
 export function slugify(s: string): string {
