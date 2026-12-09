@@ -6208,6 +6208,121 @@ export const articles: Article[] = [
     ]
   },
 
+
+  {
+    slug: "tiefe-venenthrombose-erkennen",
+    title: "Tiefe Venenthrombose erkennen: Symptome, Ursachen und Behandlung",
+    category: "herz-kreislauf",
+    tags: ["Thrombose", "Venenthrombose", "Blutgerinnsel", "Beinschwellung", "Venen"],
+    intro: "Bei einer tiefen Venenthrombose bildet sich ein Blutgerinnsel in einer größeren Vene, meist im Bein. Einseitige Schwellung, Schmerzen, Wärme oder Spannungsgefühl können Hinweise sein. Eine rasche medizinische Abklärung ist wichtig, weil sich ein Gerinnsel lösen und eine Lungenembolie verursachen kann.",
+    excerpt: "Einseitig geschwollenes, schmerzendes oder warmes Bein? So wird eine tiefe Venenthrombose erkannt und behandelt.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-09",
+    keyFacts: [
+      "Eine tiefe Venenthrombose entsteht meist in einer größeren Vene des Beins.",
+      "Typische Beschwerden sind einseitige Schwellung, Schmerzen, Druckempfindlichkeit und Wärme – sie können aber auch fehlen.",
+      "Bei Verdacht sollte zeitnah ärztlich untersucht werden; Symptome allein sichern die Diagnose nicht.",
+      "Eine Lungenembolie ist eine mögliche und gefährliche Komplikation.",
+      "Nach Operationen und längerer Immobilität kann das Thromboserisiko erhöht sein."
+    ],
+    sections: [
+      { id: "was-ist", heading: "Was ist eine tiefe Venenthrombose?", paragraphs: [
+        "Bei einer tiefen Venenthrombose (TVT) bildet sich ein Blutgerinnsel in einer Vene, die tief zwischen den Muskeln liegt. Am häufigsten sind die tiefen Venen des Beins betroffen. Das Gerinnsel kann den Blutfluss behindern und eine Entzündungsreaktion der Gefäßwand auslösen.",
+        "Kleine Thrombosen können unbemerkt bleiben. Größere oder ungünstig gelegene Gerinnsel können Beschwerden verursachen. Entscheidend ist, eine mögliche TVT medizinisch abzuklären, statt sie anhand einzelner Symptome selbst zu beurteilen."
+      ] },
+      { id: "symptome", heading: "Welche Symptome können auftreten?", paragraphs: [
+        "Eine tiefe Venenthrombose betrifft häufig nur ein Bein. Mögliche Anzeichen sind eine neu aufgetretene Schwellung, Schmerzen oder Druckempfindlichkeit, ein Spannungs- oder Schweregefühl sowie eine wärmere Haut. Auch eine rötliche oder bläuliche Verfärbung kann vorkommen.",
+        "Die Beschwerden hängen davon ab, wo das Gerinnsel liegt und wie stark es den Blutfluss behindert. Manche Betroffene haben nur geringe Beschwerden oder bemerken gar nichts. Umgekehrt können dieselben Symptome auch durch andere Erkrankungen entstehen."
+      ] },
+      { id: "risikofaktoren", heading: "Welche Faktoren erhöhen das Risiko?", paragraphs: [
+        "Das Risiko steigt unter anderem nach größeren Operationen, Knochenbrüchen, längerer Bettlägerigkeit oder längerer Immobilität. Auch frühere Thrombosen, bestimmte Krebserkrankungen, Schwangerschaft und Wochenbett, höheres Alter, starkes Übergewicht sowie östrogenhaltige hormonelle Verhütung oder Hormontherapie können eine Rolle spielen.",
+        "Mehrere gleichzeitig bestehende Risikofaktoren können sich gegenseitig verstärken. Eine Thrombose kann jedoch auch ohne einen klar erkennbaren Auslöser auftreten."
+      ] },
+      { id: "diagnose", heading: "Wie wird eine Thrombose festgestellt?", paragraphs: [
+        "Die Ärztin oder der Arzt erhebt zunächst die Krankengeschichte, fragt nach Risikofaktoren und untersucht das Bein. Aus den Beschwerden allein lässt sich eine Thrombose nicht sicher bestätigen oder ausschließen.",
+        "Je nach klinischer Wahrscheinlichkeit kann ein D-Dimer-Bluttest eingesetzt werden. Ein unauffälliger Wert kann bei niedriger oder mittlerer Wahrscheinlichkeit helfen, eine Thrombose auszuschließen. Bei auffälligem Befund oder hoher Wahrscheinlichkeit wird in der Regel eine Duplex- beziehungsweise Kompressionssonografie der Beinvenen durchgeführt.",
+        "Ein erhöhter D-Dimer-Wert beweist keine Thrombose. Er kann auch bei anderen Situationen wie Entzündungen, Schwangerschaft oder nach Operationen auftreten. Die Untersuchungsergebnisse müssen deshalb zusammen bewertet werden."
+      ] },
+      { id: "behandlung", heading: "Wie wird eine tiefe Venenthrombose behandelt?", paragraphs: [
+        "Die Behandlung erfolgt in der Regel mit gerinnungshemmenden Medikamenten (Antikoagulanzien). Sie verhindern, dass das Gerinnsel weiter wächst und neue Gerinnsel entstehen. Der Körper baut das vorhandene Gerinnsel anschließend schrittweise ab. Auswahl und Dauer der Behandlung richten sich unter anderem nach Lage, Auslöser, Rückfallrisiko und Blutungsrisiko.",
+        "In bestimmten Situationen können zusätzlich Kompressionsmaßnahmen oder spezielle Eingriffe erwogen werden. Diese Entscheidungen trifft das Behandlungsteam individuell. Beginnen, beenden oder verändern Sie gerinnungshemmende Medikamente niemals eigenständig."
+      ] },
+      { id: "lungenembolie", heading: "Warnzeichen einer Lungenembolie", paragraphs: [
+        "Löst sich ein Teil des Gerinnsels und gelangt über den Blutstrom in die Lunge, kann es dort ein Blutgefäß verschließen. Eine Lungenembolie kann lebensbedrohlich sein.",
+        "Plötzlich auftretende Atemnot, Brustschmerzen – insbesondere beim Einatmen –, Herzrasen, Schwindel, Ohnmacht oder Husten mit blutigem Auswurf sind mögliche Warnzeichen. Bei solchen Beschwerden sofort 112 wählen."
+      ] },
+      { id: "vorbeugung", heading: "Wie lässt sich das Risiko senken?", paragraphs: [
+        "Regelmäßige Bewegung und das Vermeiden langer ununterbrochener Sitz- oder Liegephasen unterstützen den Blutfluss. Nach Operationen oder Verletzungen sollte die Mobilisation nach medizinischer Anweisung so früh wie möglich erfolgen.",
+        "Nach größeren Eingriffen oder bei bestimmten Risikokonstellationen können ärztlich verordnete Gerinnungshemmer oder medizinische Kompressionsmaßnahmen sinnvoll sein. Ob eine Prophylaxe nötig ist, hängt vom individuellen Thrombose- und Blutungsrisiko ab. Kompressionsstrümpfe oder Medikamente sollten nicht pauschal ohne fachliche Empfehlung eingesetzt werden."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Bei neu aufgetretener einseitiger Beinschwellung oder entsprechenden Schmerzen sollte zeitnah eine medizinische Abklärung erfolgen. Bei plötzlicher Atemnot, Brustschmerzen, Ohnmacht oder blutigem Husten sofort 112 wählen. Dieser Beitrag ersetzt keine Untersuchung oder Behandlung."
+      ] }
+    ],
+    sources: [
+      { title: "Tiefe Venenthrombose (TVT)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/tiefe-venenthrombose-tvt.html", accessed: "2026-12-09" },
+      { title: "Tiefe Venenthrombose (TVT): Ursachen und Behandlung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/tiefe-venenthrombose-tvt", accessed: "2026-12-09" },
+      { title: "Diagnostik und Therapie der Venenthrombose und Lungenembolie – S2k-Leitlinie", publisher: "Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften (AWMF)", url: "https://register.awmf.org/assets/guidelines/065-002l_S2k_Venenthrombose-Lungenembolie_2023-09.pdf", accessed: "2026-12-09" }
+    ]
+  },
+  {
+    slug: "lungenembolie-erkennen",
+    title: "Lungenembolie erkennen: Symptome, Ursachen und Notfallmaßnahmen",
+    category: "herz-kreislauf",
+    tags: ["Lungenembolie", "Atemnot", "Brustschmerzen", "Thrombose", "Notruf 112"],
+    intro: "Eine Lungenembolie entsteht, wenn ein Blutgerinnsel ein Gefäß in der Lunge verschließt. Plötzliche Atemnot, Brustschmerzen, Herzrasen oder Ohnmacht können Warnzeichen sein. Bei Verdacht ist sofortige medizinische Hilfe erforderlich.",
+    excerpt: "Plötzliche Atemnot und Brustschmerzen können auf eine Lungenembolie hinweisen. Wann sofort 112 nötig ist.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-09",
+    keyFacts: [
+      "Eine Lungenembolie entsteht häufig, wenn ein Gerinnsel aus einer tiefen Bein- oder Beckenvene in die Lunge gelangt.",
+      "Plötzliche Atemnot, atemabhängige Brustschmerzen, Herzrasen oder Ohnmacht sind mögliche Warnzeichen.",
+      "Bei Verdacht auf Lungenembolie sofort 112 wählen.",
+      "Eine Lungenembolie kann auch ohne zuvor bemerkte Beinsymptome auftreten.",
+      "Die Behandlung erfolgt im Krankenhaus und richtet sich nach dem Schweregrad."
+    ],
+    sections: [
+      { id: "was-ist", heading: "Was ist eine Lungenembolie?", paragraphs: [
+        "Bei einer Lungenembolie wird ein Blutgefäß in der Lunge durch ein Gerinnsel (Embolus) teilweise oder vollständig verschlossen. Häufig stammt das Gerinnsel aus einer tiefen Vene im Bein oder Becken und wird mit dem Blutstrom bis in die Lungengefäße transportiert.",
+        "Durch den Gefäßverschluss kann der Gasaustausch beeinträchtigt werden. Außerdem wird das rechte Herz stärker belastet, weil es gegen einen erhöhten Widerstand pumpen muss. Eine schwere Lungenembolie kann zu Kreislaufversagen führen."
+      ] },
+      { id: "symptome", heading: "Welche Symptome sind typisch?", paragraphs: [
+        "Mögliche Warnzeichen sind plötzlich einsetzende Atemnot, stechende oder drückende Brustschmerzen, die sich beim tiefen Einatmen oder Husten verstärken können, Herzrasen, Husten und gelegentlich blutiger Auswurf.",
+        "Auch Schwindel, Benommenheit, Ohnmacht, starke Schwäche oder ein ausgeprägtes Angstgefühl können auftreten. Die Beschwerden können unterschiedlich stark sein. Eine Lungenembolie kann in manchen Fällen auch nur geringe oder unspezifische Symptome verursachen.",
+        "Nicht jede Atemnot oder jeder Brustschmerz ist eine Embolie. Umgekehrt schließt das Fehlen einzelner Symptome eine Lungenembolie nicht aus. Eine sichere Einschätzung ist nur durch medizinische Diagnostik möglich."
+      ] },
+      { id: "notfall", heading: "Was ist bei Verdacht zu tun?", paragraphs: [
+        "Bei plötzlich auftretender ungeklärter Atemnot, Brustschmerzen, Ohnmacht oder blutigem Husten sofort 112 wählen. Nennen Sie den Verdacht auf eine Lungenembolie und informieren Sie die Leitstelle über bekannte Thrombosen, kürzliche Operationen oder andere relevante Risikofaktoren.",
+        "Die betroffene Person sollte jede Anstrengung vermeiden und nicht selbst zur Klinik fahren. Lassen Sie sie nicht allein und folgen Sie den Anweisungen der Leitstelle. Geben Sie keine Medikamente auf eigene Faust.",
+        "Bei Bewusstlosigkeit prüfen Sie die Atmung. Atmet die Person nicht normal, beginnen Sie nach Anleitung der Leitstelle mit Wiederbelebungsmaßnahmen."
+      ] },
+      { id: "risikofaktoren", heading: "Welche Risikofaktoren gibt es?", paragraphs: [
+        "Da eine Lungenembolie häufig aus einer tiefen Venenthrombose entsteht, ähneln sich die Risikofaktoren. Dazu zählen größere Operationen, Knochenbrüche, längere Immobilität, frühere Thrombosen oder Embolien, bestimmte Krebserkrankungen, Schwangerschaft und Wochenbett sowie östrogenhaltige hormonelle Präparate.",
+        "Auch höheres Alter, starkes Übergewicht, bestimmte Herz-Kreislauf-Erkrankungen und weitere Begleiterkrankungen können das Risiko beeinflussen. Besonders relevant ist häufig das Zusammentreffen mehrerer Faktoren."
+      ] },
+      { id: "diagnose", heading: "Wie wird eine Lungenembolie diagnostiziert?", paragraphs: [
+        "Im Krankenhaus werden Beschwerden, Krankengeschichte, Kreislaufzustand und mögliche Risikofaktoren beurteilt. Je nach klinischer Wahrscheinlichkeit kommen Bluttests wie D-Dimere, EKG, Ultraschall und bildgebende Verfahren zum Einsatz.",
+        "Bei entsprechender Fragestellung kann eine CT-Pulmonalisangiografie die Lungengefäße darstellen. Bei niedriger oder mittlerer klinischer Wahrscheinlichkeit können unauffällige D-Dimere helfen, eine Embolie auszuschließen. Bei hoher Wahrscheinlichkeit ist eine direkte Bildgebung erforderlich. Die Auswahl der Untersuchungen trifft das Behandlungsteam."
+      ] },
+      { id: "behandlung", heading: "Wie wird eine Lungenembolie behandelt?", paragraphs: [
+        "Viele Betroffene erhalten gerinnungshemmende Medikamente (Antikoagulanzien). Sie verhindern, dass das Gerinnsel weiter wächst oder neue Gerinnsel entstehen. Bei schweren Verläufen mit instabilem Kreislauf können zusätzlich Maßnahmen zur Auflösung oder Entfernung des Gerinnsels notwendig sein.",
+        "Die Dauer der gerinnungshemmenden Behandlung hängt unter anderem davon ab, ob ein vorübergehender Auslöser vorlag, ob weitere Risikofaktoren bestehen und wie hoch das Blutungsrisiko ist. Medikamente dürfen nur nach ärztlicher Anweisung eingenommen oder verändert werden."
+      ] },
+      { id: "nachsorge", heading: "Was ist nach einer Lungenembolie wichtig?", paragraphs: [
+        "Nach der Akutbehandlung sind ärztliche Kontrollen wichtig. Dabei werden unter anderem Beschwerden, Belastbarkeit, mögliche Nebenwirkungen der Gerinnungshemmung und das Risiko weiterer Ereignisse beurteilt.",
+        "Neue oder zunehmende Atemnot, Brustschmerzen, Ohnmacht oder Bluthusten müssen sofort medizinisch abgeklärt werden. Auch anhaltende Belastungseinschränkungen sollten bei der Nachsorge angesprochen werden."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Eine mögliche Lungenembolie ist ein medizinischer Notfall. Bei entsprechenden Warnzeichen sofort 112 wählen. Dieser Beitrag dient der allgemeinen Information und ersetzt keine medizinische Diagnostik oder Behandlung."
+      ] }
+    ],
+    sources: [
+      { title: "Lungenembolie", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/lungenembolie.html", accessed: "2026-12-09" },
+      { title: "Lungenembolie: Ursachen und Behandlung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/lungenembolie", accessed: "2026-12-09" },
+      { title: "Diagnostik und Therapie der Venenthrombose und Lungenembolie – S2k-Leitlinie", publisher: "Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften (AWMF)", url: "https://register.awmf.org/assets/guidelines/065-002l_S2k_Venenthrombose-Lungenembolie_2023-09.pdf", accessed: "2026-12-09" }
+    ]
+  },
+
 ];
 
 export function getArticle(slug: string): Article | undefined {
