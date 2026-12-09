@@ -124,6 +124,16 @@ const raw: Omit<LexiconEntry, "slug">[] = [
   { term: "MCV", definition: "Mittleres Zellvolumen; beschreibt die durchschnittliche Größe der roten Blutkörperchen.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
   { term: "MCH", definition: "Mittlerer Hämoglobingehalt; beschreibt die durchschnittliche Hämoglobinmenge pro rotem Blutkörperchen.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
   { term: "Differentialblutbild", definition: "Erweiterung des kleinen Blutbilds, bei der die verschiedenen Untergruppen der weißen Blutkörperchen getrennt gezählt werden.", relatedArticle: "blutbild-verstehen-kleines-grosses-blutbild" },
+
+  { term: "Herzinfarkt", definition: "Akuter Verschluss eines Herzkranzgefäßes, durch den ein Teil des Herzmuskels nicht mehr ausreichend mit Sauerstoff versorgt wird.", relatedArticle: "herzinfarkt-warnzeichen-richtig-handeln" },
+  { term: "Herzkranzgefäße", definition: "Blutgefäße, die den Herzmuskel mit sauerstoffreichem Blut versorgen.", relatedArticle: "herzinfarkt-warnzeichen-richtig-handeln" },
+  { term: "Troponin", definition: "Eiweiß, das bei einer Schädigung von Herzmuskelzellen ins Blut gelangen kann und im Krankenhaus zur Abklärung eines Herzinfarkts gemessen wird.", relatedArticle: "herzinfarkt-warnzeichen-richtig-handeln" },
+  { term: "Schlaganfall", definition: "Akute Schädigung von Hirngewebe durch eine Durchblutungsstörung oder eine Blutung im Gehirn.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
+  { term: "FAST-Test", definition: "Prüfschema zur Erkennung häufiger Schlaganfallzeichen: Face (Gesicht), Arms (Arme), Speech (Sprache), Time (Zeit/Notruf).", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
+  { term: "TIA", definition: "Transitorische ischämische Attacke: vorübergehende neurologische Ausfälle durch eine kurzzeitige Durchblutungsstörung des Gehirns; ein wichtiges Warnsignal.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
+  { term: "Thrombolyse", definition: "Medikamentöse Behandlung, bei der ein Blutgerinnsel aufgelöst werden soll; sie kommt bei ausgewählten Schlaganfällen durch Gefäßverschluss infrage.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
+  { term: "Thrombektomie", definition: "Kathetergestütztes Verfahren, bei dem ein Blutgerinnsel aus einem Blutgefäß entfernt wird.", relatedArticle: "schlaganfall-erkennen-fast-notfall" },
+
 ];
 
 export function slugify(s: string): string {
