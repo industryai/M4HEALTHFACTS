@@ -6103,6 +6103,111 @@ export const articles: Article[] = [
       { title: "MCV (Mittleres Zellvolumen)", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/mcv-mittleres-zellvolumen.html", accessed: "2026-12-08" }
     ]
   },
+
+  {
+    slug: "herzinfarkt-warnzeichen-richtig-handeln",
+    title: "Herzinfarkt erkennen: Warnzeichen und richtiges Handeln",
+    category: "herz-kreislauf",
+    tags: ["Herzinfarkt", "Brustschmerz", "Notruf 112", "Herz-Kreislauf", "Erste Hilfe"],
+    intro: "Ein Herzinfarkt ist ein medizinischer Notfall. Typische Beschwerden sind Druck oder Schmerzen im Brustkorb und Atemnot; es können aber auch Übelkeit, kalter Schweiß, Schwäche oder Schmerzen im Oberkörper auftreten. Dieser Ratgeber erklärt Warnzeichen und die wichtigsten Schritte bis zum Eintreffen des Rettungsdienstes.",
+    excerpt: "Brustenge, Atemnot, Übelkeit oder kalter Schweiß: Herzinfarkt-Warnzeichen erkennen und sofort richtig reagieren.",
+    readingMinutes: 6,
+    publishedAt: "2026-12-09",
+    keyFacts: [
+      "Bei Verdacht auf Herzinfarkt sofort 112 wählen – nicht selbst ins Krankenhaus fahren.",
+      "Ein Herzinfarkt kann sich durch Druck oder Schmerzen im Brustkorb, Atemnot, Übelkeit und kalten Schweiß bemerkbar machen.",
+      "Beschwerden können in Arme, Rücken, Hals, Kiefer oder Oberbauch ausstrahlen.",
+      "Bei Frauen, älteren Menschen und Menschen mit Diabetes können weniger typische Beschwerden im Vordergrund stehen.",
+      "Auch bei Unsicherheit oder nachlassenden Beschwerden darf ein Notruf nicht verzögert werden."
+    ],
+    sections: [
+      { id: "was-ist", heading: "Was passiert bei einem Herzinfarkt?", paragraphs: [
+        "Bei einem Herzinfarkt wird ein Teil des Herzmuskels plötzlich nicht mehr ausreichend mit Sauerstoff versorgt. Häufig ist ein Herzkranzgefäß durch ein Blutgerinnsel verschlossen, oft auf dem Boden einer bereits bestehenden Gefäßverkalkung. Ohne rasche Behandlung kann Herzmuskelgewebe dauerhaft geschädigt werden.",
+        "Ein Herzinfarkt ist immer ein zeitkritischer Notfall. Die Diagnose und Behandlung gehören in eine Klinik; eine sichere Unterscheidung von anderen Ursachen ist anhand der Symptome allein nicht möglich."
+      ] },
+      { id: "warnzeichen", heading: "Welche Warnzeichen können auftreten?", paragraphs: [
+        "Häufig sind ein starkes Druck-, Enge- oder Schmerzgefühl hinter dem Brustbein. Die Beschwerden können in einen oder beide Arme, den Rücken, Nacken, Kiefer oder Oberbauch ausstrahlen. Sie können plötzlich beginnen oder sich allmählich verstärken und bessern sich typischerweise nicht zuverlässig durch Ruhe.",
+        "Weitere mögliche Anzeichen sind Atemnot, Übelkeit, Erbrechen, kalter Schweiß, Blässe, Schwindel, ausgeprägte Schwäche oder Bewusstlosigkeit. Nicht alle Symptome müssen gleichzeitig auftreten.",
+        "Ein Herzinfarkt kann auch ohne ausgeprägte Brustschmerzen verlaufen. Bei Frauen, älteren Menschen und Menschen mit Diabetes können beispielsweise Atemnot, Übelkeit, ungewöhnliche Erschöpfung oder Schwäche stärker auffallen. Das bedeutet nicht, dass es ein einheitliches geschlechtsspezifisches Symptommuster gibt."
+      ] },
+      { id: "112", heading: "Was ist bei Verdacht sofort zu tun?", paragraphs: [
+        "Wählen Sie unverzüglich den Notruf 112 und schildern Sie den Verdacht auf Herzinfarkt. Warten Sie nicht ab, ob die Beschwerden verschwinden, und fahren Sie nicht selbst zur Klinik. Die Leitstelle kann die passende Hilfe organisieren und am Telefon weitere Anweisungen geben.",
+        "Die betroffene Person sollte jede körperliche Anstrengung vermeiden, möglichst ruhig sitzen oder mit leicht erhöhtem Oberkörper bequem gelagert werden und nicht allein bleiben. Enge Kleidung kann gelockert werden. Öffnen Sie bei Bedarf ein Fenster, sofern dadurch keine Verzögerung entsteht.",
+        "Geben Sie keine fremden Medikamente und keine zusätzlichen Arzneimittel auf eigene Faust. Folgen Sie den Anweisungen der Leitstelle. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie nach Anleitung der Leitstelle mit Wiederbelebungsmaßnahmen und verwenden Sie, falls verfügbar, einen automatisierten externen Defibrillator (AED)."
+      ] },
+      { id: "unterschiede", heading: "Herzinfarkt oder andere Beschwerden?", paragraphs: [
+        "Brustschmerzen können auch durch andere Erkrankungen entstehen, etwa durch Probleme der Lunge, Speiseröhre, Muskeln oder des Bewegungsapparats. Umgekehrt lässt sich ein Herzinfarkt nicht ausschließen, nur weil die Beschwerden ungewöhnlich, mild oder nicht eindeutig sind.",
+        "Eine verlässliche Abklärung benötigt medizinische Untersuchungen, insbesondere ein EKG und Bluttests wie Troponin. Versuchen Sie nicht, anhand von Online-Checklisten selbst eine Diagnose zu stellen."
+      ] },
+      { id: "risiko", heading: "Welche Faktoren erhöhen das Risiko?", paragraphs: [
+        "Zu den wichtigen beeinflussbaren Risikofaktoren gehören Rauchen, Bluthochdruck, erhöhte LDL-Cholesterinwerte, Diabetes, Bewegungsmangel und bestimmte Ernährungs- und Lebensgewohnheiten. Auch Alter, familiäre Vorbelastung und bereits bekannte Gefäßerkrankungen spielen eine Rolle.",
+        "Eine gute Prävention umfasst die Behandlung bekannter Erkrankungen, Rauchstopp, regelmäßige Bewegung und eine ausgewogene Ernährung. Welche Maßnahmen und Medikamente sinnvoll sind, hängt vom individuellen Gesamtrisiko ab."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag dient der allgemeinen Information. Bei möglichen Herzinfarktzeichen gilt: sofort 112 wählen. Der Text ersetzt weder Notruf, ärztliche Untersuchung noch Behandlung."
+      ] }
+    ],
+    sources: [
+      { title: "Herzinfarkt: Ursachen, Behandlung, Rehabilitation", publisher: "gesund.bund.de", url: "https://gesund.bund.de/herzinfarkt", accessed: "2026-12-09" },
+      { title: "Anzeichen eines Herzinfarkts", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/anzeichen-eines-herzinfarkts.html", accessed: "2026-12-09" },
+      { title: "Nummern für den Notfall", publisher: "gesund.bund.de", url: "https://gesund.bund.de/notfallnummern", accessed: "2026-12-09" }
+    ]
+  },
+  {
+    slug: "schlaganfall-erkennen-fast-notfall",
+    title: "Schlaganfall erkennen: FAST-Test, Symptome und Notruf",
+    category: "herz-kreislauf",
+    tags: ["Schlaganfall", "FAST-Test", "TIA", "Notruf 112", "Erste Hilfe"],
+    intro: "Ein Schlaganfall ist ein Notfall, bei dem jede Verzögerung die Folgen verschlimmern kann. Plötzliche Lähmungen, Sprach- oder Sehstörungen sind wichtige Warnzeichen. Der FAST-Test hilft, typische Symptome schnell zu erkennen – ersetzt aber keine medizinische Untersuchung.",
+    excerpt: "Gesicht, Arme, Sprache, Zeit: So hilft der FAST-Test, einen Schlaganfall zu erkennen und richtig zu reagieren.",
+    readingMinutes: 7,
+    publishedAt: "2026-12-09",
+    keyFacts: [
+      "Bei Verdacht auf Schlaganfall sofort 112 wählen – auch wenn die Symptome wieder verschwinden.",
+      "FAST steht für Face, Arms, Speech und Time.",
+      "Typische Warnzeichen sind plötzlich auftretende einseitige Schwäche, Sprachstörungen und Sehstörungen.",
+      "Notieren Sie, wann die Symptome begonnen haben oder wann die Person zuletzt sicher beschwerdefrei war.",
+      "Geben Sie nichts zu essen, zu trinken oder eigenständig Medikamente."
+    ],
+    sections: [
+      { id: "was-ist", heading: "Was ist ein Schlaganfall?", paragraphs: [
+        "Bei einem Schlaganfall wird ein Teil des Gehirns plötzlich nicht mehr ausreichend durchblutet oder es kommt zu einer Blutung im Gehirn. Häufig verschließt ein Blutgerinnsel ein Hirngefäß. In beiden Fällen kann Hirngewebe geschädigt werden und benötigt schnellstmögliche medizinische Versorgung.",
+        "Die Behandlung hängt von der Ursache ab. Deshalb muss im Krankenhaus rasch geklärt werden, ob ein Gefäßverschluss oder eine Blutung vorliegt."
+      ] },
+      { id: "fast", heading: "Der FAST-Test: vier einfache Prüfpunkte", paragraphs: [
+        "Face (Gesicht): Bitten Sie die Person zu lächeln. Hängt ein Mundwinkel herab oder wirkt das Gesicht einseitig verzogen?",
+        "Arms (Arme): Bitten Sie die Person, beide Arme mit den Handflächen nach oben anzuheben. Sinkt ein Arm ab oder kann ein Arm nicht angehoben werden?",
+        "Speech (Sprache): Bitten Sie um einen einfachen Satz. Klingt die Sprache verwaschen, ungewöhnlich oder kann die Person nicht sprechen beziehungsweise Gesprochenes nicht verstehen?",
+        "Time (Zeit): Wenn eines dieser Zeichen neu auftritt, zählt jede Minute. Rufen Sie sofort 112 und nennen Sie den Verdacht auf Schlaganfall."
+      ] },
+      { id: "weitere-symptome", heading: "Weitere mögliche Symptome", paragraphs: [
+        "Ein Schlaganfall kann außerdem plötzliche Sehstörungen, Doppelbilder, Taubheitsgefühle, starken Schwindel, Gangunsicherheit oder Koordinationsprobleme auslösen. Auch ein ungewohnt heftiger, plötzlich einsetzender Kopfschmerz kann insbesondere bei einer Hirnblutung ein Warnzeichen sein.",
+        "Die Beschwerden treten häufig einseitig auf, müssen aber nicht alle gleichzeitig vorkommen. Ein unauffälliger FAST-Test schließt einen Schlaganfall deshalb nicht sicher aus."
+      ] },
+      { id: "notruf", heading: "Was ist im Notfall zu tun?", paragraphs: [
+        "Rufen Sie sofort 112. Teilen Sie mit, welche Symptome beobachtet wurden und wann sie begonnen haben. Wenn der genaue Beginn unbekannt ist, nennen Sie den Zeitpunkt, zu dem die Person zuletzt sicher ohne diese Beschwerden war.",
+        "Lassen Sie die betroffene Person nicht allein und beruhigen Sie sie. Geben Sie nichts zu essen oder zu trinken, weil das Schlucken gestört sein kann. Verabreichen Sie keine Medikamente, insbesondere nicht eigenständig ASS oder Blutverdünner: Zunächst muss medizinisch geklärt werden, ob eine Blutung vorliegt. Folgen Sie den Anweisungen der Leitstelle.",
+        "Bei Bewusstlosigkeit prüfen Sie die Atmung. Bei nicht normaler Atmung beginnen Sie nach Anleitung der Leitstelle mit Wiederbelebungsmaßnahmen."
+      ] },
+      { id: "tia", heading: "Wenn die Symptome wieder verschwinden: mögliche TIA", paragraphs: [
+        "Vorübergehende neurologische Ausfälle, die sich vollständig zurückbilden, können auf eine transitorische ischämische Attacke (TIA) hinweisen. Umgangssprachlich wird sie manchmal als Mini-Schlaganfall bezeichnet. Sie ist jedoch ein ernstes Warnsignal für ein erhöhtes Risiko eines späteren Schlaganfalls.",
+        "Auch wenn die Beschwerden nach Minuten wieder verschwinden, ist eine sofortige medizinische Abklärung notwendig. Warten Sie nicht auf ein erneutes Auftreten."
+      ] },
+      { id: "behandlung", heading: "Warum schnelle Behandlung wichtig ist", paragraphs: [
+        "In einer spezialisierten Klinik wird unter anderem mit Bildgebung untersucht, welche Ursache vorliegt. Bei einem Gefäßverschluss können je nach Befund Medikamente zur Auflösung des Gerinnsels oder ein Kathetereingriff infrage kommen. Bei einer Hirnblutung ist eine andere Behandlung erforderlich.",
+        "Welche Therapie geeignet ist, hängt von Ursache, Zeitpunkt, Ausmaß und individuellen Faktoren ab. Eine möglichst frühe Vorstellung im Krankenhaus verbessert die Möglichkeit, geeignete Behandlungen rechtzeitig einzuleiten."
+      ] },
+      { id: "medizinischer-hinweis", heading: "Medizinischer Hinweis", paragraphs: [
+        "Dieser Beitrag dient der allgemeinen Information. Bei möglichen Schlaganfallzeichen sofort 112 wählen. Der FAST-Test ist eine Orientierungshilfe und kein Diagnoseverfahren."
+      ] }
+    ],
+    sources: [
+      { title: "Schlaganfall: Symptome und Behandlung", publisher: "gesund.bund.de", url: "https://gesund.bund.de/schlaganfall", accessed: "2026-12-09" },
+      { title: "Was sind die Anzeichen eines Schlaganfalls?", publisher: "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)", url: "https://www.gesundheitsinformation.de/was-sind-die-anzeichen-eines-schlaganfalls.html", accessed: "2026-12-09" },
+      { title: "Nummern für den Notfall", publisher: "gesund.bund.de", url: "https://gesund.bund.de/notfallnummern", accessed: "2026-12-09" }
+    ]
+  },
+
 ];
 
 export function getArticle(slug: string): Article | undefined {
